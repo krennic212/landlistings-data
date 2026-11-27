@@ -12,15 +12,15 @@ Rentals (Windsong Ranch / Prosper TX) and SUVs (used luxury SUVs near Dallas). T
 | data/market-meta.json | `https://raw.githubusercontent.com/krennic212/landlistings-data/main/data/market-meta.json` | Rentals + SUVs: updatedAt, updated_label, counts, rules, sources, scan times |
 
 Refreshed Mon and Thu mornings (America/Chicago) by the land-listings-refresh routine. Land sources: United Country
-(uclandforsale.com), Mossy Oak Properties (mossyoakproperties.com), Xome (xome.com), LandFlip (landflip.com) and Hayden Outdoors
-(haydenoutdoors.com). Land.com, LandWatch, Lands of America, LandAndFarm, LandSearch and Whitetail Properties are checked each run
-but currently block automated access, so none of their listings are included. States: VA, WV, KY, ID, AK, PA, NC, ME, CT, VT, TN,
+(uclandforsale.com; one slow pass a week on the Monday run, Thursday runs reuse its last good pages), Mossy Oak Properties (mossyoakproperties.com), Xome (xome.com), LandFlip (landflip.com) and Hayden Outdoors
+(haydenoutdoors.com). Land.com, LandWatch, Lands of America, LandAndFarm, LandSearch and Whitetail Properties blocked automated access (403) on
+every run and were dropped on Nov 27, 2026, so none of their listings are included. States: VA, WV, KY, ID, AK, PA, NC, ME, CT, VT, TN,
 MI, MT, RI, SC. Every listing links to its own source page; verify everything with the seller.
 
 ## Rules
 - 5 acres or more; land-only asking price <= $200,000; with a house <= $600,000.
 - Lots the listing or assessor says you cannot build on are left out (landlocked, no-build deed/permit/flood plain, recreational-only).
-- A listing whose own page returns 404 is removed. A 403 is not removal (source throttling); it is retried next run.
+- A listing whose own page returns 404 is removed. A 403 is not removal (source throttling); it is retried next run (United Country links: next weekly pass).
 - Never invented: unknown fields are null. No demographic (race, ethnicity, national origin) data, ever.
 
 ## listings.json fields
