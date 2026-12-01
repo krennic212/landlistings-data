@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-01T15:43:00-06:00",
- "updated_label": "Dec 1, 2026, 3:43 PM CT",
- "rentals_count": 346,
+ "updatedAt": "2026-12-01T16:06:00-06:00",
+ "updated_label": "Dec 1, 2026, 4:06 PM CT",
+ "rentals_count": 709,
  "suvs_count": 517,
  "rentals_confirmed_appliances": 16,
  "suvs_carplay_confirmed": 4,
  "suvs_with_kbb": 344,
- "rentals_source_rows": 347,
+ "rentals_source_rows": 701,
  "suvs_source_rows": 556,
- "rentals_scanned": "Dec 1, 2026, 2:00 PM CT",
+ "rentals_scanned": "Dec 1, 2026, 3:52 PM CT",
  "suvs_scanned": "2026-11-30",
  "feeds": {
   "rentals": "https://raw.githubusercontent.com/krennic212/landlistings-data/main/data/rentals.json",
@@ -32,7 +32,7 @@
   "rentals": "Lowest asking rent $1,800-$3,000; 2+ beds; verified drive of 20 min or less to Mrs. Jerry Bryant Elementary; in-unit washer/dryer + fridge required: homes that fail are removed, homes whose listing does not say are shown and marked; dark kitchen cabinets removed. Homes that leave the market stay in the file with off_market true.",
   "suvs": "Used luxury SUVs 2022 or newer, under 70,000 miles, $70,000 or less, within 200 miles of Dallas; no Cadillac, Range Rover Evoque or Velar; XC40s white only; cars confirmed without Apple CarPlay removed, unconfirmed marked; KBB Fair Purchase Price only when KBB lists one."
  },
- "notes": "Rentals from the scan of Dec 1, 2026, 2:00 PM CT (written by Butcher; off_market true = no longer listed, rows are never deleted); SUVs from the scan of 2026-11-30 (CT). Nothing is invented: unknown text is \"Not listed\", unknown numbers are null, photos are the listings' own photo URLs.",
- "rentals_off_market_count": 6,
- "rentals_total_rows": 352
+ "notes": "Rentals from the scan of Dec 1, 2026, 3:52 PM CT (written by Butcher; off_market true = no longer listed, rows are never deleted); SUVs from the scan noted in suvs_scanned. Nothing is invented: unknown text is \"Not listed\", unknown numbers are null, photos are the listings' own photo URLs.",
+ "rentals_off_market_count": 19,
+ "rentals_total_rows": 728
 }
