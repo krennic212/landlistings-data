@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-01T20:20:30-06:00",
- "updated_label": "Dec 1, 2026, 8:20 PM CT",
- "rentals_count": 709,
+ "updatedAt": "2026-12-02T09:11:11-06:00",
+ "updated_label": "Dec 2, 2026, 9:11 AM CT",
+ "rentals_count": 695,
  "suvs_count": 517,
  "rentals_confirmed_appliances": 16,
  "suvs_carplay_confirmed": 4,
@@ -33,7 +33,7 @@
   "suvs": "Used luxury SUVs 2022 or newer, under 70,000 miles, $70,000 or less, within 200 miles of Dallas; no Cadillac, Range Rover Evoque or Velar; XC40s white only; cars confirmed without Apple CarPlay removed, unconfirmed marked; KBB Fair Purchase Price only when KBB lists one."
  },
  "notes": "Rentals from the scan of Dec 1, 2026, 3:52 PM CT (written by Butcher; off_market true = no longer listed, rows are never deleted); SUVs from the scan noted in suvs_scanned. Nothing is invented: unknown text is \"Not listed\", unknown numbers are null, photos are the listings' own photo URLs.",
- "rentals_off_market_count": 19,
+ "rentals_off_market_count": 33,
  "rentals_total_rows": 728,
  "rentals_tracker_count": 35,
  "rentals_hearted_count": 19,
@@ -45,5 +45,6 @@
   "offers.csv": "2026-12-01T16:03-06:00",
   "scheduled_tours.csv": "2026-12-01T16:03-06:00",
   "toured.csv": "2026-12-01T16:03-06:00"
- }
+ },
+ "rentals_kitchen_photos": 629
 }
