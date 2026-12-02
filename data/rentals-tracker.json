@@ -945,11 +945,11 @@
   "in_rentals": true,
   "hearted": true,
   "hidden": false,
-  "status": "reply_received",
-  "turn": "your_turn",
+  "status": "you_replied",
+  "turn": "their_turn",
   "messaged": true,
   "replied": true,
-  "last_message_by": "lister",
+  "last_message_by": "you",
   "last_message_date": "2026-12-01",
   "tour_at": null,
   "tour_end": null,
@@ -965,8 +965,8 @@
   "tags": [
    "hearted",
    "new",
-   "reply_received",
-   "your_turn",
+   "you_replied",
+   "their_turn",
    "appliances_confirmed"
   ]
  },
