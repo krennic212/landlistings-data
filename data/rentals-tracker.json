@@ -39,46 +39,6 @@
   ]
  },
  {
-  "key": "6012 dandelion dr|aubrey",
-  "address": "6012 Dandelion Dr",
-  "city": "Aubrey",
-  "state": "TX",
-  "rent": 2599,
-  "beds_baths": "4/3",
-  "url": "https://www.zillow.com/homedetails/6012-Dandelion-Dr-Aubrey-TX-76227/442050482_zpid/?altId=100066001_22417e5608e3939aa0d19425eb5bcaf01485744c437f2003b5a5d346ca7fba4b",
-  "lat": 33.23324,
-  "lon": -96.90736,
-  "price_drop_from": null,
-  "off_market": false,
-  "in_rentals": true,
-  "hearted": false,
-  "hidden": false,
-  "status": "tour_scheduled",
-  "turn": "your_turn",
-  "messaged": true,
-  "replied": true,
-  "last_message_by": "lister",
-  "last_message_date": "2026-12-01",
-  "tour_at": "2026-12-03T21:30:00-06:00",
-  "tour_end": "2026-12-03T22:00:00-06:00",
-  "tour_confirmed": true,
-  "tour_label": "Thu Dec 3, 9:30–10:00 PM CT (check AM/PM)",
-  "tour_time_unverified": true,
-  "has_offer": false,
-  "offer_low": null,
-  "offer_high": null,
-  "offer_date": null,
-  "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "new",
-   "tour_scheduled",
-   "upcoming_tour",
-   "your_turn",
-   "great_value"
-  ]
- },
- {
   "key": "16313 amistad ave|prosper",
   "address": "16313 Amistad Ave",
   "city": "Prosper",
@@ -852,7 +812,8 @@
   "deadline_text": null,
   "move_in_fit": "unconfirmed",
   "tags": [
-   "hearted"
+   "hearted",
+   "light_kitchen"
   ]
  },
  {
@@ -1006,6 +967,45 @@
    "hearted",
    "light_kitchen",
    "good_value"
+  ]
+ },
+ {
+  "key": "6012 dandelion dr|aubrey",
+  "address": "6012 Dandelion Dr",
+  "city": "Aubrey",
+  "state": "TX",
+  "rent": 2599,
+  "beds_baths": "4/3",
+  "url": "https://www.zillow.com/homedetails/6012-Dandelion-Dr-Aubrey-TX-76227/442050482_zpid/?altId=100066001_22417e5608e3939aa0d19425eb5bcaf01485744c437f2003b5a5d346ca7fba4b",
+  "lat": 33.23324,
+  "lon": -96.90736,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-03",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "new",
+   "reply_received",
+   "your_turn",
+   "great_value"
   ]
  },
  {
@@ -1213,12 +1213,12 @@
   "in_rentals": true,
   "hearted": false,
   "hidden": false,
-  "status": "reply_received",
-  "turn": "your_turn",
+  "status": "unavailable",
+  "turn": null,
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
-  "last_message_date": "2026-12-01",
+  "last_message_date": "2026-12-02",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -1232,8 +1232,7 @@
   "move_in_fit": "unconfirmed",
   "tags": [
    "price_drop",
-   "reply_received",
-   "your_turn"
+   "unavailable"
   ]
  },
  {
