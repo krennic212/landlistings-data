@@ -9,7 +9,7 @@
   "url": "https://www.zillow.com/homedetails/1137-Chattahoochee-Dr-Aubrey-TX-76227/69706662_zpid/",
   "lat": 33.221397,
   "lon": -96.90978,
-  "price_drop_from": 2095,
+  "price_drop_from": null,
   "off_market": false,
   "in_rentals": true,
   "hearted": true,
@@ -33,7 +33,6 @@
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
-   "price_drop",
    "toured",
    "your_turn"
   ]
@@ -71,7 +70,6 @@
   "deadline_text": null,
   "move_in_fit": "unconfirmed",
   "tags": [
-   "new",
    "tour_scheduled",
    "upcoming_tour",
    "your_turn",
@@ -155,7 +153,6 @@
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
-   "new",
    "tour_scheduled",
    "upcoming_tour",
    "your_turn",
@@ -196,7 +193,6 @@
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
-   "new",
    "tour_scheduled",
    "upcoming_tour",
    "their_turn",
@@ -314,7 +310,6 @@
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
-   "new",
    "reply_received",
    "your_turn"
   ]
@@ -352,9 +347,9 @@
   "deadline_text": null,
   "move_in_fit": "unconfirmed",
   "tags": [
-   "new",
    "reply_received",
-   "your_turn"
+   "your_turn",
+   "good_value"
   ]
  },
  {
@@ -362,7 +357,7 @@
   "address": "1233 Appalachian Ln",
   "city": "Aubrey",
   "state": "TX",
-  "rent": 2095,
+  "rent": 2195,
   "beds_baths": "4/3",
   "url": "https://www.zillow.com/homedetails/1233-Appalachian-Ln-Aubrey-TX-76227/69708267_zpid/",
   "lat": 33.22973,
@@ -540,7 +535,6 @@
   "deadline_text": null,
   "move_in_fit": "unconfirmed",
   "tags": [
-   "new",
    "reply_received",
    "your_turn",
    "offer",
@@ -582,7 +576,6 @@
   "deadline_text": null,
   "move_in_fit": "unconfirmed",
   "tags": [
-   "new",
    "reply_received",
    "your_turn",
    "good_value"
@@ -709,7 +702,7 @@
   "city": "Celina",
   "state": "TX",
   "rent": 2400,
-  "beds_baths": "4/2",
+  "beds_baths": "3/2",
   "url": "https://www.zillow.com/homedetails/2824-Greene-St-Celina-TX-75009/337788853_zpid/",
   "lat": 33.287296,
   "lon": -96.80565,
@@ -784,7 +777,7 @@
   "address": "3017 Kaufman Ct",
   "city": "Little Elm",
   "state": "TX",
-  "rent": 2250,
+  "rent": 2350,
   "beds_baths": "4/2",
   "url": "https://www.zillow.com/homedetails/3017-Kaufman-Ct-Little-Elm-TX-75068/353293499_zpid/",
   "lat": 33.217896,
@@ -937,8 +930,8 @@
   "city": "Aubrey",
   "state": "TX",
   "rent": 1895,
-  "beds_baths": "3/2",
-  "url": "https://www.rent.com/r/5836-priory-dr-aubrey-tx-173943453",
+  "beds_baths": "3/None",
+  "url": "https://www.redfin.com/TX/Aubrey/5836-Priory-Dr-76227/home/173943453",
   "lat": 33.2570803,
   "lon": -96.8803233,
   "price_drop_from": null,
@@ -965,7 +958,6 @@
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
-   "light_kitchen",
    "good_value"
   ]
  },
@@ -1124,12 +1116,12 @@
   "address": "7305 Heavenly Ct",
   "city": "Aubrey",
   "state": "TX",
-  "rent": 2500,
+  "rent": 2400,
   "beds_baths": "3/2",
   "url": "https://www.zillow.com/homedetails/7305-Heavenly-Ct-Aubrey-TX-76227/442058944_zpid/",
   "lat": 33.23836,
   "lon": -96.91196,
-  "price_drop_from": null,
+  "price_drop_from": 2500,
   "off_market": false,
   "in_rentals": true,
   "hearted": true,
@@ -1153,7 +1145,7 @@
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
-   "new",
+   "price_drop",
    "reply_received",
    "your_turn",
    "offer"
@@ -1192,7 +1184,6 @@
   "deadline_text": null,
   "move_in_fit": "unconfirmed",
   "tags": [
-   "new",
    "reply_received",
    "your_turn",
    "offer"
@@ -1282,7 +1273,7 @@
   "url": "https://www.zillow.com/homedetails/913-English-Dr-Aubrey-TX-76227/336795919_zpid/",
   "lat": 33.2476,
   "lon": -96.91322,
-  "price_drop_from": 2295,
+  "price_drop_from": null,
   "off_market": false,
   "in_rentals": true,
   "hearted": true,
@@ -1306,10 +1297,8 @@
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
-   "price_drop",
    "reply_received",
-   "your_turn",
-   "good_value"
+   "your_turn"
   ]
  },
  {
