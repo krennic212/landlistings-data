@@ -823,12 +823,12 @@
   "in_rentals": true,
   "hearted": true,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
+  "status": "contacted",
+  "turn": "their_turn",
+  "messaged": true,
   "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "last_message_by": "you",
+  "last_message_date": "2026-12-07",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -841,6 +841,8 @@
   "deadline_text": null,
   "move_in_fit": "unconfirmed",
   "tags": [
+   "contacted",
+   "their_turn",
    "hearted",
    "great_value"
   ]
