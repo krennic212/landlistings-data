@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T14:19:00-06:00",
- "updated_label": "Dec 3, 2026, 2:19 PM CT",
- "count": 1437,
+ "updated": "2026-12-07T07:14:00-06:00",
+ "updated_label": "Dec 7, 2026, 7:14 AM CT",
+ "count": 1444,
  "counts_by_state": {
-  "VA": 186,
+  "VA": 188,
   "PA": 58,
   "NC": 140,
   "ME": 150,
@@ -13,10 +13,10 @@
   "MI": 163,
   "MT": 55,
   "RI": 7,
-  "SC": 145,
-  "WV": 85,
+  "SC": 148,
+  "WV": 86,
   "KY": 16,
-  "ID": 11,
+  "ID": 12,
   "AK": 13
  },
  "rules": "Over 5 acres; land-only asking price <= $200,000; with a house <= $600,000; lots you cannot build on are left out; dead (404) links removed.",
