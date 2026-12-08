@@ -30,12 +30,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "toured",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -47,24 +41,30 @@
    "next_step": null,
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/69706662_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "toured",
+   "your_turn"
+  ]
  },
  {
   "key": "16313 amistad ave|prosper",
   "address": "16313 Amistad Ave",
   "city": "Prosper",
   "state": "TX",
-  "rent": 2695,
+  "rent": 2395,
   "beds_baths": "3/2",
   "url": "https://www.zillow.com/homedetails/16313-Amistad-Ave-Prosper-TX-75078/125701907_zpid/",
   "lat": 33.23662,
   "lon": -96.85162,
-  "price_drop_from": null,
+  "price_drop_from": 2695,
   "off_market": false,
   "in_rentals": true,
   "hearted": false,
   "hidden": false,
-  "status": "tour_scheduled",
+  "status": "toured",
   "turn": "your_turn",
   "messaged": true,
   "replied": true,
@@ -80,12 +80,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "tour_scheduled",
-   "upcoming_tour",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -93,11 +87,20 @@
    "last_message_by": "lister",
    "last_message_summary": "Tour booked for tonight at 5:30 PM (same time as 661 Gray Wolf)",
    "turn": "your_turn",
-   "status_label": "Tour scheduled",
+   "status_label": "Toured",
    "next_step": "Tour tonight 5:30 PM; conflicts with Gray Wolf",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/16313-Amistad-Ave-Prosper-TX-75078/125701907_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "price_drop",
+   "toured",
+   "your_turn",
+   "light_kitchen",
+   "appliances_confirmed",
+   "great_value"
+  ]
  },
  {
   "key": "661 gray wolf dr|prosper",
@@ -130,12 +133,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "toured",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Tenant Turner (email/text)",
    "contact_org": "PURE HomeRiver Property Management",
@@ -147,7 +144,13 @@
    "next_step": "Confirm whether you toured; apply only if you choose",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/661-Gray-Wolf-Dr-Prosper-TX-75078/243581072_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "toured",
+   "your_turn"
+  ]
  },
  {
   "key": "1925 alton way|aubrey",
@@ -180,12 +183,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "fits",
-  "tags": [
-   "toured",
-   "your_turn",
-   "move_in_fits"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -197,7 +194,13 @@
    "next_step": "Confirm the tour happened and rate it",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1925-Alton-Way-Aubrey-TX-76227/243571689_zpid/"
-  }
+  },
+  "move_in_fit": "fits",
+  "tags": [
+   "toured",
+   "your_turn",
+   "move_in_fits"
+  ]
  },
  {
   "key": "3016 prairie trail ave|aubrey",
@@ -206,9 +209,9 @@
   "state": "TX",
   "rent": 2350,
   "beds_baths": "3/2",
-  "url": "https://www.zillow.com/homedetails/3016-Prairie-Trail-Ave-Aubrey-TX-76227/302792293_zpid/",
-  "lat": 33.248142,
-  "lon": -96.89491,
+  "url": "https://www.rent.com/r/3016-prairie-trail-avenue-aubrey-tx-lc6841123",
+  "lat": 33.2481345,
+  "lon": -96.8949681,
   "price_drop_from": null,
   "off_market": false,
   "in_rentals": true,
@@ -230,12 +233,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "tour_scheduled",
-   "upcoming_tour",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -247,7 +244,16 @@
    "next_step": "Tour Tue Dec 8, 5:30 PM CT",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/3016-Prairie-Trail-Ave-Aubrey-TX-76227/302792293_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "tour_scheduled",
+   "upcoming_tour",
+   "your_turn",
+   "light_kitchen",
+   "appliances_confirmed",
+   "good_value"
+  ]
  },
  {
   "key": "2804 brisco way|aubrey",
@@ -280,12 +286,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "tour_scheduled",
-   "upcoming_tour",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "RentEngine (text/email)",
    "contact_org": "Real Property Management Advance",
@@ -297,7 +297,15 @@
    "next_step": "Tour booked Tue 6 PM",
    "draft_pending": false,
    "listing_url": "https://www.rent.com/r/2804-brisco-way-aubrey-tx-170358759"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "tour_scheduled",
+   "upcoming_tour",
+   "your_turn",
+   "light_kitchen",
+   "good_value"
+  ]
  },
  {
   "key": "2913 arlo way|aubrey",
@@ -330,13 +338,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "tour_scheduled",
-   "upcoming_tour",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -348,7 +349,15 @@
    "next_step": "Tour Sat Dec 12, 10:30–11:00 AM CT",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/336793871_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "tour_scheduled",
+   "upcoming_tour",
+   "your_turn",
+   "great_value"
+  ]
  },
  {
   "key": "1612 barnard ln|savannah",
@@ -381,14 +390,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": "About Wed Dec 2, 2:57 PM CT",
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "tour_scheduled",
-   "upcoming_tour",
-   "their_turn",
-   "deadline"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -400,7 +401,16 @@
    "next_step": "Tour Sat Dec 12, 11:30 AM CT",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1612-Barnard-Ln-Savannah-TX-76227/302679914_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "tour_scheduled",
+   "upcoming_tour",
+   "their_turn",
+   "deadline",
+   "great_value"
+  ]
  },
  {
   "key": "10381 cedar lake dr|aubrey",
@@ -433,11 +443,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -449,7 +454,12 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/10381-Cedar-Lake-Dr-Aubrey-TX-76227/89464013_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ]
  },
  {
   "key": "1105 trace dr|aubrey",
@@ -482,11 +492,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "off_market"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -498,7 +503,14 @@
    "next_step": null,
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1105-Trace-Dr-Aubrey-TX-76227/339237155_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "off_market",
+   "light_kitchen",
+   "good_value"
+  ]
  },
  {
   "key": "1117 amaryllis ln|aubrey",
@@ -531,12 +543,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -548,7 +554,13 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/456232931_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "reply_received",
+   "your_turn"
+  ]
  },
  {
   "key": "1117 chattahoochee dr|aubrey",
@@ -581,11 +593,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -597,7 +604,13 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1117-Chattahoochee-Dr-Aubrey-TX-76227/69706667_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "good_value"
+  ]
  },
  {
   "key": "1124 hayden ln|aubrey",
@@ -609,7 +622,7 @@
   "url": "https://www.zillow.com/homedetails/1124-Hayden-Ln-Aubrey-TX-76227/96615745_zpid/",
   "lat": 33.227917,
   "lon": -96.90873,
-  "price_drop_from": 2375,
+  "price_drop_from": null,
   "off_market": false,
   "in_rentals": true,
   "hearted": false,
@@ -630,11 +643,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -646,7 +654,13 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1124-Hayden-Ln-Aubrey-TX-76227/96615745_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "good_value"
+  ]
  },
  {
   "key": "1233 appalachian ln|aubrey",
@@ -658,7 +672,7 @@
   "url": "https://www.zillow.com/homedetails/1233-Appalachian-Ln-Aubrey-TX-76227/69708267_zpid/",
   "lat": 33.22973,
   "lon": -96.906,
-  "price_drop_from": 2195,
+  "price_drop_from": null,
   "off_market": false,
   "in_rentals": true,
   "hearted": true,
@@ -679,13 +693,12 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
+  "conversation": null,
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
-   "price_drop",
    "great_value"
-  ],
-  "conversation": null
+  ]
  },
  {
   "key": "1272 sumner st|aubrey",
@@ -718,11 +731,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "off_market",
-   "unavailable"
-  ],
   "conversation": {
    "channel": null,
    "contact_org": null,
@@ -734,7 +742,12 @@
    "next_step": null,
    "draft_pending": false,
    "listing_url": null
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "off_market",
+   "unavailable"
+  ]
  },
  {
   "key": "1316 live oak ln|savannah",
@@ -767,11 +780,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -783,7 +791,12 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": null
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ]
  },
  {
   "key": "1409 macon dr|aubrey",
@@ -816,11 +829,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -832,7 +840,13 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1409-Macon-Dr-Aubrey-TX-76227/65699599_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "great_value"
+  ]
  },
  {
   "key": "14128 bechler st|pilot point",
@@ -865,12 +879,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn",
-   "light_kitchen"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": "Mersal Realty",
@@ -882,7 +890,13 @@
    "next_step": "Your call: out of area, and they want ID before touring",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/14128-Bechler-St-Pilot-Point-TX-76258/458064310_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "light_kitchen"
+  ]
  },
  {
   "key": "1428 laurel hall ln|little elm",
@@ -915,11 +929,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Rent.com",
    "contact_org": null,
@@ -931,7 +940,13 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.rent.com/r/1428-laurel-hall-lane-little-elm-tx-lc6983153"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "great_value"
+  ]
  },
  {
   "key": "15501 governors island way|prosper",
@@ -940,9 +955,9 @@
   "state": "TX",
   "rent": 3000,
   "beds_baths": "4/3",
-  "url": "https://www.zillow.com/homedetails/15501-Governors-Island-Way-Prosper-TX-75078/243577289_zpid/",
-  "lat": 33.239,
-  "lon": -96.86,
+  "url": "https://www.rent.com/r/15501-governors-is-wy-prosper-tx-109693840",
+  "lat": 33.239481,
+  "lon": -96.8599656,
   "price_drop_from": null,
   "off_market": false,
   "in_rentals": true,
@@ -964,11 +979,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -980,7 +990,14 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/15501-Governors-Island-Way-Prosper-TX-75078/243577289_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "light_kitchen",
+   "appliances_confirmed"
+  ]
  },
  {
   "key": "15752 millwood trl|frisco",
@@ -1013,10 +1030,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "dropped"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -1028,7 +1041,11 @@
    "next_step": null,
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/15752-Millwood-Trl-Frisco-TX-75033/445931707_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "dropped"
+  ]
  },
  {
   "key": "15910 crosslake ct|prosper",
@@ -1061,13 +1078,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": "This week (no hard deadline)",
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "reply_received",
-   "your_turn",
-   "deadline"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -1079,7 +1089,14 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/89520476_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "reply_received",
+   "your_turn",
+   "deadline"
+  ]
  },
  {
   "key": "16012 alvarado dr|prosper",
@@ -1091,7 +1108,7 @@
   "url": "https://www.zillow.com/homedetails/16012-Alvarado-Dr-Prosper-TX-75078/89529705_zpid/",
   "lat": 33.23735,
   "lon": -96.85507,
-  "price_drop_from": 2699,
+  "price_drop_from": null,
   "off_market": false,
   "in_rentals": true,
   "hearted": false,
@@ -1112,12 +1129,6 @@
   "offer_high": null,
   "offer_date": "Tue Dec 1, 9:41 AM",
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn",
-   "offer"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": "Fowler Property Management",
@@ -1129,7 +1140,16 @@
    "next_step": "Reply with tour times, or pass",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/16012-Alvarado-Dr-Prosper-TX-75078/89529705_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "offer",
+   "light_kitchen",
+   "appliances_confirmed",
+   "great_value"
+  ]
  },
  {
   "key": "1605 ridge creek ln|aubrey",
@@ -1162,11 +1182,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -1178,7 +1193,12 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1605-Ridge-Creek-Ln-Aubrey-TX-76227/182382970_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn"
+  ]
  },
  {
   "key": "16129 plum ct|prosper",
@@ -1211,11 +1231,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -1227,7 +1242,13 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/16129-Plum-Ct-Prosper-TX-75078/302789397_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "light_kitchen"
+  ]
  },
  {
   "key": "16134 doe lake dr|little elm",
@@ -1260,11 +1281,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "RentEngine (text/email)",
    "contact_org": "On Q Property Management",
@@ -1276,7 +1292,15 @@
    "next_step": "Reply: book a showing or answer",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/16134-Doe-Lake-Dr-Little-Elm-TX-75068/306691280_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "price_drop",
+   "reply_received",
+   "your_turn",
+   "light_kitchen",
+   "good_value"
+  ]
  },
  {
   "key": "1617 bluebird dr|little elm",
@@ -1309,11 +1333,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Email (FirstKey, via Zillow)",
    "contact_org": "FirstKey Homes",
@@ -1325,7 +1344,14 @@
    "next_step": "Send the drafted reply",
    "draft_pending": true,
    "listing_url": "https://www.zillow.com/homedetails/1617-Bluebird-Dr-Little-Elm-TX-75068/69706929_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "light_kitchen",
+   "great_value"
+  ]
  },
  {
   "key": "16309 dry creek blvd|prosper",
@@ -1358,11 +1384,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -1374,7 +1395,12 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/16309-Dry-Creek-Blvd-Prosper-TX-75078/89505159_zpid/?altId=100066001_2ee4e46a604522e5d265a715ccf1b30a0c1aa02ff526d3496354ace734469ed9"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ]
  },
  {
   "key": "1709 trace dr|aubrey",
@@ -1407,13 +1433,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn",
-   "light_kitchen",
-   "appliances_confirmed"
-  ],
   "conversation": {
    "channel": "Rent.com",
    "contact_org": null,
@@ -1425,7 +1444,14 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1709-Trace-Dr-Aubrey-TX-76227/249588663_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "light_kitchen",
+   "appliances_confirmed"
+  ]
  },
  {
   "key": "1709 trace drive|aubrey",
@@ -1458,13 +1484,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "new",
-   "contacted",
-   "their_turn",
-   "appliances_confirmed"
-  ],
   "conversation": {
    "channel": "Rent.com",
    "contact_org": null,
@@ -1476,7 +1495,13 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.rent.com/r/1709-trace-drive-aubrey-tx-lc6987194"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "appliances_confirmed"
+  ]
  },
  {
   "key": "1833 meadow trail ln|aubrey",
@@ -1509,11 +1534,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": null,
    "contact_org": null,
@@ -1525,7 +1545,13 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1833-Meadow-Trail-Ln-Aubrey-TX-76227/182384064_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "great_value"
+  ]
  },
  {
   "key": "1909 caddo st|little elm",
@@ -1558,11 +1584,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Rent.com",
    "contact_org": null,
@@ -1574,7 +1595,14 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.rent.com/r/1909-caddo-st-little-elm-tx-lv3372932133"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "light_kitchen",
+   "great_value"
+  ]
  },
  {
   "key": "2169 miramar dr|little elm",
@@ -1607,11 +1635,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -1623,7 +1646,12 @@
    "next_step": "Pick Wed or Thu 3 PM, or pass",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/2169-Miramar-Dr-Little-Elm-TX-75068/249591701_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ]
  },
  {
   "key": "2616 wesley ave|aubrey",
@@ -1656,11 +1684,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "off_market",
-   "unavailable"
-  ],
   "conversation": {
    "channel": null,
    "contact_org": null,
@@ -1672,7 +1695,12 @@
    "next_step": null,
    "draft_pending": false,
    "listing_url": null
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "off_market",
+   "unavailable"
+  ]
  },
  {
   "key": "2725 starburst|little elm",
@@ -1705,12 +1733,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Realtor.com",
    "contact_org": null,
@@ -1722,7 +1744,14 @@
    "next_step": "Decide at $2,200, or drop it",
    "draft_pending": false,
    "listing_url": "https://www.realtor.com/rentals/details/2725-Starburst_Little-Elm_TX_75068_M82785-25003"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "reply_received",
+   "your_turn",
+   "great_value"
+  ]
  },
  {
   "key": "2812 ranger ln|aubrey",
@@ -1731,10 +1760,10 @@
   "state": "TX",
   "rent": 2200,
   "beds_baths": "3/2",
-  "url": "https://www.zillow.com/homedetails/2812-Ranger-Ln-Aubrey-TX-76227/338525633_zpid/",
-  "lat": 33.25272,
-  "lon": -96.90527,
-  "price_drop_from": 2300,
+  "url": "https://www.rent.com/r/2812-ranger-lane-aubrey-tx-lc6980950",
+  "lat": 33.2527467,
+  "lon": -96.905285,
+  "price_drop_from": null,
   "off_market": false,
   "in_rentals": true,
   "hearted": true,
@@ -1755,12 +1784,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": "Real Property Management Legend",
@@ -1772,7 +1795,16 @@
    "next_step": "Send the drafted reply",
    "draft_pending": true,
    "listing_url": "https://www.zillow.com/homedetails/2812-Ranger-Ln-Aubrey-TX-76227/338525633_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "reply_received",
+   "your_turn",
+   "light_kitchen",
+   "appliances_confirmed",
+   "great_value"
+  ]
  },
  {
   "key": "2824 greene st|celina",
@@ -1805,13 +1837,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": "Wed Dec 2 or later (no hard deadline)",
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "reply_received",
-   "your_turn",
-   "deadline"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -1823,7 +1848,14 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/337788853_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "reply_received",
+   "your_turn",
+   "deadline"
+  ]
  },
  {
   "key": "3013 manuel creek dr|little elm",
@@ -1856,11 +1888,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "off_market",
-   "unavailable"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -1872,7 +1899,12 @@
    "next_step": null,
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/243578196_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "off_market",
+   "unavailable"
+  ]
  },
  {
   "key": "3017 kaufman ct|little elm",
@@ -1905,12 +1937,12 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
+  "conversation": null,
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
    "light_kitchen"
-  ],
-  "conversation": null
+  ]
  },
  {
   "key": "3103 spring creek trl|celina",
@@ -1943,12 +1975,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "new",
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Rent.com",
    "contact_org": null,
@@ -1960,7 +1986,12 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/3103-Spring-Creek-Trl-Celina-TX-75078/242102395_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn"
+  ]
  },
  {
   "key": "3109 stallion trail way|aubrey",
@@ -1972,7 +2003,7 @@
   "url": "https://www.rent.com/r/3109-stallion-trail-way-aubrey-tx-lc6964576",
   "lat": 33.2487401,
   "lon": -96.8995586,
-  "price_drop_from": 2299,
+  "price_drop_from": null,
   "off_market": false,
   "in_rentals": true,
   "hearted": false,
@@ -1993,14 +2024,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "price_drop",
-   "contacted",
-   "their_turn",
-   "light_kitchen",
-   "great_value"
-  ],
   "conversation": {
    "channel": "Rent.com",
    "contact_org": null,
@@ -2012,7 +2035,14 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.rent.com/r/3109-stallion-trail-way-aubrey-tx-lc6964576"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "light_kitchen",
+   "great_value"
+  ]
  },
  {
   "key": "3113 adrian creek dr|little elm",
@@ -2021,7 +2051,7 @@
   "state": "TX",
   "rent": 1900,
   "beds_baths": "3/2",
-  "url": "https://www.zillow.com/homedetails/3113-Adrian-Creek-Dr-Little-Elm-TX-75068/244221344_zpid/?altId=100066001_7dc07a0645275bf4e9b8d48f1a187bf1060144a914af58a2de6f8d556acfc706",
+  "url": "https://www.zillow.com/homedetails/3113-Adrian-Creek-Dr-Little-Elm-TX-75068/244221344_zpid/",
   "lat": 33.21283,
   "lon": -96.91687,
   "price_drop_from": null,
@@ -2045,12 +2075,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -2062,7 +2086,13 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/3113-Adrian-Creek-Dr-Little-Elm-TX-75068/244221344_zpid/?altId=100066001_7dc07a0645275bf4e9b8d48f1a187bf1060144a914af58a2de6f8d556acfc706"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "reply_received",
+   "your_turn"
+  ]
  },
  {
   "key": "3124 walker creek dr|little elm",
@@ -2095,11 +2125,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "off_market",
-   "unavailable"
-  ],
   "conversation": {
    "channel": null,
    "contact_org": null,
@@ -2111,7 +2136,14 @@
    "next_step": null,
    "draft_pending": false,
    "listing_url": null
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "off_market",
+   "unavailable",
+   "light_kitchen",
+   "great_value"
+  ]
  },
  {
   "key": "329 mule deer mews|little elm",
@@ -2144,11 +2176,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "RentEngine (text/email)",
    "contact_org": "On Q Property Management",
@@ -2160,7 +2187,14 @@
    "next_step": "Reply: book a showing or answer",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/329-Mule-Deer-Mews-Little-Elm-TX-75068/455583380_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "light_kitchen",
+   "good_value"
+  ]
  },
  {
   "key": "376 buck ridge dr|little elm",
@@ -2193,11 +2227,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "RentEngine (text/email)",
    "contact_org": "On Q Property Management",
@@ -2209,7 +2238,15 @@
    "next_step": "Reply: book a showing or answer",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/376-Buck-Ridge-Dr-Little-Elm-TX-75068/302790832_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "price_drop",
+   "reply_received",
+   "your_turn",
+   "light_kitchen",
+   "good_value"
+  ]
  },
  {
   "key": "3770 white clover lane|prosper",
@@ -2242,12 +2279,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn",
-   "offer"
-  ],
   "conversation": {
    "channel": "Email (via Rent.com)",
    "contact_org": "RE/MAX DFW Associates",
@@ -2259,7 +2290,14 @@
    "next_step": "Decide: tour at $2,900 or drop",
    "draft_pending": false,
    "listing_url": "https://www.rent.com/r/3770-white-clover-lane-prosper-tx-lc6813313"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "offer",
+   "good_value"
+  ]
  },
  {
   "key": "3771 pine leaf ln|prosper",
@@ -2268,7 +2306,7 @@
   "state": "TX",
   "rent": 3000,
   "beds_baths": "3/2",
-  "url": "https://www.redfin.com/TX/Prosper/3771-Pine-Leaf-Ln-75078/home/173944650",
+  "url": "https://www.rent.com/r/3771-pine-leaf-lane-prosper-tx-lc6960664",
   "lat": 33.2267716,
   "lon": -96.8616341,
   "price_drop_from": null,
@@ -2292,12 +2330,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "you_replied",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -2309,7 +2341,14 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/442045260_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "you_replied",
+   "their_turn",
+   "appliances_confirmed"
+  ]
  },
  {
   "key": "4019 bungalow|mckinney",
@@ -2342,12 +2381,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "dropped",
-   "light_kitchen",
-   "good_value"
-  ],
   "conversation": {
    "channel": null,
    "contact_org": null,
@@ -2359,7 +2392,13 @@
    "next_step": null,
    "draft_pending": false,
    "listing_url": "https://www.rent.com/r/4019-bungalow-mckinney-tx-207088349"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "dropped",
+   "light_kitchen",
+   "good_value"
+  ]
  },
  {
   "key": "4500 canopy st|aubrey",
@@ -2392,11 +2431,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -2408,7 +2442,13 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/4500-Canopy-St-Aubrey-TX-76227/249583142_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "light_kitchen"
+  ]
  },
  {
   "key": "5551 exeter drive|prosper",
@@ -2441,11 +2481,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Rent.com",
    "contact_org": null,
@@ -2457,7 +2492,13 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.rent.com/r/5551-exeter-drive-prosper-tx-32678315"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "light_kitchen"
+  ]
  },
  {
   "key": "5600 stockport dr|prosper",
@@ -2490,11 +2531,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -2506,7 +2542,14 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/5600-Stockport-Dr-Prosper-TX-75078/125574672_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "light_kitchen",
+   "great_value"
+  ]
  },
  {
   "key": "5836 priory dr|aubrey",
@@ -2539,12 +2582,12 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
+  "conversation": null,
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
    "good_value"
-  ],
-  "conversation": null
+  ]
  },
  {
   "key": "6012 dandelion dr|aubrey",
@@ -2577,11 +2620,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -2593,7 +2631,14 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/6012-Dandelion-Dr-Aubrey-TX-76227/442050482_zpid/?altId=100066001_22417e5608e3939aa0d19425eb5bcaf01485744c437f2003b5a5d346ca7fba4b"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "new",
+   "reply_received",
+   "your_turn",
+   "great_value"
+  ]
  },
  {
   "key": "6217 bracken dr|aubrey",
@@ -2626,11 +2671,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -2642,7 +2682,12 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/6217-Bracken-Dr-Aubrey-TX-76227/338526574_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ]
  },
  {
   "key": "6425 windsor ln|aubrey",
@@ -2675,12 +2720,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn",
-   "offer"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -2692,7 +2731,14 @@
    "next_step": "Reply with a tour time",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/6425-Windsor-Ln-Aubrey-TX-76227/2054765750_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "offer",
+   "good_value"
+  ]
  },
  {
   "key": "720 marietta ln|aubrey",
@@ -2725,11 +2771,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -2741,7 +2782,13 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/720-Marietta-Ln-Aubrey-TX-76227/125703749_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "good_value"
+  ]
  },
  {
   "key": "721 lancashire ln|prosper",
@@ -2774,11 +2821,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Zillow tour request / Belong",
    "contact_org": "Belong",
@@ -2790,7 +2832,14 @@
    "next_step": "Wait for Belong's email",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/721-Lancashire-Ln-Prosper-TX-75078/124903131_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "new",
+   "contacted",
+   "their_turn",
+   "good_value"
+  ]
  },
  {
   "key": "7213 willow thorne dr|aubrey",
@@ -2823,11 +2872,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": null,
    "contact_org": null,
@@ -2839,7 +2883,14 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/7213-Willow-Thorne-Dr-Aubrey-TX-76227/302792130_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "new",
+   "contacted",
+   "their_turn",
+   "great_value"
+  ]
  },
  {
   "key": "7305 heavenly ct|aubrey",
@@ -2872,13 +2923,6 @@
   "offer_high": null,
   "offer_date": "Tue Dec 1, 1:03 PM",
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "reply_received",
-   "your_turn",
-   "offer"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -2890,7 +2934,14 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/442058944_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "reply_received",
+   "your_turn",
+   "offer"
+  ]
  },
  {
   "key": "790 dulaney ct|prosper",
@@ -2923,11 +2974,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": "The Rental Manager",
@@ -2939,7 +2985,14 @@
    "next_step": "Reply with a tour or chat time, or pass",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/790-Dulaney-Ct-Prosper-TX-75078/333489303_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "light_kitchen",
+   "good_value"
+  ]
  },
  {
   "key": "820 cavitt ct|prosper",
@@ -2972,12 +3025,6 @@
   "offer_high": null,
   "offer_date": "Tue Dec 1, 2:48 PM",
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn",
-   "offer"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -2989,7 +3036,13 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/820-Cavitt-Ct-Prosper-TX-75078/348865953_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "offer"
+  ]
  },
  {
   "key": "848 glover dr|aubrey",
@@ -3022,10 +3075,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "unavailable"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -3037,7 +3086,12 @@
    "next_step": null,
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/848-Glover-Dr-Aubrey-TX-76227/338527701_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "price_drop",
+   "unavailable"
+  ]
  },
  {
   "key": "880 dulaney court|prosper",
@@ -3070,11 +3124,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "contacted",
-   "their_turn"
-  ],
   "conversation": {
    "channel": "Rent.com",
    "contact_org": null,
@@ -3086,7 +3135,13 @@
    "next_step": "Wait for a reply",
    "draft_pending": false,
    "listing_url": "https://www.rent.com/r/880-dulaney-court-prosper-tx-173944591"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "contacted",
+   "their_turn",
+   "light_kitchen"
+  ]
  },
  {
   "key": "9033 blackstone dr|aubrey",
@@ -3119,20 +3174,20 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
+  "conversation": null,
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted",
    "good_value"
-  ],
-  "conversation": null
+  ]
  },
  {
   "key": "905 english dr|aubrey",
   "address": "905 English Dr",
   "city": "Aubrey",
   "state": "TX",
-  "rent": 2000,
-  "beds_baths": "4/2",
+  "rent": null,
+  "beds_baths": null,
   "url": "https://www.zillow.com/homedetails/905-English-Dr-Aubrey-TX-76227/336795917_zpid/",
   "lat": 33.247612,
   "lon": -96.91358,
@@ -3157,11 +3212,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
@@ -3173,7 +3223,12 @@
    "next_step": "Your call: they want your ID before a self tour",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/905-English-Dr-Aubrey-TX-76227/336795917_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ]
  },
  {
   "key": "913 english dr|aubrey",
@@ -3206,12 +3261,6 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
-  "tags": [
-   "hearted",
-   "reply_received",
-   "your_turn"
-  ],
   "conversation": {
    "channel": "Email",
    "contact_org": null,
@@ -3223,7 +3272,14 @@
    "next_step": "Reply to the lister",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/913-English-Dr-Aubrey-TX-76227/336795919_zpid/"
-  }
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hearted",
+   "reply_received",
+   "your_turn",
+   "good_value"
+  ]
  },
  {
   "key": "944 glover dr|aubrey",
@@ -3256,10 +3312,10 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
+  "conversation": null,
   "move_in_fit": "unconfirmed",
   "tags": [
    "hearted"
-  ],
-  "conversation": null
+  ]
  }
 ]
