@@ -2912,7 +2912,7 @@
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
-  "last_message_date": "2026-12-07",
+  "last_message_date": "2026-12-08",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -2931,12 +2931,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": "The Rental Manager",
-   "last_message_at": "2026-12-07T09:29:00-06:00",
+   "last_message_at": "2026-12-08T11:45:00-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Asked for a good phone number to reach you this morning",
+   "last_message_summary": "Follow-up check-in after your reply: any questions; offers to set up a chat or tour (no time given)",
    "turn": "your_turn",
    "status_label": "Reply waiting on Will",
-   "next_step": "Reply with a phone number or answer on Zillow",
+   "next_step": "Reply with a tour or chat time, or pass",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/790-Dulaney-Ct-Prosper-TX-75078/333489303_zpid/"
   }
