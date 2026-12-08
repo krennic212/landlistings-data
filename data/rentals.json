@@ -52222,7 +52222,7 @@
   "last_message_date": "2026-12-08",
   "tour_at": "2026-12-08T18:00:00-06:00",
   "tour_end": null,
-  "tour_confirmed": false,
+  "tour_confirmed": true,
   "tour_label": "Self-guided lockbox (code lasts to end of day Dec 8)",
   "tour_time_unverified": false,
   "has_offer": true,
