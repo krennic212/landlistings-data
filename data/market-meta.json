@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T12:51:00-06:00",
- "updated_label": "Dec 8, 2026, 12:51 PM CT",
+ "updatedAt": "2026-12-08T13:02:00-06:00",
+ "updated_label": "Dec 8, 2026, 1:02 PM CT",
  "rentals_count": 732,
  "suvs_count": 503,
  "rentals_confirmed_appliances": 15,
@@ -38,12 +38,12 @@
  "rentals_tracker_count": 67,
  "rentals_hearted_count": 19,
  "rentals_status_inputs": {
-  "all_conversations.csv": "2026-12-06T21:16-06:00",
+  "all_conversations.csv": "2026-12-08T13:01-06:00",
   "dead.csv": "2026-12-06T21:11-06:00",
-  "hearts.csv": "2026-12-06T21:11-06:00",
+  "hearts.csv": "2026-12-08T13:01-06:00",
   "hearts_urls_seed.csv": "2026-12-03T15:42-06:00",
   "offers.csv": "2026-12-06T21:11-06:00",
-  "scheduled_tours.csv": "2026-12-06T21:11-06:00",
+  "scheduled_tours.csv": "2026-12-08T13:02-06:00",
   "toured.csv": "2026-12-06T21:11-06:00"
  },
  "rentals_kitchen_photos": 629
