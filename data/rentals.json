@@ -8312,12 +8312,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-08",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -8332,12 +8332,25 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
-   "great_value"
+   "great_value",
+   "reply_received",
+   "your_turn"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/87059cf36a4ab0a304b444f5c99f355c-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-08T14:21:00-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Offered to show it today, Tue Dec 8, at 3:45 or 4:15 PM (not booked)",
+   "turn": "your_turn",
+   "status_label": "Reply received",
+   "next_step": "Pick today 3:45 or 4:15 PM, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/14812-Southview-Trl-Little-Elm-TX-75068/120759135_zpid/"
+  }
  },
  {
   "key": "817 partridge dr|aubrey",
@@ -45011,12 +45024,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-08T13:34:00-06:00",
+   "last_message_at": "2026-12-08T14:22:00-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Offered a guided tour Wed Dec 9 between 4 and 6 PM (or today 5 PM); owner lives there; listing shows Off Market",
+   "last_message_summary": "Can do a guided tour tomorrow (Wed Dec 9) or Thursday (Dec 10); asks you to let them know so they can plan; says others are looking",
    "turn": "your_turn",
    "status_label": "Offer · Will to decide",
-   "next_step": "Pick a Wed 4-6 PM tour time, or pass",
+   "next_step": "Pick Wed Dec 9 or Thu Dec 10, or pass",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/442058944_zpid/"
   }

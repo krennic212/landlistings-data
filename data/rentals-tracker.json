@@ -2954,12 +2954,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-08T13:34:00-06:00",
+   "last_message_at": "2026-12-08T14:22:00-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Offered a guided tour Wed Dec 9 between 4 and 6 PM (or today 5 PM); owner lives there; listing shows Off Market",
+   "last_message_summary": "Can do a guided tour tomorrow (Wed Dec 9) or Thursday (Dec 10); asks you to let them know so they can plan; says others are looking",
    "turn": "your_turn",
    "status_label": "Offer · Will to decide",
-   "next_step": "Pick a Wed 4-6 PM tour time, or pass",
+   "next_step": "Pick Wed Dec 9 or Thu Dec 10, or pass",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/442058944_zpid/",
    "thread_url": "https://www.zillow.com/renter-hub/inbox/4255803785308768016"
@@ -3497,6 +3497,56 @@
    "contacted",
    "their_turn",
    "move_in_fits"
+  ]
+ },
+ {
+  "key": "14812 southview trl|little elm",
+  "address": "14812 Southview Trl",
+  "city": "Little Elm",
+  "state": "TX",
+  "rent": 2200,
+  "beds_baths": "3/2",
+  "url": "https://www.zillow.com/homedetails/14812-Southview-Trl-Little-Elm-TX-75068/120759135_zpid/",
+  "lat": 33.195984,
+  "lon": -96.88661,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-08",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-08T14:21:00-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Offered to show it today, Tue Dec 8, at 3:45 or 4:15 PM (not booked)",
+   "turn": "your_turn",
+   "status_label": "Reply received",
+   "next_step": "Pick today 3:45 or 4:15 PM, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/14812-Southview-Trl-Little-Elm-TX-75068/120759135_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "great_value",
+   "reply_received",
+   "your_turn"
   ]
  }
 ]
