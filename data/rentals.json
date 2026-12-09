@@ -966,16 +966,16 @@
     "text": "1.51 mi from Windsong Ranch"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-09T16:29:00-06:00",
   "hearted": false,
-  "hidden": false,
-  "status": "none",
+  "hidden": true,
+  "status": "unavailable",
   "turn": null,
-  "messaged": false,
+  "messaged": true,
   "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "last_message_by": "you",
+  "last_message_date": "2026-12-09",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -990,12 +990,26 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "hidden",
+   "off_market",
+   "unavailable",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/c08a7b96375d0e61d155569d79e485f5-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "eye",
-  "conversation": null
+  "conversation": {
+   "channel": null,
+   "contact_org": null,
+   "last_message_at": "2026-12-09",
+   "last_message_by": "you",
+   "last_message_summary": "Leased; no longer available",
+   "turn": null,
+   "status_label": "No longer available",
+   "next_step": "None (leased)",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1304-Coyote-Rdg-Aubrey-TX-76227/336794725_zpid/"
+  }
  },
  {
   "key": "1236 rosebush rd|aubrey",

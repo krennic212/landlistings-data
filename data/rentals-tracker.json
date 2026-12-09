@@ -3814,5 +3814,57 @@
    "good_value",
    "appliances_unknown"
   ]
+ },
+ {
+  "key": "1304 coyote ridge|aubrey",
+  "address": "1304 Coyote Ridge",
+  "city": "Aubrey",
+  "state": "TX",
+  "rent": 2200,
+  "beds_baths": "4/2",
+  "url": "https://www.zillow.com/homedetails/1304-Coyote-Rdg-Aubrey-TX-76227/336794725_zpid/",
+  "lat": 33.2508,
+  "lon": -96.90618,
+  "price_drop_from": null,
+  "off_market": true,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": true,
+  "status": "unavailable",
+  "turn": null,
+  "messaged": true,
+  "replied": false,
+  "last_message_by": "you",
+  "last_message_date": "2026-12-09",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "conversation": {
+   "channel": null,
+   "contact_org": null,
+   "last_message_at": "2026-12-09",
+   "last_message_by": "you",
+   "last_message_summary": "Leased; no longer available",
+   "turn": null,
+   "status_label": "No longer available",
+   "next_step": "None (leased)",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1304-Coyote-Rdg-Aubrey-TX-76227/336794725_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "hidden",
+   "off_market",
+   "unavailable",
+   "light_kitchen",
+   "appliances_unknown"
+  ]
  }
 ]
