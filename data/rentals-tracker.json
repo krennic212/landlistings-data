@@ -3004,12 +3004,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-08T14:22:00-06:00",
+   "last_message_at": "2026-12-08T17:54:51-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Can do a guided tour tomorrow (Wed Dec 9) or Thursday (Dec 10); asks you to let them know so they can plan; says others are looking",
+   "last_message_summary": "Followed up at 5:54 PM CT asking you to confirm the guided tour for Wed Dec 9 or Thu Dec 10",
    "turn": "your_turn",
    "status_label": "Offer · Will to decide",
-   "next_step": "Pick Wed Dec 9 or Thu Dec 10, or pass",
+   "next_step": "Confirm Wed Dec 9 or Thu Dec 10, or pass",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/442058944_zpid/",
    "thread_url": "https://www.zillow.com/renter-hub/inbox/4255803785308768016"
