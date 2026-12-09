@@ -1204,12 +1204,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-09T16:21:44-06:00",
+   "last_message_at": "2026-12-09T16:30:33-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Landlord will show the home at 5 PM and asks if you are available (day not stated, likely today Wed Dec 9)",
+   "last_message_summary": "Landlord corrected the showing to Friday Dec 11, 5 PM (was 5 PM, day not stated); asks if you are available",
    "turn": "your_turn",
    "status_label": "Reply waiting on Will",
-   "next_step": "Reply soon: can you make 5 PM?",
+   "next_step": "Reply: does Friday Dec 11, 5 PM work?",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1241-Vernon-Dr-Providence-Village-TX-76227/338516759_zpid/"
   }
