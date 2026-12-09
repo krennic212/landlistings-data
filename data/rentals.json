@@ -52218,7 +52218,7 @@
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
-  "last_message_date": "2026-12-08",
+  "last_message_date": "2026-12-09",
   "tour_at": "2026-12-08T18:00:00-06:00",
   "tour_end": null,
   "tour_confirmed": true,
@@ -52247,12 +52247,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": "Fowler Property Management",
-   "last_message_at": "2026-12-08T14:10:00-06:00",
+   "last_message_at": "2026-12-09T10:06:44-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Lockbox code for the self-showing; lister says it is programmed to last until end of day today (Dec 8); you asked for 6:00 PM",
+   "last_message_summary": "Followed up Wed Dec 9, 10:06 AM CT asking whether you were able to tour yesterday afternoon (Tue Dec 8) and for any feedback to pass to the owner",
    "turn": "your_turn",
    "status_label": "Tour scheduled",
-   "next_step": "Self-show today with the lockbox code; return the key after",
+   "next_step": "Reply: say whether you toured Tue Dec 8 afternoon and share any feedback for the owner",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/16012-Alvarado-Dr-Prosper-TX-75078/89529705_zpid/"
   }
