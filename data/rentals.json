@@ -1159,12 +1159,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-09",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -1180,12 +1180,25 @@
   "site_added_at": null,
   "tags": [
    "light_kitchen",
-   "good_value"
+   "good_value",
+   "reply_received",
+   "your_turn"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/04bf7b523eb1cf9acfab301ff238d165-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "eye",
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-09T16:21:44-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord will show the home at 5 PM and asks if you are available (day not stated, likely today Wed Dec 9)",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Reply soon: can you make 5 PM?",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1241-Vernon-Dr-Providence-Village-TX-76227/338516759_zpid/"
+  }
  },
  {
   "key": "2757 tobias ln|aubrey",
@@ -6838,12 +6851,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-09",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -6859,12 +6872,25 @@
   "site_added_at": null,
   "tags": [
    "light_kitchen",
-   "move_in_fits"
+   "move_in_fits",
+   "reply_received",
+   "your_turn"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/674d292ace3debad9de19600ef64753f-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-09T16:14:02-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord says yes and asks if tomorrow (Thu Dec 10) works for a showing; no time given",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Reply: yes/no on tomorrow and a time, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/2404-Castle-Creek-Dr-Little-Elm-TX-75068/96621244_zpid/"
+  }
  },
  {
   "key": "1549 vattier st|little elm",
@@ -8041,16 +8067,16 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
-  "tour_at": null,
-  "tour_end": null,
-  "tour_confirmed": null,
-  "tour_label": null,
+  "status": "tour_scheduled",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-09",
+  "tour_at": "2026-12-10T18:00:00-06:00",
+  "tour_end": "2026-12-10T18:30:00-06:00",
+  "tour_confirmed": true,
+  "tour_label": "Thu Dec 10, 6:00–6:30 PM CT (confirmed)",
   "tour_time_unverified": false,
   "has_offer": false,
   "offer_low": null,
@@ -8063,12 +8089,26 @@
   "tags": [
    "price_drop",
    "light_kitchen",
-   "good_value"
+   "good_value",
+   "tour_scheduled",
+   "upcoming_tour",
+   "your_turn"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/ddc06753db61df12c45c38c171bc990e-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-09T16:18:24-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Tour booked for Thu Dec 10, 6:00 PM (in person, confirmed)",
+   "turn": "your_turn",
+   "status_label": "Tour scheduled",
+   "next_step": "Tour Thu Dec 10, 6:00 PM (confirmed)",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1500-Mockingbird-Dr-Aubrey-TX-76227/96624228_zpid/"
+  }
  },
  {
   "key": "1209 canvasback|aubrey",
