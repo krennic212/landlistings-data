@@ -75233,16 +75233,16 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
+  "status": "tour_scheduled",
+  "turn": "their_turn",
+  "messaged": true,
   "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
-  "tour_at": null,
+  "last_message_by": "you",
+  "last_message_date": "2026-12-09",
+  "tour_at": "2026-12-12T14:00:00-06:00",
   "tour_end": null,
-  "tour_confirmed": null,
-  "tour_label": null,
+  "tour_confirmed": false,
+  "tour_label": "Sat Dec 12, 2:00 PM CT (requested, pending)",
   "tour_time_unverified": false,
   "has_offer": false,
   "offer_low": null,
@@ -75254,12 +75254,26 @@
   "site_added_at": "2026-12-08T12:51:00-06:00",
   "tags": [
    "new",
-   "no_kitchen_photo"
+   "no_kitchen_photo",
+   "tour_scheduled",
+   "upcoming_tour",
+   "their_turn"
   ],
   "kitchen_photo_url": null,
   "kitchen_photo_source": null,
   "kitchen_photo_verified": null,
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-09T16:11:31-06:00",
+   "last_message_by": "you",
+   "last_message_summary": "Tour requested for Sat Dec 12 at 2:00 PM (pending confirmation)",
+   "turn": "their_turn",
+   "status_label": "Tour scheduled",
+   "next_step": "Wait for tour confirmation",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/2229-Casinos-Dr-Little-Elm-TX-75068/249594101_zpid/"
+  }
  },
  {
   "key": "2713 holland ct|celina",

@@ -3609,5 +3609,52 @@
    "your_turn",
    "appliances_unknown"
   ]
+ },
+ {
+  "key": "2229 casinos dr|little elm",
+  "address": "2229 Casinos Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "rent": 2600,
+  "beds_baths": "4/3",
+  "url": "https://www.zillow.com/homedetails/2229-Casinos-Dr-Little-Elm-TX-75068/249594101_zpid/?altId=100066001_6433c4b845c887f1cd13dde7d23390f30e37089f731ea98832eb0ce3ab909224",
+  "lat": 33.19162,
+  "lon": -96.93018,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": false,
+  "status": "tour_scheduled",
+  "turn": "their_turn",
+  "messaged": true,
+  "replied": false,
+  "last_message_by": "you",
+  "last_message_date": "2026-12-09",
+  "tour_at": "2026-12-12T14:00:00-06:00",
+  "tour_end": null,
+  "tour_confirmed": false,
+  "tour_label": "Sat Dec 12, 2:00 PM CT (requested, pending)",
+  "tour_time_unverified": false,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-09T16:11:31-06:00",
+   "last_message_by": "you",
+   "last_message_summary": "Tour requested for Sat Dec 12 at 2:00 PM (pending confirmation)",
+   "turn": "their_turn",
+   "status_label": "Tour scheduled",
+   "next_step": "Wait for tour confirmation",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/2229-Casinos-Dr-Little-Elm-TX-75068/249594101_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "tour_scheduled",
+   "upcoming_tour",
+   "their_turn",
+   "new",
+   "appliances_unknown"
+  ]
  }
 ]
