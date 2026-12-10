@@ -1163,9 +1163,9 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-10T13:23:47-06:00",
+   "last_message_at": "2026-12-10T17:26:32-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Landlord confirms a tour for Fri Dec 11, 5:00 PM",
+   "last_message_summary": "Landlord follows up: great, see you. Tour still Fri Dec 11, 5:00 PM (confirmed)",
    "turn": "your_turn",
    "status_label": "Tour scheduled",
    "next_step": "Tour Fri Dec 11, 5:00 PM (confirmed)",
