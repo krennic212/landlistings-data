@@ -8091,7 +8091,7 @@
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
-  "last_message_date": "2026-12-09",
+  "last_message_date": "2026-12-10",
   "tour_at": "2026-12-10T18:00:00-06:00",
   "tour_end": "2026-12-10T18:30:00-06:00",
   "tour_confirmed": true,
@@ -8119,12 +8119,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-09T16:18:24-06:00",
+   "last_message_at": "2026-12-10T17:14:00-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Tour booked for Thu Dec 10, 6:00 PM (in person, confirmed)",
+   "last_message_summary": "Owner says she can make 6:30 PM and asks for a text about 15 minutes before you arrive (booked tour was 6:00 PM)",
    "turn": "your_turn",
    "status_label": "Tour scheduled",
-   "next_step": "Tour Thu Dec 10, 6:00 PM (confirmed)",
+   "next_step": "Tour Thu Dec 10: booked 6:00 PM, owner says she can make 6:30 PM; text her about 15 min before arrival",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1500-Mockingbird-Dr-Aubrey-TX-76227/96624228_zpid/"
   }
