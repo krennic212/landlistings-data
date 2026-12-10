@@ -1774,13 +1774,13 @@
   "city": "Aubrey",
   "state": "TX",
   "zip": "76227",
-  "rent": 2250,
-  "rent_max": 2250,
+  "rent": 2100,
+  "rent_max": 2100,
   "beds": 3,
   "baths": 2,
   "sqft": 1584,
   "sqft_max": null,
-  "price_per_sqft": 1.42,
+  "price_per_sqft": 1.33,
   "type": "House",
   "community": "Not listed",
   "miles_to_windsong": 1.85,
@@ -1791,13 +1791,13 @@
   "pets": "Not listed",
   "move_in_special": "Not listed",
   "appliances_confirmed": false,
-  "appliances_status": "not listed",
-  "appliance_note": "W/D + fridge not listed",
+  "appliances_status": "washer/dryer confirmed, no fridge",
+  "appliance_note": "Per Will: no fridge, has laundry",
   "kitchen_cabinets": "light",
-  "days_on_market": 82,
+  "days_on_market": 0,
   "is_new": false,
-  "price_drop": false,
-  "prev_rent": null,
+  "price_drop": true,
+  "prev_rent": 2250,
   "first_seen": "2026-11-12",
   "lat": 33.233707,
   "lon": -96.90532,
@@ -1817,15 +1817,19 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.19/sqft above 71 similar 3-bed homes in Aubrey (median $1.23)"
-   },
-   {
-    "mark": "✗",
-    "text": "$165/mo above their median rent"
+    "text": "$0.14/sqft above 43 similar 3-bed homes in Aubrey (median $1.19)"
    },
    {
     "mark": "✓",
-    "text": "1.85 mi from Windsong Ranch"
+    "text": "$95/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $150 (was $2,250)"
+   },
+   {
+    "mark": "✓",
+    "text": "1.82 mi from Windsong Ranch"
    }
   ],
   "off_market": false,
@@ -1852,7 +1856,8 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
-   "light_kitchen"
+   "light_kitchen",
+   "price_drop"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/9530e1ab1ed99f3e233ff31a38e156e1-p_e.jpg",
   "kitchen_photo_source": "Zillow",
