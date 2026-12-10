@@ -6870,7 +6870,7 @@
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
-  "last_message_date": "2026-12-09",
+  "last_message_date": "2026-12-10",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -6896,12 +6896,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-09T16:14:02-06:00",
+   "last_message_at": "2026-12-10T06:14:46-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Landlord says yes and asks if tomorrow (Thu Dec 10) works for a showing; no time given",
+   "last_message_summary": "Landlord says they have time today (Thu Dec 10) to show the home and asks if Will is available; no time given",
    "turn": "your_turn",
    "status_label": "Reply waiting on Will",
-   "next_step": "Reply: yes/no on tomorrow and a time, or pass",
+   "next_step": "Reply today: are you available today, and what time? Or pass",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/2404-Castle-Creek-Dr-Little-Elm-TX-75068/96621244_zpid/"
   }
