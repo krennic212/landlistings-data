@@ -50231,7 +50231,7 @@
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
-  "last_message_date": "2026-12-08",
+  "last_message_date": "2026-12-09",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -50257,12 +50257,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-08T15:06:00-06:00",
+   "last_message_at": "2026-12-09T18:51:41-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "$2,300 conditional offer; landlord can only show on weekends, asks if that works",
+   "last_message_summary": "$2,300 conditional offer; landlord offers a tour this Saturday (Sat Dec 12) after 12 PM, asks if that works",
    "turn": "your_turn",
    "status_label": "Offer · Will to decide",
-   "next_step": "Reply with a weekend tour day/time, or pass",
+   "next_step": "Reply: does Sat Dec 12 after 12 PM work?",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/6425-Windsor-Ln-Aubrey-TX-76227/2054765750_zpid/"
   }
