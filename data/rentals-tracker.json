@@ -3865,5 +3865,53 @@
    "light_kitchen",
    "appliances_unknown"
   ]
+ },
+ {
+  "key": "1300 renoir dr|little elm",
+  "address": "1300 Renoir Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "rent": 2395,
+  "beds_baths": "4/3",
+  "url": "https://www.zillow.com/homedetails/1300-Renoir-Dr-Little-Elm-TX-75068/2084653264_zpid/",
+  "lat": 33.203114,
+  "lon": -96.942474,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": false,
+  "status": "tour_scheduled",
+  "turn": "their_turn",
+  "messaged": true,
+  "replied": false,
+  "last_message_by": "you",
+  "last_message_date": "2026-12-11",
+  "tour_at": "2026-12-12T10:00:00-06:00",
+  "tour_end": null,
+  "tour_confirmed": false,
+  "tour_label": "Sat Dec 12, 10:00 AM CT (requested, pending)",
+  "tour_time_unverified": false,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-11T15:30:51-06:00",
+   "last_message_by": "you",
+   "last_message_summary": "Tour requested for Sat Dec 12 at 10:00 AM (pending confirmation)",
+   "turn": "their_turn",
+   "status_label": "Tour scheduled",
+   "next_step": "Wait for tour confirmation",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1300-Renoir-Dr-Little-Elm-TX-75068/2084653264_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "tour_scheduled",
+   "upcoming_tour",
+   "their_turn",
+   "deadline",
+   "good_value"
+  ],
+  "deadline_text": "About Sat Dec 12, 10:00 AM CT (tour time)"
  }
 ]
