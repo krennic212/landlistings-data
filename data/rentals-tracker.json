@@ -3882,25 +3882,25 @@
   "hearted": false,
   "hidden": false,
   "status": "tour_scheduled",
-  "turn": "their_turn",
+  "turn": "your_turn",
   "messaged": true,
-  "replied": false,
-  "last_message_by": "you",
+  "replied": true,
+  "last_message_by": "them",
   "last_message_date": "2026-12-11",
   "tour_at": "2026-12-12T10:00:00-06:00",
-  "tour_end": null,
-  "tour_confirmed": false,
-  "tour_label": "Sat Dec 12, 10:00 AM CT (requested, pending)",
+  "tour_end": "2026-12-12T10:30:00-06:00",
+  "tour_confirmed": true,
+  "tour_label": "Sat Dec 12, 10:00-10:30 AM CT (confirmed; owner meets you)",
   "tour_time_unverified": false,
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-11T15:30:51-06:00",
-   "last_message_by": "you",
-   "last_message_summary": "Tour requested for Sat Dec 12 at 10:00 AM (pending confirmation)",
-   "turn": "their_turn",
+   "last_message_at": "2026-12-11T16:43:48-06:00",
+   "last_message_by": "them",
+   "last_message_summary": "Tour confirmed Sat Dec 12, 10:00-10:30 AM; owner will meet you; call for access code",
+   "turn": "your_turn",
    "status_label": "Tour scheduled",
-   "next_step": "Wait for tour confirmation",
+   "next_step": "Call for the access code before the tour",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1300-Renoir-Dr-Little-Elm-TX-75068/2084653264_zpid/"
   },
@@ -3908,10 +3908,9 @@
   "tags": [
    "tour_scheduled",
    "upcoming_tour",
-   "their_turn",
-   "deadline",
+   "your_turn",
    "good_value"
   ],
-  "deadline_text": "About Sat Dec 12, 10:00 AM CT (tour time)"
+  "deadline_text": null
  }
 ]
