@@ -1,7 +1,7 @@
 {
  "updatedAt": "2026-12-10T18:44:00-06:00",
  "updated_label": "Dec 10, 2026, 6:44 PM CT",
- "rentals_count": 732,
+ "rentals_count": 794,
  "suvs_count": 503,
  "rentals_confirmed_appliances": 15,
  "suvs_carplay_confirmed": 4,
@@ -34,7 +34,7 @@
  },
  "notes": "Rentals from the scan of Dec 8, 2026, 11:12 AM CT (written by Butcher; off_market true = no longer listed, rows are never deleted); SUVs from the scan noted in suvs_scanned. Nothing is invented: unknown text is \"Not listed\", unknown numbers are null, photos are the listings' own photo URLs.",
  "rentals_off_market_count": 86,
- "rentals_total_rows": 818,
+ "rentals_total_rows": 880,
  "rentals_tracker_count": 67,
  "rentals_hearted_count": 19,
  "rentals_status_inputs": {
