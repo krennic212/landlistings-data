@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T12:15:00-06:00",
- "updated_label": "Dec 12, 2026, 12:15 PM CT",
+ "updatedAt": "2026-12-12T12:34:00-06:00",
+ "updated_label": "Dec 12, 2026, 12:34 PM CT",
  "rentals_count": 785,
  "suvs_count": 503,
  "rentals_confirmed_appliances": 22,
@@ -35,15 +35,15 @@
  "notes": "Rentals from the scan of Dec 12, 2026, 7:05 AM CT (written by Butcher; off_market true = no longer listed, rows are never deleted); SUVs from the scan noted in suvs_scanned. Nothing is invented: unknown text is \"Not listed\", unknown numbers are null, photos are the listings' own photo URLs.",
  "rentals_off_market_count": 201,
  "rentals_total_rows": 986,
- "rentals_tracker_count": 82,
+ "rentals_tracker_count": 85,
  "rentals_hearted_count": 18,
  "rentals_status_inputs": {
-  "all_conversations.csv": "2026-12-12T08:04-06:00",
+  "all_conversations.csv": "2026-12-12T12:12-06:00",
   "dead.csv": "2026-12-12T07:08-06:00",
-  "hearts.csv": "2026-12-12T07:08-06:00",
+  "hearts.csv": "2026-12-12T12:12-06:00",
   "hearts_urls_seed.csv": "2026-12-10T07:55-06:00",
-  "offers.csv": "2026-12-12T07:08-06:00",
-  "scheduled_tours.csv": "2026-12-12T08:04-06:00",
+  "offers.csv": "2026-12-12T12:04-06:00",
+  "scheduled_tours.csv": "2026-12-12T12:12-06:00",
   "toured.csv": "2026-12-12T07:08-06:00"
  },
  "rentals_kitchen_photos": 629

@@ -237,7 +237,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$/sqft in line with 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -437,7 +437,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.12/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.11/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -858,7 +858,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.20/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.19/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -972,11 +972,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.08/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$300/mo below their median rent"
+    "text": "$295/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -1281,7 +1281,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.08/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -1467,7 +1467,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.09/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.09/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -1842,7 +1842,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.12/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.12/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -2037,11 +2037,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$0.12/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$155/mo below their median rent"
+    "text": "$180/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -2128,7 +2128,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.12/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -2241,11 +2241,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$505/mo below their median rent"
+    "text": "$500/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -2353,11 +2353,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.12/sqft below 16 similar 4+ bed homes in Prosper (median $1.18)"
+    "text": "$0.10/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
    },
    {
     "mark": "✓",
-    "text": "$450/mo below their median rent"
+    "text": "$500/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -2447,7 +2447,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.05/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.04/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -2758,11 +2758,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.29/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.28/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$405/mo below their median rent"
+    "text": "$400/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -3037,11 +3037,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.12/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.12/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$245/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -3407,7 +3407,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$/sqft in line with 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -3695,7 +3695,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.05/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -4770,11 +4770,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.21/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.23/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$101/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -4861,7 +4861,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.10/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.12/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -4946,11 +4946,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.19/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -5617,7 +5617,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.27/sqft below 169 similar 3-bed homes within 4 mi (median $1.27)"
+    "text": "$0.25/sqft below 191 similar 3-bed homes within 4 mi (median $1.25)"
    },
    {
     "mark": "✓",
@@ -5704,11 +5704,11 @@
    "https://photos.zillowstatic.com/fp/203fa87fc3634080cb6497c0efeca2cd-p_e.jpg",
    "https://photos.zillowstatic.com/fp/6cab6cf7f997b890801a193deaf636d0-p_e.jpg"
   ],
-  "value_tier": "Good value",
+  "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.06/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "mark": "•",
+    "text": "$/sqft in line with 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -5742,9 +5742,7 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [
-   "good_value"
-  ],
+  "tags": [],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/203fa87fc3634080cb6497c0efeca2cd-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -6077,7 +6075,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.32/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.31/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -6168,7 +6166,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 19 similar 3-bed homes within 4 mi (median $1.29)"
+    "text": "$0.16/sqft below 24 similar 3-bed homes within 4 mi (median $1.30)"
    },
    {
     "mark": "✓",
@@ -6365,7 +6363,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.16/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.16/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -6454,7 +6452,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -6635,11 +6633,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.09/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -6726,7 +6720,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.11/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.11/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -6815,11 +6809,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.11/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.13/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$248/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -6906,7 +6900,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.43/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.45/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -7376,15 +7370,15 @@
    "https://photos.zillowstatic.com/fp/d373940d93b4e93861e6352d020da28d-p_e.jpg",
    "https://photos.zillowstatic.com/fp/78ed5e07a5adf401712393477b8a6d8b-p_e.jpg"
   ],
-  "value_tier": "Great value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.18/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.14/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$200/mo below their median rent"
+    "text": "$198/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -7415,7 +7409,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
-   "great_value"
+   "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/d373940d93b4e93861e6352d020da28d-p_e.jpg",
   "kitchen_photo_source": "Zillow",
@@ -7654,12 +7648,12 @@
   "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 25 similar 4+ bed homes within 4 mi (median $1.18)"
+    "mark": "✗",
+    "text": "$0.03/sqft above 34 similar 4+ bed homes within 4 mi (median $1.16)"
    },
    {
     "mark": "✓",
-    "text": "$655/mo below their median rent"
+    "text": "$552/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -8130,7 +8124,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$/sqft in line with 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -8234,11 +8228,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.33/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.32/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$405/mo below their median rent"
+    "text": "$400/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -8325,7 +8319,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.12/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.11/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -8412,11 +8406,11 @@
    "https://photos.zillowstatic.com/fp/87059cf36a4ab0a304b444f5c99f355c-p_e.jpg",
    "https://photos.zillowstatic.com/fp/0a36d9d2ea0349165288d34d7126e86d-p_e.jpg"
   ],
-  "value_tier": "Great value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.16/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.12/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -8449,7 +8443,7 @@
   "tags": [
    "toured",
    "your_turn",
-   "great_value"
+   "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/87059cf36a4ab0a304b444f5c99f355c-p_e.jpg",
   "kitchen_photo_source": "Zillow",
@@ -8697,11 +8691,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.09/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$330/mo below their median rent"
+    "text": "$328/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -8792,7 +8786,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.33/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.32/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -8987,15 +8981,15 @@
    "https://photos.zillowstatic.com/fp/63c757c8a8fcf85d1729897212f3e8fb-p_e.jpg",
    "https://photos.zillowstatic.com/fp/4f2b24b33fcd46960ff247e5fa5147cb-p_e.jpg"
   ],
-  "value_tier": "Good value",
+  "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.04/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "mark": "•",
+    "text": "$/sqft in line with 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$75/mo below their median rent"
+    "text": "$72/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -9025,9 +9019,7 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [
-   "good_value"
-  ],
+  "tags": [],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/63c757c8a8fcf85d1729897212f3e8fb-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -9082,11 +9074,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.21/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.17/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$200/mo below their median rent"
+    "text": "$198/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -9725,11 +9717,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.11/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$248/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -10095,11 +10087,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.19/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.15/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$215/mo below their median rent"
+    "text": "$212/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -10276,12 +10268,12 @@
   "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "mark": "✗",
+    "text": "$0.05/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$248/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -11285,15 +11277,15 @@
    "https://photos.zillowstatic.com/fp/37e2bf1b9fcc3ebe49e5c753e17721fd-p_e.jpg",
    "https://photos.zillowstatic.com/fp/47614b2d7ca0165433532004f9087c1b-p_e.jpg"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Poor value",
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.16/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$110/mo below their median rent"
+    "text": "$108/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -11939,11 +11931,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.14/sqft below 14 similar 4+ bed homes within 4 mi (median $1.24)"
+    "text": "$0.12/sqft below 19 similar 4+ bed homes within 4 mi (median $1.22)"
    },
    {
     "mark": "✓",
-    "text": "$472/mo below their median rent"
+    "text": "$395/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -12032,7 +12024,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 120 similar 3-bed homes within 4 mi (median $1.24)"
+    "text": "$0.06/sqft above 137 similar 3-bed homes within 4 mi (median $1.24)"
    },
    {
     "mark": "✗",
@@ -12407,7 +12399,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.20/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.16/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -12590,7 +12582,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.06/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -12874,11 +12866,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.14/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.10/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$150/mo below their median rent"
+    "text": "$148/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -13241,7 +13233,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.38/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.38/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -13332,11 +13324,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.11/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.13/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -13423,7 +13415,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.19/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.21/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -13514,11 +13506,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.11/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$105/mo below their median rent"
+    "text": "$102/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -13607,7 +13599,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.06/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -13786,11 +13778,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$/sqft in line with 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$301/mo below their median rent"
+    "text": "$298/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -14074,7 +14066,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.07/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.06/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -14167,7 +14159,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.21/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.20/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -14347,7 +14339,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -14442,7 +14434,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.12/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -14535,7 +14527,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.05/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -14717,11 +14709,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.09/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$105/mo below their median rent"
+    "text": "$102/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -14810,7 +14802,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -14901,11 +14893,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.10/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$300/mo below their median rent"
+    "text": "$298/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -15077,15 +15069,15 @@
    "https://photos.zillowstatic.com/fp/2ee38529a1a0ae6a086905da3e5a88cc-p_e.jpg",
    "https://photos.zillowstatic.com/fp/d839e0980537d432d042a9395471084a-p_e.jpg"
   ],
-  "value_tier": "Great value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.16/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.12/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -15116,7 +15108,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
-   "great_value"
+   "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/8e31ddd1d767b730570d8804c9605392-p_e.jpg",
   "kitchen_photo_source": "Zillow",
@@ -15173,11 +15165,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.19/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.21/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$137/mo below their median rent"
+    "text": "$134/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -15262,7 +15254,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -15353,7 +15345,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.12/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.12/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -15442,11 +15434,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.38/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.34/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$200/mo below their median rent"
+    "text": "$198/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -15533,7 +15525,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.11/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.11/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -15623,7 +15615,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.07/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -15716,11 +15708,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.14/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.10/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$75/mo below their median rent"
+    "text": "$72/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -15811,7 +15803,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.33/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.32/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -15907,11 +15899,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.11/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -15996,15 +15988,15 @@
    "https://photos.zillowstatic.com/fp/5ae6d73b248190722b6fa98f5c4e2a0e-p_e.jpg",
    "https://photos.zillowstatic.com/fp/ba7138ef86f7a9b28b8793d7be288fa0-p_e.jpg"
   ],
-  "value_tier": "Great value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.16/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.12/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$350/mo below their median rent"
+    "text": "$348/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -16035,7 +16027,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
-   "great_value"
+   "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/5ae6d73b248190722b6fa98f5c4e2a0e-p_e.jpg",
   "kitchen_photo_source": "Zillow",
@@ -16183,11 +16175,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.09/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$301/mo below their median rent"
+    "text": "$298/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -16276,7 +16268,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.10/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -16644,11 +16636,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.28/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.24/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$60/mo below their median rent"
+    "text": "$58/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -16919,8 +16911,8 @@
   "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "mark": "✗",
+    "text": "$0.05/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -17097,7 +17089,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.21/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.23/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -17184,7 +17176,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -17274,11 +17266,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.07/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$305/mo below their median rent"
+    "text": "$302/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -17368,7 +17360,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.08/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -17549,7 +17541,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.20/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.19/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -17929,11 +17921,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.15/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.17/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -18018,11 +18010,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.19/sqft below 109 similar 4+ bed homes within 4 mi (median $1.12)"
+    "text": "$0.18/sqft below 122 similar 4+ bed homes within 4 mi (median $1.11)"
    },
    {
     "mark": "✓",
-    "text": "$275/mo below their median rent"
+    "text": "$225/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -18202,7 +18194,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.18/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.20/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -18287,15 +18279,15 @@
    "https://photos.zillowstatic.com/fp/b93d208e7dd9eea4720269089eb1cc78-p_e.jpg",
    "https://photos.zillowstatic.com/fp/8edd02d5a6211fb8bce2f141b884474f-p_e.jpg"
   ],
-  "value_tier": "Good value",
+  "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.05/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "mark": "•",
+    "text": "$/sqft in line with 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$200/mo below their median rent"
+    "text": "$198/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -18326,7 +18318,6 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
-   "good_value",
    "move_in_fits"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/b93d208e7dd9eea4720269089eb1cc78-p_e.jpg",
@@ -18385,7 +18376,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.07/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -18474,11 +18465,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.07/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$248/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -18567,7 +18558,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.17/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -19025,15 +19016,15 @@
    "https://photos.zillowstatic.com/fp/3bdb3a8817aa13d808db5779f5c4f476-p_e.jpg",
    "https://photos.zillowstatic.com/fp/565581f42beb61938cbd342745ecac46-p_e.jpg"
   ],
-  "value_tier": "Great value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.18/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.14/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$55/mo below their median rent"
+    "text": "$52/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -19066,7 +19057,7 @@
   "tags": [
    "contacted",
    "their_turn",
-   "great_value"
+   "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/f5b76828efd6a3670d635feaecf136b2-p_e.jpg",
   "kitchen_photo_source": "Zillow",
@@ -19133,11 +19124,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.17/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.17/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$520/mo below their median rent"
+    "text": "$522/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -19319,11 +19310,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$0.06/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$505/mo below their median rent"
+    "text": "$508/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -19595,11 +19586,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.23/sqft below 8 similar 3-bed homes in Celina (median $1.40)"
+    "text": "$0.21/sqft below 10 similar 3-bed homes in Celina (median $1.38)"
    },
    {
     "mark": "✓",
-    "text": "$488/mo below their median rent"
+    "text": "$376/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -20057,7 +20048,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.06/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -20148,11 +20139,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.09/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$405/mo below their median rent"
+    "text": "$400/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -20239,7 +20230,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.06/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -20332,7 +20323,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.15/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.17/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -21263,7 +21254,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.27/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.26/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -21823,7 +21814,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.12/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -22096,11 +22087,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.09/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✓",
-    "text": "$400/mo below their median rent"
+    "text": "$398/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -22933,7 +22924,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.14/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -23212,11 +23203,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.17/sqft below 8 similar 3-bed homes in Celina (median $1.40)"
+    "text": "$0.15/sqft below 10 similar 3-bed homes in Celina (median $1.38)"
    },
    {
     "mark": "✓",
-    "text": "$488/mo below their median rent"
+    "text": "$375/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -23486,11 +23477,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.25/sqft above 8 similar 3-bed homes in Celina (median $1.38)"
+    "text": "$0.33/sqft above 10 similar 3-bed homes in Celina (median $1.30)"
    },
    {
     "mark": "✓",
-    "text": "$188/mo below their median rent"
+    "text": "$50/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -23947,11 +23938,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.22/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.22/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$400/mo below their median rent"
+    "text": "$398/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -24131,7 +24122,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.08/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -24222,11 +24213,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.29/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.29/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$600/mo below their median rent"
+    "text": "$598/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -24497,7 +24488,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$150/mo below 57 similar 3-bed homes in Frisco"
+    "text": "$148/mo below 58 similar 3-bed homes in Frisco"
    },
    {
     "mark": "✗",
@@ -24681,11 +24672,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$/sqft in line with 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$162/mo below their median rent"
+    "text": "$145/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -24862,11 +24853,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.21/sqft below 22 similar 3-bed homes in McKinney (median $1.37)"
+    "text": "$0.21/sqft below 24 similar 3-bed homes in McKinney (median $1.37)"
    },
    {
     "mark": "✓",
-    "text": "$162/mo below their median rent"
+    "text": "$145/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -25508,11 +25499,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$/sqft in line with 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$162/mo below their median rent"
+    "text": "$145/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -25687,11 +25678,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.38/sqft below 22 similar 3-bed homes in McKinney (median $1.37)"
+    "text": "$0.38/sqft below 24 similar 3-bed homes in McKinney (median $1.37)"
    },
    {
     "mark": "✓",
-    "text": "$162/mo below their median rent"
+    "text": "$145/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -26783,11 +26774,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.53/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.53/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$155/mo below their median rent"
+    "text": "$152/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -26879,11 +26870,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.34/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.35/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$210/mo below their median rent"
+    "text": "$208/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -27155,11 +27146,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.48/sqft below 22 similar 3-bed homes in McKinney (median $1.37)"
+    "text": "$0.48/sqft below 24 similar 3-bed homes in McKinney (median $1.37)"
    },
    {
     "mark": "✓",
-    "text": "$162/mo below their median rent"
+    "text": "$145/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -27251,11 +27242,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.19/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.19/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$269/mo below their median rent"
+    "text": "$266/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -27632,11 +27623,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.10/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.11/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$350/mo below their median rent"
+    "text": "$348/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -28280,8 +28271,8 @@
   "value_tier": "Good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.04/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "mark": "•",
+    "text": "$/sqft in line with 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -28470,7 +28461,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.27/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.27/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -28565,11 +28556,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.26/sqft below 144 similar 3-bed homes within 4 mi (median $1.25)"
+    "text": "$0.25/sqft below 167 similar 3-bed homes within 4 mi (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$98/mo below their median rent"
+    "text": "$100/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -29594,7 +29585,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.05/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -29684,7 +29675,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$/sqft in line with 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -29957,11 +29948,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$0.16/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$275/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -30141,11 +30132,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$505/mo below their median rent"
+    "text": "$500/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -30515,11 +30506,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.20/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.16/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$300/mo below their median rent"
+    "text": "$298/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -30697,7 +30688,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.07/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -31056,7 +31047,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.07/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -31608,7 +31599,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.39/sqft above 56 similar 3-bed homes within 4 mi (median $1.24)"
+    "text": "$0.40/sqft above 59 similar 3-bed homes within 4 mi (median $1.23)"
    },
    {
     "mark": "✓",
@@ -31700,7 +31691,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.23/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.23/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -31709,10 +31700,6 @@
    {
     "mark": "✗",
     "text": "19 min drive to Jerry Bryant Elem."
-   },
-   {
-    "mark": "✗",
-    "text": "1,389 sq ft, smaller than most of them"
    }
   ],
   "off_market": false,
@@ -31796,7 +31783,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.33/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.33/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -31891,7 +31878,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.25/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.24/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -32078,7 +32065,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.08/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -32187,7 +32174,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.09/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -32210,7 +32197,7 @@
   "last_message_date": "2026-12-12",
   "tour_at": "2026-12-12T14:30:00-06:00",
   "tour_end": "2026-12-12T15:00:00-06:00",
-  "tour_confirmed": false,
+  "tour_confirmed": true,
   "tour_label": "Sat Dec 12, 2:30 PM CT (new time requested; pending owner)",
   "tour_time_unverified": false,
   "has_offer": false,
@@ -32235,12 +32222,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-01",
-   "last_message_by": "lister",
-   "last_message_summary": null,
-   "turn": "your_turn",
+   "last_message_at": "2026-12-12T09:26:09-06:00",
+   "last_message_by": "you",
+   "last_message_summary": "New tour time requested: Sat Dec 12, 2:30 PM (was 10:30 AM); pending owner",
+   "turn": "their_turn",
    "status_label": "Tour scheduled",
-   "next_step": "Tour Sat Dec 12, 10:30–11:00 AM CT",
+   "next_step": "Wait for the owner to confirm 2:30 PM",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/336793871_zpid/"
   }
@@ -32294,11 +32281,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$/sqft in line with 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$248/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -32382,7 +32369,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.16/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.16/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -32539,14 +32526,14 @@
   "school_miles": 4.85,
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "2026-12-01",
-  "pets": "Not listed",
+  "pets": "yes",
   "move_in_special": "Not listed",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
-  "appliance_note": "W/D + fridge not listed · Management company",
+  "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "dark",
-  "days_on_market": 0,
-  "is_new": true,
+  "days_on_market": 10,
+  "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-01",
@@ -32555,21 +32542,26 @@
   "url": "https://www.zillow.com/homedetails/721-Lancashire-Ln-Prosper-TX-75078/124903131_zpid/",
   "links": {
    "Zillow": "https://www.zillow.com/homedetails/721-Lancashire-Ln-Prosper-TX-75078/124903131_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Prosper/721-Lancashire-Ln-75078/home/109681566",
+   "Rent.com": "https://www.rent.com/r/721-lancashire-lane-prosper-tx-109681566",
    "Homes.com": "https://www.homes.com/property/721-lancashire-ln-prosper-tx/dl3zkth62sjq9/"
   },
   "sources": [
    "Zillow",
+   "Redfin",
+   "Rent.com",
    "Homes.com"
   ],
   "image_url": "https://photos.zillowstatic.com/fp/9a33305b8e5a69f8c0b95c69e1c7fcca-p_e.jpg",
   "photos": [
-   "https://photos.zillowstatic.com/fp/9a33305b8e5a69f8c0b95c69e1c7fcca-p_e.jpg"
+   "https://photos.zillowstatic.com/fp/9a33305b8e5a69f8c0b95c69e1c7fcca-p_e.jpg",
+   "https://photos.zillowstatic.com/fp/92f0f3e6c25946ad03be000309982c69-p_e.jpg"
   ],
   "value_tier": "Good value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 18 similar 4+ bed homes in Prosper (median $1.14)"
+    "mark": "✓",
+    "text": "$0.04/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
    },
    {
     "mark": "✓",
@@ -32604,7 +32596,6 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T15:43:00-06:00",
   "tags": [
-   "new",
    "contacted",
    "their_turn",
    "good_value"
@@ -32768,11 +32759,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.12/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.12/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$201/mo below their median rent"
+    "text": "$196/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -32857,11 +32848,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.27/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.27/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$205/mo below their median rent"
+    "text": "$202/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -32954,7 +32945,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -33414,11 +33405,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.32/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.32/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -33883,7 +33874,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -34152,7 +34143,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.05/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.05/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -34237,11 +34228,11 @@
    "https://photos.zillowstatic.com/fp/527640c02bc12669766e4e300367084f-p_e.jpg",
    "https://photos.zillowstatic.com/fp/4d992b62b52d262518b6ba7ea06250bf-p_e.jpg"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Poor value",
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.15/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.17/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -34330,7 +34321,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.09/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.11/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -34425,7 +34416,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.15/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.15/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -34516,7 +34507,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.22/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.24/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -34609,7 +34600,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.16/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.15/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -34812,11 +34803,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.06/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -34992,11 +34983,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.04/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.03/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$179/mo below their median rent"
+    "text": "$174/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -35266,11 +35257,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.15/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✓",
-    "text": "$75/mo below their median rent"
+    "text": "$72/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -35363,11 +35354,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.10/sqft above 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$0.09/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✓",
-    "text": "$75/mo below their median rent"
+    "text": "$100/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -35452,11 +35443,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.19/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.19/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$310/mo below their median rent"
+    "text": "$305/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -35918,11 +35909,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.05/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$150/mo below their median rent"
+    "text": "$145/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -36024,7 +36015,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.07/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.06/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -36047,7 +36038,7 @@
   "last_message_date": "2026-12-12",
   "tour_at": "2026-12-12T13:30:00-06:00",
   "tour_end": "2026-12-12T14:00:00-06:00",
-  "tour_confirmed": true,
+  "tour_confirmed": false,
   "tour_label": "Sat Dec 12, 1:30-2:00 PM CT",
   "tour_time_unverified": false,
   "has_offer": false,
@@ -36070,12 +36061,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-11T23:20:20-06:00",
-   "last_message_by": "you",
-   "last_message_summary": "New tour time requested: Sat Dec 12, 1:30 PM (was 10 AM); pending owner",
-   "turn": "their_turn",
+   "last_message_at": "2026-12-12T09:28:01-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Tour confirmed Sat Dec 12, 1:30-2:00 PM; call owner for access code",
+   "turn": "your_turn",
    "status_label": "Tour scheduled",
-   "next_step": "Wait for the owner to confirm 1:30 PM",
+   "next_step": "Call for the access code; tour 1:30 PM",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1300-Renoir-Dr-Little-Elm-TX-75068/2084653264_zpid/"
   }
@@ -36129,7 +36120,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.12/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.12/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -36410,7 +36401,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.12/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.14/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -36499,7 +36490,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.19/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -36871,11 +36862,11 @@
    "https://photos.zillowstatic.com/fp/f2cd513474daf1e3378db7f65b1de2f2-p_e.jpg",
    "https://photos.zillowstatic.com/fp/ac2c019c417a86a6c0fea2c130d0ffd4-p_e.jpg"
   ],
-  "value_tier": "Great value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.18/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.14/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -36910,7 +36901,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "great_value"
+   "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/47753d27fa7cb97fd6b05969ad3558b4-p_e.jpg",
   "kitchen_photo_source": "Zillow",
@@ -36969,7 +36960,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.04/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -37060,11 +37051,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$/sqft in line with 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✗",
-    "text": "$54/mo above their median rent"
+    "text": "$79/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -37151,11 +37142,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.06/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$95/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -37242,11 +37233,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.05/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.04/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$95/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -37349,11 +37340,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 16 similar 4+ bed homes in Prosper (median $1.18)"
+    "text": "$0.14/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
    },
    {
     "mark": "✓",
-    "text": "$350/mo below their median rent"
+    "text": "$400/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -37439,7 +37430,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.12/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -37811,11 +37802,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.05/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.05/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
@@ -38000,11 +37987,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 13 similar 4+ bed homes within 4 mi (median $1.25)"
+    "text": "$/sqft in line with 18 similar 4+ bed homes within 4 mi (median $1.21)"
    },
    {
     "mark": "✓",
-    "text": "$300/mo below their median rent"
+    "text": "$145/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -38180,15 +38167,15 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.14/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
     "text": "$95/mo below their median rent"
    },
    {
-    "mark": "✗",
-    "text": "W/D + fridge not confirmed"
+    "mark": "✓",
+    "text": "2,592 sq ft, bigger than most of them"
    }
   ],
   "off_market": false,
@@ -38271,15 +38258,15 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.33/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.33/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✓",
     "text": "2,431 sq ft, bigger than most of them"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
    }
   ],
   "off_market": false,
@@ -38456,7 +38443,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.32/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.34/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -38632,7 +38619,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.05/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -38808,11 +38795,15 @@
    "https://photos.zillowstatic.com/fp/10c1eb0674643977e65d863ddec929e4-p_e.jpg",
    "https://photos.zillowstatic.com/fp/d41dde908553ce5d8da3d0ff3533d4fe-p_e.jpg"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Poor value",
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.12/sqft above 8 similar 3-bed homes in Celina (median $1.38)"
+    "text": "$0.20/sqft above 10 similar 3-bed homes in Celina (median $1.30)"
+   },
+   {
+    "mark": "✗",
+    "text": "$175/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -39192,11 +39183,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.21/sqft above 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$0.20/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$75/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -39389,11 +39380,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.43/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.43/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -39571,7 +39562,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.07/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -39843,11 +39834,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.19/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.19/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
@@ -39932,7 +39919,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.14/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.13/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
@@ -40292,12 +40279,12 @@
   "value_tier": "Good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.03/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "mark": "•",
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$55/mo below their median rent"
+    "text": "$50/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -40386,7 +40373,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.18/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.18/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
@@ -40477,7 +40464,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.17/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -40577,7 +40564,7 @@
   "off_market_since": null,
   "hearted": true,
   "hidden": false,
-  "status": "tour_scheduled",
+  "status": "toured",
   "turn": "their_turn",
   "messaged": true,
   "replied": false,
@@ -40598,8 +40585,7 @@
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
    "hearted",
-   "tour_scheduled",
-   "upcoming_tour",
+   "toured",
    "their_turn",
    "deadline",
    "great_value"
@@ -40614,8 +40600,8 @@
    "last_message_by": "you",
    "last_message_summary": null,
    "turn": "their_turn",
-   "status_label": "Tour scheduled",
-   "next_step": "Tour Sat Dec 12, 11:30 AM CT",
+   "status_label": "Toured",
+   "next_step": null,
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1612-Barnard-Ln-Savannah-TX-76227/302679914_zpid/"
   }
@@ -40672,11 +40658,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$/sqft in line with 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$345/mo below their median rent"
+    "text": "$348/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -40764,11 +40750,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.09/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
@@ -40961,7 +40943,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.43/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.45/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -41050,7 +41032,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.07/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -41420,7 +41402,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.11/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.13/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -41514,7 +41496,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$0.05/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✗",
@@ -41689,15 +41671,15 @@
    "https://photos.zillowstatic.com/fp/607841c0232aea77ff19558817a6b141-p_e.jpg",
    "https://photos.zillowstatic.com/fp/0c287da7b72ed5ded063849d61d95e78-p_e.jpg"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Poor value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 8 similar 3-bed homes in Celina (median $1.39)"
+    "mark": "✗",
+    "text": "$0.08/sqft above 10 similar 3-bed homes in Celina (median $1.30)"
    },
    {
     "mark": "✗",
-    "text": "$150/mo above their median rent"
+    "text": "$250/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -41871,11 +41853,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.04/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.04/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$305/mo below their median rent"
+    "text": "$308/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -42047,11 +42029,11 @@
    "https://photos.zillowstatic.com/fp/bc31cd9e2a873d1da1b1e1e0784b38ae-p_e.jpg",
    "https://photos.zillowstatic.com/fp/d05594c473fcadc435462fbfbc09d04a-p_e.jpg"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Poor value",
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.08/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
@@ -42142,7 +42124,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.24/sqft below 162 similar 4+ bed homes within 4 mi (median $1.09)"
+    "text": "$0.23/sqft below 191 similar 4+ bed homes within 4 mi (median $1.08)"
    },
    {
     "mark": "✓",
@@ -42233,7 +42215,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.12/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -42326,7 +42308,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.27/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.29/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -42514,8 +42496,8 @@
   "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.03/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "mark": "•",
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -42604,7 +42586,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.10/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.10/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -42689,7 +42671,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.23/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.22/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -42780,19 +42762,15 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.21/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.21/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$50/mo above their median rent"
+    "text": "$72/mo above their median rent"
    },
    {
     "mark": "✗",
     "text": "20 min drive to Jerry Bryant Elem."
-   },
-   {
-    "mark": "✓",
-    "text": "2,255 sq ft, bigger than most of them"
    }
   ],
   "off_market": false,
@@ -42964,7 +42942,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.13/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.13/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -43240,11 +43218,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.09/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$63/mo above their median rent"
+    "text": "$86/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -43331,11 +43309,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.26/sqft below 8 similar 3-bed homes in Celina (median $1.40)"
+    "text": "$0.24/sqft below 10 similar 3-bed homes in Celina (median $1.38)"
    },
    {
     "mark": "✗",
-    "text": "$174/mo above their median rent"
+    "text": "$274/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -43515,7 +43493,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.36/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.36/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -43884,11 +43862,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.23/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.23/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$55/mo above their median rent"
+    "text": "$78/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -43979,11 +43957,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.04/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.04/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$55/mo above their median rent"
+    "text": "$78/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -44071,11 +44049,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.09/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$55/mo above their median rent"
+    "text": "$78/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -44250,7 +44228,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.05/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.05/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
@@ -44341,7 +44319,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.04/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.03/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -44520,7 +44498,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.26/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.26/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -44700,7 +44678,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.19/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.15/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -44791,7 +44769,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.09/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.09/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
@@ -44880,11 +44858,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$/sqft in line with 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$55/mo above their median rent"
+    "text": "$78/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -45057,11 +45035,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 84 similar 4+ bed homes within 4 mi (median $1.09)"
+    "text": "$/sqft in line with 91 similar 4+ bed homes within 4 mi (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$50/mo above their median rent"
+    "text": "$100/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -45261,7 +45239,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.13/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.13/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -45455,15 +45433,15 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.27/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.26/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
     "text": "2,917 sq ft, bigger than most of them"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
    }
   ],
   "off_market": false,
@@ -45637,11 +45615,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.28/sqft below 22 similar 3-bed homes in McKinney (median $1.37)"
+    "text": "$0.28/sqft below 24 similar 3-bed homes in McKinney (median $1.37)"
    },
    {
     "mark": "✗",
-    "text": "$155/mo above their median rent"
+    "text": "$180/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -45913,11 +45891,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.18/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.18/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$55/mo above their median rent"
+    "text": "$78/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -46187,15 +46165,15 @@
    "https://i.rent.com/t_3x2_fixed_webp_lg/4d8e6fc2d579860557041606d97a68ce",
    "https://photos.zillowstatic.com/fp/7040846080c20302ee30cc86fc0525c4-p_e.jpg"
   ],
-  "value_tier": "Good value",
+  "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 16 similar 4+ bed homes in Prosper (median $1.17)"
+    "mark": "✗",
+    "text": "$0.03/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✓",
-    "text": "$201/mo below their median rent"
+    "text": "$251/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -46228,8 +46206,7 @@
   "tags": [
    "tour_scheduled",
    "upcoming_tour",
-   "your_turn",
-   "good_value"
+   "your_turn"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/3436548976954325501c21d3404edcf9-p_e.jpg",
   "kitchen_photo_source": "Zillow",
@@ -46296,15 +46273,15 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.12/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.11/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
+   },
+   {
+    "mark": "✗",
+    "text": "$69/mo above their median rent"
    },
    {
     "mark": "✗",
     "text": "19 min drive to Jerry Bryant Elem."
-   },
-   {
-    "mark": "✗",
-    "text": "W/D + fridge not confirmed"
    }
   ],
   "off_market": false,
@@ -46388,11 +46365,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.22/sqft below 22 similar 3-bed homes in McKinney (median $1.37)"
+    "text": "$0.22/sqft below 24 similar 3-bed homes in McKinney (median $1.37)"
    },
    {
     "mark": "✗",
-    "text": "$205/mo above their median rent"
+    "text": "$230/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -46753,7 +46730,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.37/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.33/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -46844,7 +46821,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.14/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -46929,15 +46906,15 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.09/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
     "text": "$55/mo above their median rent"
    },
    {
-    "mark": "✗",
-    "text": "W/D + fridge not confirmed"
+    "mark": "✓",
+    "text": "2,592 sq ft, bigger than most of them"
    }
   ],
   "off_market": false,
@@ -47021,11 +46998,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$/sqft in line with 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✗",
-    "text": "$107/mo above their median rent"
+    "text": "$104/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -47113,11 +47090,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$/sqft in line with 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✗",
-    "text": "$107/mo above their median rent"
+    "text": "$104/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -47393,7 +47370,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.16/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -47757,7 +47734,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.28/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.27/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -47943,11 +47920,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.18/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.18/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$150/mo above their median rent"
+    "text": "$172/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -48035,7 +48012,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -48125,7 +48102,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$0.13/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✓",
@@ -48971,7 +48948,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.26/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.26/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -49151,7 +49128,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.39/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.40/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -49419,7 +49396,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.14/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -49512,7 +49489,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.07/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -50183,7 +50160,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.21/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.20/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -50280,11 +50257,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$125/mo above their median rent"
+    "text": "$145/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -50369,11 +50346,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.10/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$145/mo above their median rent"
+    "text": "$165/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -50460,11 +50437,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$145/mo above their median rent"
+    "text": "$165/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -50656,7 +50633,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.27/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.26/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -50747,11 +50724,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$0.08/sqft above 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✗",
-    "text": "$305/mo above their median rent"
+    "text": "$330/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -50931,11 +50908,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.09/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✓",
@@ -51210,7 +51183,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.06/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -51297,11 +51270,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.09/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$150/mo above their median rent"
+    "text": "$170/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -51389,11 +51362,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.78/sqft above 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$0.77/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✗",
-    "text": "$57/mo above their median rent"
+    "text": "$54/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -51476,15 +51449,15 @@
    "https://photos.zillowstatic.com/fp/fb12d03bc1d173f03c4210503ddbafd2-p_e.jpg",
    "https://photos.zillowstatic.com/fp/9287f5ee70ff498ad2f968660ce0cf21-p_e.jpg"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Poor value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 8 similar 3-bed homes in Celina (median $1.38)"
+    "mark": "✗",
+    "text": "$0.11/sqft above 10 similar 3-bed homes in Celina (median $1.30)"
    },
    {
     "mark": "✗",
-    "text": "$325/mo above their median rent"
+    "text": "$425/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -51571,11 +51544,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.10/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.11/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$205/mo above their median rent"
+    "text": "$228/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -51660,7 +51633,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.23/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.23/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -51843,7 +51816,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.21/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.20/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -52213,11 +52186,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.19/sqft below 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$0.20/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$55/mo below their median rent"
+    "text": "$80/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -52506,11 +52479,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.29/sqft below 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$0.29/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✗",
-    "text": "$107/mo above their median rent"
+    "text": "$104/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -52619,7 +52592,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -52711,7 +52684,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.27/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.27/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -52889,11 +52862,11 @@
    "https://photos.zillowstatic.com/fp/c6b01e3e079c11ede7d8d82f1dab5fbc-p_e.jpg",
    "https://photos.zillowstatic.com/fp/017aee43a2a38acfb8e15128c030d74d-p_e.jpg"
   ],
-  "value_tier": "Good value",
+  "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.06/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "mark": "•",
+    "text": "$/sqft in line with 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -52927,9 +52900,7 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [
-   "good_value"
-  ],
+  "tags": [],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/c6b01e3e079c11ede7d8d82f1dab5fbc-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -53075,7 +53046,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.22/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.22/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -53262,11 +53233,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$0.05/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$95/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -53449,11 +53420,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.26/sqft below 16 similar 4+ bed homes in Prosper (median $1.18)"
+    "text": "$0.24/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
    },
    {
     "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$100/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -53560,11 +53531,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$/sqft in line with 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$95/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -53651,11 +53622,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$/sqft in line with 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$95/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -53835,11 +53806,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.11/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$255/mo above their median rent"
+    "text": "$278/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -53929,11 +53900,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.23/sqft below 16 similar 4+ bed homes in Prosper (median $1.18)"
+    "text": "$0.22/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
    },
    {
     "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$100/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -54117,7 +54088,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.21/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.21/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -54206,11 +54177,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.21/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.21/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$255/mo above their median rent"
+    "text": "$278/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -54384,11 +54355,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.13/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$293/mo above their median rent"
+    "text": "$316/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -54480,7 +54451,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.18/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.17/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -54577,7 +54548,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.43/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.43/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -54666,7 +54637,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.23/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.22/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -54757,7 +54728,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.58/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.60/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -55125,11 +55096,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.08/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$305/mo above their median rent"
+    "text": "$328/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -55410,11 +55381,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$0.13/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✗",
-    "text": "$307/mo above their median rent"
+    "text": "$304/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -55695,11 +55666,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.23/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.23/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$95/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -55790,11 +55761,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$/sqft in line with 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✗",
-    "text": "$450/mo above their median rent"
+    "text": "$475/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -56060,11 +56031,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.24/sqft below 193 similar 4+ bed homes within 4 mi (median $1.09)"
+    "text": "$0.23/sqft below 216 similar 4+ bed homes within 4 mi (median $1.08)"
    },
    {
     "mark": "✗",
-    "text": "$300/mo above their median rent"
+    "text": "$330/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -56428,7 +56399,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.17/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -56517,11 +56488,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.11/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$350/mo above their median rent"
+    "text": "$372/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -56612,11 +56583,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.05/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.05/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$350/mo above their median rent"
+    "text": "$372/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -56897,11 +56868,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$0.14/sqft above 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✗",
-    "text": "$455/mo above their median rent"
+    "text": "$480/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -56986,11 +56957,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.05/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$300/mo above their median rent"
+    "text": "$320/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -57172,11 +57143,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$0.06/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✗",
-    "text": "$357/mo above their median rent"
+    "text": "$354/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -57275,7 +57246,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$/sqft in line with 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -57450,7 +57421,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.32/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.32/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -57539,11 +57510,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$/sqft in line with 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$355/mo above their median rent"
+    "text": "$378/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -57632,7 +57603,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.10/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.10/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -57721,7 +57692,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.33/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.33/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -57899,7 +57870,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.27/sqft above 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$0.26/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -57984,7 +57955,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.17/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.16/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -58075,7 +58046,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.16/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.16/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
@@ -58354,11 +58325,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 16 similar 4+ bed homes in Prosper (median $1.18)"
-   },
-   {
-    "mark": "✗",
-    "text": "$100/mo above their median rent"
+    "text": "$/sqft in line with 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✗",
@@ -58442,11 +58409,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.26/sqft above 16 similar 4+ bed homes in Prosper (median $1.16)"
-   },
-   {
-    "mark": "✗",
-    "text": "$100/mo above their median rent"
+    "text": "$0.29/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✓",
@@ -58539,7 +58502,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.21/sqft above 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$0.20/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -58720,11 +58683,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$/sqft in line with 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$155/mo above their median rent"
+    "text": "$178/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -58813,12 +58776,8 @@
   "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 16 similar 4+ bed homes in Prosper (median $1.16)"
-   },
-   {
     "mark": "✗",
-    "text": "$100/mo above their median rent"
+    "text": "$0.05/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✗",
@@ -59083,11 +59042,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.04/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.04/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$300/mo above their median rent"
+    "text": "$320/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -59171,11 +59130,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.68/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.69/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$355/mo above their median rent"
+    "text": "$378/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -59813,11 +59772,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.29/sqft below 22 similar 3-bed homes in McKinney (median $1.37)"
+    "text": "$0.29/sqft below 24 similar 3-bed homes in McKinney (median $1.37)"
    },
    {
     "mark": "✗",
-    "text": "$505/mo above their median rent"
+    "text": "$530/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -59915,11 +59874,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.10/sqft above 16 similar 4+ bed homes in Prosper (median $1.16)"
+    "text": "$0.13/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✗",
-    "text": "$150/mo above their median rent"
+    "text": "$50/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -60381,7 +60340,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.21/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.21/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -60479,7 +60438,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.16/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.15/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -60571,7 +60530,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.08/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -60662,11 +60621,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.03/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.03/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$345/mo above their median rent"
+    "text": "$365/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -60931,7 +60890,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.14/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.13/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -61024,11 +60983,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.35/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.35/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$400/mo above their median rent"
+    "text": "$420/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -61385,7 +61344,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.08/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -61567,7 +61526,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.19/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -61656,7 +61615,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.17/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -61745,11 +61704,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.09/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$300/mo above their median rent"
+    "text": "$320/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -61949,7 +61908,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$0.07/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -62036,11 +61995,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.22/sqft above 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$0.21/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✗",
-    "text": "$457/mo above their median rent"
+    "text": "$454/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -62142,7 +62101,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.04/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.03/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -62233,7 +62192,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.08/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -62325,11 +62284,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$0.14/sqft above 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✗",
-    "text": "$587/mo above their median rent"
+    "text": "$612/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -62414,11 +62373,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.12/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.12/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$500/mo above their median rent"
+    "text": "$522/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -62503,7 +62462,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.43/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.45/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -63250,8 +63209,8 @@
   "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.03/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "mark": "•",
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -63434,11 +63393,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.08/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$475/mo above their median rent"
+    "text": "$495/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -63612,7 +63571,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.15/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.15/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -63703,11 +63662,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 16 similar 4+ bed homes in Prosper (median $1.18)"
+    "text": "$0.09/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
    },
    {
     "mark": "✗",
-    "text": "$280/mo above their median rent"
+    "text": "$180/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -63982,11 +63941,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.07/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$495/mo above their median rent"
+    "text": "$515/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -64729,7 +64688,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.04/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.04/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -65569,11 +65528,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.24/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.24/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$500/mo above their median rent"
+    "text": "$520/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -65665,7 +65624,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.43/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.43/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -65757,11 +65716,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$/sqft in line with 30 similar 3-bed homes in Prosper (median $1.35)"
    },
    {
     "mark": "✗",
-    "text": "$557/mo above their median rent"
+    "text": "$554/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -65957,11 +65916,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 16 similar 4+ bed homes in Prosper (median $1.16)"
+    "text": "$0.19/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✗",
-    "text": "$300/mo above their median rent"
+    "text": "$200/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -66068,7 +66027,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -66157,11 +66116,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.08/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$500/mo above their median rent"
+    "text": "$520/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -66252,7 +66211,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.10/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -66436,11 +66395,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.08/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$500/mo above their median rent"
+    "text": "$520/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -66623,7 +66582,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.05/sqft above 83 similar 3-bed homes within 4 mi (median $1.30)"
+    "text": "$0.05/sqft above 85 similar 3-bed homes within 4 mi (median $1.30)"
    },
    {
     "mark": "✗",
@@ -66717,11 +66676,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.28/sqft above 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$0.27/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✗",
-    "text": "$557/mo above their median rent"
+    "text": "$554/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -67287,11 +67246,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.61/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.61/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$500/mo above their median rent"
+    "text": "$520/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -67379,8 +67338,8 @@
   "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.03/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "mark": "•",
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -67655,11 +67614,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.16/sqft below 22 similar 3-bed homes in McKinney (median $1.37)"
+    "text": "$0.16/sqft below 24 similar 3-bed homes in McKinney (median $1.37)"
    },
    {
     "mark": "✗",
-    "text": "$655/mo above their median rent"
+    "text": "$680/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -68115,11 +68074,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.29/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.29/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$555/mo below their median rent"
+    "text": "$550/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -68210,7 +68169,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.12/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.14/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -68301,11 +68260,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$/sqft in line with 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$248/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -68393,12 +68352,12 @@
   "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 8 similar 3-bed homes in Celina (median $1.40)"
+    "mark": "✗",
+    "text": "$0.07/sqft above 10 similar 3-bed homes in Celina (median $1.30)"
    },
    {
     "mark": "✓",
-    "text": "$238/mo below their median rent"
+    "text": "$125/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -68479,11 +68438,11 @@
    "https://photos.zillowstatic.com/fp/24bb3e55b1907f6afb882374caed07cc-p_e.jpg",
    "https://photos.zillowstatic.com/fp/0494b95f8277214dc97e6d65512e4288-p_e.jpg"
   ],
-  "value_tier": "Good value",
+  "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.06/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "mark": "•",
+    "text": "$/sqft in line with 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -68517,9 +68476,7 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-04T07:29:00-06:00",
-  "tags": [
-   "good_value"
-  ],
+  "tags": [],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/24bb3e55b1907f6afb882374caed07cc-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -68574,11 +68531,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.26/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.26/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✓",
-    "text": "$155/mo below their median rent"
+    "text": "$152/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -68758,7 +68715,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.26/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.26/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -68853,11 +68810,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$/sqft in line with 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✗",
-    "text": "$55/mo above their median rent"
+    "text": "$80/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -68946,11 +68903,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.30/sqft below 16 similar 4+ bed homes in Prosper (median $1.18)"
+    "text": "$0.29/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$300/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -69037,11 +68994,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.24/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.24/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$55/mo above their median rent"
+    "text": "$78/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -69404,7 +69361,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.09/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -69582,7 +69539,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.05/sqft above 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$0.04/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -69763,11 +69720,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.14/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$400/mo above their median rent"
+    "text": "$420/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -69858,19 +69815,15 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 16 similar 4+ bed homes in Prosper (median $1.18)"
+    "text": "$0.09/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
    },
    {
     "mark": "✗",
-    "text": "$200/mo above their median rent"
+    "text": "$100/mo above their median rent"
    },
    {
     "mark": "✓",
     "text": "5 min drive to Jerry Bryant Elem."
-   },
-   {
-    "mark": "✓",
-    "text": "2,704 sq ft, bigger than most of them"
    }
   ],
   "off_market": false,
@@ -69953,11 +69906,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$450/mo above their median rent"
+    "text": "$470/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -70140,7 +70093,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.17/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.17/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -70329,11 +70282,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.38/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.38/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$554/mo above their median rent"
+    "text": "$576/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -70709,7 +70662,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.11/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.11/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -70819,11 +70772,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.25/sqft below 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$0.25/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$550/mo below their median rent"
+    "text": "$575/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -70911,11 +70864,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.25/sqft below 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$0.25/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$550/mo below their median rent"
+    "text": "$575/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -71191,11 +71144,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.07/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$500/mo below their median rent"
+    "text": "$495/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -71296,7 +71249,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.20/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.20/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -71387,11 +71340,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.16/sqft above 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$0.16/sqft above 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$268/mo below their median rent"
+    "text": "$250/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -71476,11 +71429,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$/sqft in line with 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$268/mo below their median rent"
+    "text": "$250/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -71563,15 +71516,15 @@
    "https://ssl.cdn-redfin.com/photo/rent/dcc5b46f-ddc1-4bd4-8a57-22aff48b5029/islphoto/genIsl.0_20.webp",
    "https://i.rent.com/t_3x2_fixed_webp_lg/f3d970ecb50d907a11205848464030c6"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$/sqft in line with 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$350/mo below their median rent"
+    "text": "$375/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -71602,6 +71555,7 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-06T21:16:00-06:00",
   "tags": [
+   "good_value",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -71749,11 +71703,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.10/sqft above 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$0.10/sqft above 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$212/mo below their median rent"
+    "text": "$195/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -72223,11 +72177,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.23/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.23/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$200/mo below their median rent"
+    "text": "$198/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -72315,11 +72269,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.05/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.04/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$205/mo below their median rent"
+    "text": "$200/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -72406,7 +72360,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.07/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -72497,7 +72451,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.30/sqft above 22 similar 3-bed homes in McKinney (median $1.36)"
+    "text": "$0.30/sqft above 24 similar 3-bed homes in McKinney (median $1.36)"
    },
    {
     "mark": "✗",
@@ -72585,11 +72539,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.07/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.07/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✓",
-    "text": "$100/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -72779,7 +72733,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 22 similar 3-bed homes in McKinney (median $1.37)"
+    "text": "$0.08/sqft below 24 similar 3-bed homes in McKinney (median $1.37)"
    },
    {
     "mark": "✗",
@@ -72868,15 +72822,15 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 22 similar 3-bed homes in McKinney (median $1.37)"
+    "text": "$/sqft in line with 24 similar 3-bed homes in McKinney (median $1.37)"
+   },
+   {
+    "mark": "✗",
+    "text": "$55/mo above their median rent"
    },
    {
     "mark": "✗",
     "text": "19 min drive to Jerry Bryant Elem."
-   },
-   {
-    "mark": "✗",
-    "text": "W/D + fridge not confirmed"
    }
   ],
   "off_market": false,
@@ -73049,7 +73003,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.10/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -73145,7 +73099,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.40/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.40/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -73323,7 +73277,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.19/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.18/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -73418,11 +73372,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 16 similar 4+ bed homes in Prosper (median $1.16)"
+    "text": "$0.09/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$100/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -73513,11 +73467,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$/sqft in line with 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$95/mo below their median rent"
+    "text": "$98/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -73615,11 +73569,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.52/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.52/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$305/mo above their median rent"
+    "text": "$328/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -73713,11 +73667,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.13/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.13/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$250/mo above their median rent"
+    "text": "$270/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -73983,7 +73937,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.12/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -74078,7 +74032,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.45/sqft above 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$0.44/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -74258,7 +74212,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.08/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -74353,11 +74307,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$499/mo above their median rent"
+    "text": "$519/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -74533,11 +74487,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.26/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.26/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$500/mo above their median rent"
+    "text": "$520/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -74622,7 +74576,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.12/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -74713,7 +74667,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -74801,11 +74755,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 22 similar 3-bed homes in McKinney (median $1.37)"
+    "text": "$0.09/sqft below 24 similar 3-bed homes in McKinney (median $1.37)"
    },
    {
     "mark": "✓",
-    "text": "$162/mo below their median rent"
+    "text": "$145/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -74895,7 +74849,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$/sqft in line with 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -74986,7 +74940,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.16/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.16/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -75075,7 +75029,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -75166,7 +75120,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.09/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -75253,11 +75207,11 @@
    "https://photos.zillowstatic.com/fp/77f4b0a400db7dc707bec800ca9cc863-p_e.jpg",
    "https://photos.zillowstatic.com/fp/669b0c912e03d1c10402ef6e75736deb-p_e.jpg"
   ],
-  "value_tier": "Good value",
+  "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.04/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "mark": "•",
+    "text": "$/sqft in line with 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -75291,9 +75245,7 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-08T12:51:00-06:00",
-  "tags": [
-   "good_value"
-  ],
+  "tags": [],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/77f4b0a400db7dc707bec800ca9cc863-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -75348,11 +75300,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.07/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$105/mo below their median rent"
+    "text": "$100/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -75439,11 +75391,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.44/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.44/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
@@ -75532,7 +75480,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.07/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.06/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -75625,7 +75573,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -75820,15 +75768,15 @@
    "https://i.rent.com/t_3x2_fixed_webp_lg/2a96ec864716423cef6ca7cefff096b1",
    "https://ssl.cdn-redfin.com/photo/rent/3d8648bc-3d98-45f7-8e50-dd7c298db19a/islphoto/genIsl.0_10.webp"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Poor value",
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 16 similar 4+ bed homes in Prosper (median $1.16)"
+    "text": "$0.16/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$100/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -75915,11 +75863,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$290/mo above their median rent"
+    "text": "$310/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -76004,11 +75952,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.23/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.22/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$199/mo above their median rent"
+    "text": "$219/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -76188,11 +76136,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.29/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.29/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$600/mo below their median rent"
+    "text": "$598/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -76280,11 +76228,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.05/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.07/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$305/mo below their median rent"
+    "text": "$302/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -76567,11 +76515,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.19/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.15/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$300/mo below their median rent"
+    "text": "$298/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -76658,11 +76606,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.05/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$600/mo below their median rent"
+    "text": "$595/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -76941,7 +76889,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.25/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.25/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -77027,15 +76975,15 @@
   "photos": [
    "https://images.homes.com/listings/115/0232043025-106017042/2657-annalea-ln-little-elm-tx-primaryphoto.jpg"
   ],
-  "value_tier": "Good value",
+  "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.07/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "mark": "•",
+    "text": "$/sqft in line with 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$200/mo below their median rent"
+    "text": "$198/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -77066,7 +77014,6 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-11T15:09:00-06:00",
   "tags": [
-   "good_value",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -77122,7 +77069,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.32/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.31/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -77211,7 +77158,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.05/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -77398,11 +77345,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.08/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -77488,11 +77431,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.18/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.20/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -77576,7 +77515,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.21/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.23/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -77660,7 +77599,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.16/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.18/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -77750,7 +77689,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.19/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.19/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -77930,11 +77869,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.08/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$300/mo below their median rent"
+    "text": "$295/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -78020,11 +77959,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.28/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.28/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$300/mo below their median rent"
+    "text": "$295/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -78112,15 +78051,15 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.21/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.20/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
     "text": "$245/mo below their median rent"
    },
    {
-    "mark": "✗",
-    "text": "W/D + fridge not confirmed"
+    "mark": "✓",
+    "text": "2,592 sq ft, bigger than most of them"
    }
   ],
   "off_market": false,
@@ -78295,7 +78234,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.43/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.42/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -78575,11 +78514,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.27/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.27/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$200/mo below their median rent"
+    "text": "$195/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -78667,7 +78606,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.26/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.25/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -78847,11 +78786,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.36/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.35/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$200/mo below their median rent"
+    "text": "$195/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -79032,11 +78971,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$/sqft in line with 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$445/mo below their median rent"
+    "text": "$448/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -79122,11 +79061,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$0.10/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$95/mo below their median rent"
+    "text": "$120/mo below their median rent"
    },
    {
     "mark": "✓",
@@ -79213,11 +79152,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.08/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$400/mo below their median rent"
+    "text": "$402/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -79304,11 +79243,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.07/sqft below 21 similar 3-bed homes in Prosper (median $1.35)"
+    "text": "$0.07/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
    },
    {
     "mark": "✓",
-    "text": "$55/mo below their median rent"
+    "text": "$80/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -79395,7 +79334,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.14/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -79675,7 +79614,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.21/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.23/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -79857,7 +79796,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.05/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.04/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
@@ -80034,7 +79973,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
@@ -80120,7 +80059,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.24/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.24/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
@@ -80208,11 +80147,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.16/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.16/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$150/mo above their median rent"
+    "text": "$172/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -80298,7 +80237,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.05/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.05/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -80388,7 +80327,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.20/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.22/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -80478,11 +80417,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.09/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.09/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$100/mo above their median rent"
+    "text": "$120/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -80568,11 +80507,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$100/mo above their median rent"
+    "text": "$120/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -80658,7 +80597,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.05/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.05/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -80746,7 +80685,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.27/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.27/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -80834,7 +80773,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.05/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.05/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -81019,7 +80958,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.11/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.11/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -81110,7 +81049,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.28/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.24/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -81205,11 +81144,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.84/sqft above 21 similar 3-bed homes in Prosper (median $1.33)"
+    "text": "$0.83/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✗",
-    "text": "$457/mo above their median rent"
+    "text": "$454/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -81381,7 +81320,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.49/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.49/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -81571,11 +81510,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.18/sqft above 16 similar 4+ bed homes in Prosper (median $1.16)"
+    "text": "$0.20/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✗",
-    "text": "$300/mo above their median rent"
+    "text": "$200/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -81661,7 +81600,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$/sqft in line with 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -81754,7 +81693,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.35/sqft below 27 similar 4+ bed homes in Celina (median $1.23)"
+    "text": "$0.35/sqft below 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
@@ -81829,7 +81768,7 @@
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "no photo",
   "days_on_market": 0,
-  "is_new": false,
+  "is_new": true,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-11",
@@ -81851,7 +81790,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.05/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.04/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -81881,11 +81820,12 @@
   "offer_low": null,
   "offer_high": null,
   "offer_date": null,
-  "deadline_text": "Sat Dec 12, 2:30 PM (tour; no hard deadline)",
+  "deadline_text": null,
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-11T21:55:00-06:00",
   "tags": [
+   "new",
    "tour_scheduled",
    "upcoming_tour",
    "your_turn",
@@ -82153,7 +82093,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.14/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
@@ -82246,11 +82186,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.17/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$550/mo below their median rent"
+    "text": "$545/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -82334,15 +82274,15 @@
   "photos": [
    "https://photos.zillowstatic.com/fp/60889963353563b7dc1afc3f9250e749-p_e.jpg"
   ],
-  "value_tier": "Good value",
+  "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.07/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "mark": "•",
+    "text": "$/sqft in line with 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$248/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -82373,7 +82313,6 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-12T07:08:00-06:00",
   "tags": [
-   "good_value",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -82429,11 +82368,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.08/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.04/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
-    "text": "$205/mo below their median rent"
+    "text": "$202/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -82520,11 +82459,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.10/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$205/mo below their median rent"
+    "text": "$202/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -82610,7 +82549,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.12/sqft above 167 similar 3-bed homes within 4 mi (median $1.25)"
+    "text": "$0.13/sqft above 191 similar 3-bed homes within 4 mi (median $1.24)"
    },
    {
     "mark": "✓",
@@ -82701,11 +82640,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.08/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$105/mo below their median rent"
+    "text": "$102/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -82791,11 +82730,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.31/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.31/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$355/mo below their median rent"
+    "text": "$352/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -82886,7 +82825,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.06/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.06/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -82976,7 +82915,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.10/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.10/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -83066,11 +83005,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.20/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
-   },
-   {
-    "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$0.16/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -83158,11 +83093,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.40/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.40/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$300/mo below their median rent"
+    "text": "$298/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -83252,11 +83187,11 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.24/sqft below 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.24/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✓",
-    "text": "$250/mo below their median rent"
+    "text": "$248/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -83343,7 +83278,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.42/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.38/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
@@ -83434,8 +83369,8 @@
   "value_tier": "Good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.04/sqft below 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "mark": "•",
+    "text": "$/sqft in line with 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -83526,7 +83461,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.31/sqft above 57 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.31/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -83616,7 +83551,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.23/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.25/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -83706,7 +83641,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.17/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -83809,7 +83744,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.21/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.17/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -83900,7 +83835,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.21/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.17/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -83990,7 +83925,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$/sqft in line with 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✗",
@@ -84078,7 +84013,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.19/sqft above 126 similar 4+ bed homes within 4 mi (median $1.09)"
+    "text": "$0.19/sqft above 138 similar 4+ bed homes within 4 mi (median $1.09)"
    },
    {
     "mark": "✓",
@@ -84168,15 +84103,15 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 22 similar 3-bed homes in McKinney (median $1.37)"
-   },
-   {
-    "mark": "✓",
-    "text": "$62/mo below their median rent"
+    "text": "$/sqft in line with 24 similar 3-bed homes in McKinney (median $1.37)"
    },
    {
     "mark": "✗",
     "text": "20 min drive to Jerry Bryant Elem."
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
    }
   ],
   "off_market": false,
@@ -84259,7 +84194,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.22/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.24/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -84349,11 +84284,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$0.08/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$150/mo below their median rent"
+    "text": "$145/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -84439,7 +84374,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.21/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.21/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -84623,11 +84558,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.09/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✓",
-    "text": "$55/mo below their median rent"
+    "text": "$52/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -84713,7 +84648,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.08/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.10/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -84803,7 +84738,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.07/sqft above 91 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.09/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
@@ -84895,7 +84830,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✓",
@@ -84986,7 +84921,7 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$/sqft in line with 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
@@ -85077,7 +85012,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.24/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.24/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -85163,11 +85098,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.17/sqft above 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$0.16/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$300/mo below their median rent"
+    "text": "$302/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -85255,7 +85190,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.14/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -85345,11 +85280,11 @@
   "photos": [
    "https://photos.zillowstatic.com/fp/e733564f2f53634702056f4619137db9-p_e.jpg"
   ],
-  "value_tier": "Great value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.07/sqft below 59 similar 4+ bed homes in Aubrey (median $1.11)"
+    "text": "$0.06/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
@@ -85384,7 +85319,7 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-12T07:08:00-06:00",
   "tags": [
-   "great_value",
+   "good_value",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -85440,7 +85375,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.29/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.25/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -85533,7 +85468,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.27/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.27/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -85619,7 +85554,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.06/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -85894,11 +85829,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.14/sqft above 27 similar 4+ bed homes in Celina (median $1.22)"
+    "text": "$0.13/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✓",
-    "text": "$200/mo below their median rent"
+    "text": "$202/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -85985,11 +85920,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$/sqft in line with 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$155/mo above their median rent"
+    "text": "$178/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -86075,7 +86010,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 91 similar 3-bed homes in Little Elm (median $1.28)"
+    "text": "$0.11/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✗",
@@ -86166,7 +86101,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.09/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -86257,15 +86192,15 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.05/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
     "text": "$168/mo above their median rent"
    },
    {
-    "mark": "✗",
-    "text": "W/D + fridge not confirmed"
+    "mark": "✓",
+    "text": "2,604 sq ft, bigger than most of them"
    }
   ],
   "off_market": false,
@@ -86440,11 +86375,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.21/sqft above 16 similar 4+ bed homes in Prosper (median $1.16)"
+    "text": "$0.23/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✓",
-    "text": "$50/mo below their median rent"
+    "text": "$100/mo below their median rent"
    },
    {
     "mark": "✗",
@@ -86530,11 +86465,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.04/sqft above 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$0.04/sqft above 58 similar 3-bed homes in Frisco (median $1.31)"
    },
    {
     "mark": "✗",
-    "text": "$305/mo above their median rent"
+    "text": "$328/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -86620,11 +86555,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 59 similar 4+ bed homes in Aubrey (median $1.10)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$300/mo above their median rent"
+    "text": "$320/mo above their median rent"
    },
    {
     "mark": "✓",
@@ -86712,11 +86647,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$/sqft in line with 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$355/mo above their median rent"
+    "text": "$378/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -86803,7 +86738,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.16/sqft below 98 similar 4+ bed homes in Little Elm (median $1.08)"
+    "text": "$0.15/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -86990,11 +86925,11 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 57 similar 3-bed homes in Frisco (median $1.32)"
+    "text": "$/sqft in line with 58 similar 3-bed homes in Frisco (median $1.32)"
    },
    {
     "mark": "✗",
-    "text": "$455/mo above their median rent"
+    "text": "$478/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -87081,7 +87016,7 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.22/sqft above 98 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.22/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
@@ -87262,11 +87197,11 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.52/sqft above 8 similar 3-bed homes in Celina (median $1.38)"
+    "text": "$0.60/sqft above 10 similar 3-bed homes in Celina (median $1.30)"
    },
    {
     "mark": "✗",
-    "text": "$675/mo above their median rent"
+    "text": "$775/mo above their median rent"
    },
    {
     "mark": "✗",
@@ -89338,7 +89273,7 @@
   "pets": "Not listed",
   "move_in_special": "Not listed",
   "appliances_confirmed": false,
-  "appliances_status": "not listed",
+  "appliances_status": "no washer/dryer, fridge confirmed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "no photo",
   "days_on_market": 80,
@@ -89382,16 +89317,16 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
-  "tour_at": null,
-  "tour_end": null,
-  "tour_confirmed": null,
-  "tour_label": null,
+  "status": "toured",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-12",
+  "tour_at": "2026-12-11T18:00:00-06:00",
+  "tour_end": "2026-12-11T18:30:00-06:00",
+  "tour_confirmed": true,
+  "tour_label": "Toured Fri Dec 11, 6:00 PM CT (RentEngine self-guided)",
   "tour_time_unverified": false,
   "has_offer": false,
   "offer_low": null,
@@ -89403,13 +89338,26 @@
   "site_added_at": "2026-12-12T11:45:00-06:00",
   "tags": [
    "price_drop",
+   "toured",
+   "your_turn",
    "great_value",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
   "kitchen_photo_source": null,
   "kitchen_photo_verified": null,
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-12T12:25:22-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "RPM Advance asks which unit you're interested in",
+   "turn": "your_turn",
+   "status_label": "Toured",
+   "next_step": "Tell them 1290 Lasso Dr, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1290-Lasso-Dr-Little-Elm-TX-75068/83749520_zpid/"
+  }
  },
  {
   "key": "1716 gayla creek dr|little elm",
