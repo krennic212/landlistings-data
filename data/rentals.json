@@ -1347,8 +1347,8 @@
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "no photo",
-  "days_on_market": 0,
-  "is_new": true,
+  "days_on_market": 12,
+  "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-11-30",
@@ -1368,26 +1368,26 @@
    "https://photos.zillowstatic.com/fp/a2376fb7247d6c44bba7911c0a0bbe5d-p_e.jpg",
    "https://photos.zillowstatic.com/fp/5879980698c98758d962e3be49824f6a-p_e.jpg"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
-    "mark": "✗",
-    "text": "$0.12/sqft above 114 similar 3-bed homes within 4 mi (median $1.24)"
+    "mark": "•",
+    "text": "$/sqft in line with 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
-    "mark": "✗",
-    "text": "$205/mo above their median rent"
+    "mark": "✓",
+    "text": "$175/mo below their median rent"
    },
    {
     "mark": "✓",
     "text": "1.73 mi from Windsong Ranch"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-01",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -1407,8 +1407,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
-   "off_market",
-   "new",
+   "good_value",
    "move_in_fits"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/a2376fb7247d6c44bba7911c0a0bbe5d-p_e.jpg",
@@ -9878,14 +9877,14 @@
   "school_minutes": 14,
   "school_miles": 6.85,
   "school": "Mrs. Jerry Bryant Elementary",
-  "available": "Not listed",
+  "available": "2026-12-01",
   "pets": "Not listed",
   "move_in_special": "Not listed",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "dark",
-  "days_on_market": 8,
+  "days_on_market": 18,
   "is_new": false,
   "price_drop": false,
   "prev_rent": null,
@@ -9895,10 +9894,12 @@
   "url": "https://www.zillow.com/homedetails/2412-Michelle-Creek-Dr-Little-Elm-TX-75068/122563403_zpid/",
   "links": {
    "Zillow": "https://www.zillow.com/homedetails/2412-Michelle-Creek-Dr-Little-Elm-TX-75068/122563403_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Little-Elm/2412-Michelle-Creek-Dr-75068/unit-1/home/207203246",
    "Homes.com": "https://www.homes.com/property/2412-michelle-creek-dr-little-elm-tx/3g8ptk95d7gvh/"
   },
   "sources": [
    "Zillow",
+   "Redfin",
    "Homes.com"
   ],
   "image_url": "https://photos.zillowstatic.com/fp/6afcc242c3f7ecd6bf0fc8ed1a7c3522-p_e.jpg",
@@ -9910,7 +9911,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.28/sqft below 90 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.27/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
    },
    {
     "mark": "✓",
@@ -9921,11 +9922,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-02",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -9945,7 +9946,6 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
-   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/6afcc242c3f7ecd6bf0fc8ed1a7c3522-p_e.jpg",
@@ -37873,13 +37873,13 @@
   "school_miles": 4.37,
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "2026-11-28",
-  "pets": "Not listed",
+  "pets": "yes",
   "move_in_special": "Not listed",
-  "appliances_confirmed": false,
-  "appliances_status": "not listed",
-  "appliance_note": "W/D + fridge not listed",
+  "appliances_confirmed": true,
+  "appliances_status": "confirmed",
+  "appliance_note": "In-unit W/D + fridge",
   "kitchen_cabinets": "no photo",
-  "days_on_market": 32,
+  "days_on_market": 36,
   "is_new": false,
   "price_drop": false,
   "prev_rent": null,
@@ -37888,36 +37888,42 @@
   "lon": -96.9053,
   "url": "https://www.zillow.com/homedetails/1329-Waggoner-Dr-Crossroads-TX-76227/302791217_zpid/",
   "links": {
-   "Zillow": "https://www.zillow.com/homedetails/1329-Waggoner-Dr-Crossroads-TX-76227/302791217_zpid/"
+   "Zillow": "https://www.zillow.com/homedetails/1329-Waggoner-Dr-Crossroads-TX-76227/302791217_zpid/",
+   "Rent.com": "https://www.rent.com/r/1329-waggoner-drive-cross-roads-tx-lc7027474"
   },
   "sources": [
-   "Zillow"
+   "Zillow",
+   "Rent.com"
   ],
   "image_url": "https://photos.zillowstatic.com/fp/33372ac9f5fec91673db86e72c933123-p_e.jpg",
   "photos": [
    "https://photos.zillowstatic.com/fp/33372ac9f5fec91673db86e72c933123-p_e.jpg",
    "https://photos.zillowstatic.com/fp/04ed2e95aa40b3f3caedc1e732e4bb5d-p_e.jpg"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.03/sqft above 98 similar 4+ bed homes within 4 mi (median $1.10)"
+    "text": "$0.03/sqft above 144 similar 4+ bed homes within 4 mi (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$95/mo below their median rent"
+    "text": "$50/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "In-unit W/D + fridge confirmed"
    },
    {
     "mark": "✓",
     "text": "1.52 mi from Windsong Ranch"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-12",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -37937,7 +37943,8 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market"
+   "appliances_confirmed",
+   "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/33372ac9f5fec91673db86e72c933123-p_e.jpg",
   "kitchen_photo_source": "Zillow",
@@ -41107,8 +41114,8 @@
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "dark",
-  "days_on_market": 6,
-  "is_new": true,
+  "days_on_market": 16,
+  "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-01",
@@ -41130,22 +41137,22 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.11/sqft above 70 similar 4+ bed homes in Aubrey (median $1.07)"
-   },
-   {
-    "mark": "✗",
-    "text": "$50/mo above their median rent"
+    "text": "$0.08/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
     "text": "1.61 mi from Windsong Ranch"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-02",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -41165,8 +41172,6 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market",
-   "new",
    "move_in_fits"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/2d965ca034c0ae44bef767defced3cbf-p_e.jpg",
@@ -41749,15 +41754,15 @@
   "school_minutes": 12,
   "school_miles": 6.14,
   "school": "Mrs. Jerry Bryant Elementary",
-  "available": "2026-11-06",
+  "available": "Not listed",
   "pets": "Not listed",
   "move_in_special": "Not listed",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "dark",
-  "days_on_market": 25,
-  "is_new": true,
+  "days_on_market": 35,
+  "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-01",
@@ -41779,22 +41784,18 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.15/sqft below 70 similar 4+ bed homes in Aubrey (median $1.08)"
-   },
-   {
-    "mark": "✗",
-    "text": "$80/mo above their median rent"
+    "text": "$0.17/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-02",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -41814,8 +41815,6 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market",
-   "new",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/5f202abadf4e1507c7c228bab7ad3da5-p_e.jpg",
@@ -42393,8 +42392,8 @@
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "dark",
-  "days_on_market": 5,
-  "is_new": true,
+  "days_on_market": 15,
+  "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-01",
@@ -42416,15 +42415,15 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 109 similar 4+ bed homes in Little Elm (median $1.07)"
+    "text": "$0.06/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
    },
    {
     "mark": "✗",
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-02",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
   "status": "reply_received",
@@ -42447,8 +42446,6 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market",
-   "new",
    "reply_received",
    "your_turn",
    "good_value"
@@ -43766,15 +43763,15 @@
   "school_minutes": 10,
   "school_miles": 4.54,
   "school": "Mrs. Jerry Bryant Elementary",
-  "available": "2026-11-06",
+  "available": "Not listed",
   "pets": "Not listed",
   "move_in_special": "Not listed",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "dark",
-  "days_on_market": 25,
-  "is_new": true,
+  "days_on_market": 35,
+  "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-01",
@@ -43796,22 +43793,22 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.16/sqft below 70 similar 4+ bed homes in Aubrey (median $1.08)"
-   },
-   {
-    "mark": "✗",
-    "text": "$100/mo above their median rent"
+    "text": "$0.18/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
     "text": "2,714 sq ft, bigger than most of them"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-02",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -43831,8 +43828,6 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market",
-   "new",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/cb662917d4e009b2c7c6a6e2089f0075-p_e.jpg",
@@ -44137,15 +44132,15 @@
   "school_minutes": 12,
   "school_miles": 4.94,
   "school": "Mrs. Jerry Bryant Elementary",
-  "available": "2026-11-01",
+  "available": "Not listed",
   "pets": "Not listed",
   "move_in_special": "Not listed",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "dark",
-  "days_on_market": 60,
-  "is_new": true,
+  "days_on_market": 70,
+  "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-01",
@@ -44167,22 +44162,22 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.09/sqft above 90 similar 3-bed homes in Little Elm (median $1.25)"
+    "text": "$0.11/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
    },
    {
     "mark": "✗",
-    "text": "$335/mo above their median rent"
+    "text": "$305/mo above their median rent"
    },
    {
     "mark": "✗",
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-02",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -44201,10 +44196,7 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [
-   "off_market",
-   "new"
-  ],
+  "tags": [],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/0b708271831bdf48c6acda66a6969ef2-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "eye",
@@ -46079,8 +46071,8 @@
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "dark",
-  "days_on_market": 32,
-  "is_new": true,
+  "days_on_market": 42,
+  "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-01",
@@ -46104,22 +46096,22 @@
   "value_reasons": [
    {
     "mark": "•",
-    "text": "$/sqft in line with 70 similar 4+ bed homes in Aubrey (median $1.07)"
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$145/mo above their median rent"
+    "text": "$65/mo above their median rent"
    },
    {
     "mark": "✗",
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-02",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -46139,8 +46131,6 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market",
-   "new",
    "move_in_fits"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/489995beec2dfe31562cd35ff2d19f29-p_e.jpg",
@@ -47634,13 +47624,13 @@
   "city": "Aubrey",
   "state": "TX",
   "zip": "76227",
-  "rent": 2595,
-  "rent_max": 2595,
+  "rent": 2495,
+  "rent_max": 2495,
   "beds": 4,
   "baths": 3,
   "sqft": 2735,
   "sqft_max": null,
-  "price_per_sqft": 0.95,
+  "price_per_sqft": 0.91,
   "type": "House",
   "community": "Not listed",
   "miles_to_windsong": 1.37,
@@ -47655,7 +47645,7 @@
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "dark",
   "days_on_market": 0,
-  "is_new": true,
+  "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-01",
@@ -47677,11 +47667,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 70 similar 4+ bed homes in Aubrey (median $1.08)"
-   },
-   {
-    "mark": "✗",
-    "text": "$195/mo above their median rent"
+    "text": "$0.19/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
@@ -47692,11 +47678,11 @@
     "text": "2,735 sq ft, bigger than most of them"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-02",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -47716,8 +47702,6 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market",
-   "new",
    "great_value"
   ],
   "kitchen_photo_url": "https://i.rent.com/t_3x2_fixed_webp_lg/3608c2f55ee43747905b76fad06e7968",
@@ -49227,15 +49211,15 @@
   "school_minutes": 12,
   "school_miles": 5.69,
   "school": "Mrs. Jerry Bryant Elementary",
-  "available": "2026-11-10",
+  "available": "Not listed",
   "pets": "Not listed",
   "move_in_special": "Not listed",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "dark",
-  "days_on_market": 21,
-  "is_new": true,
+  "days_on_market": 31,
+  "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-01",
@@ -49257,22 +49241,22 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.09/sqft below 70 similar 4+ bed homes in Aubrey (median $1.08)"
+    "text": "$0.11/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✗",
-    "text": "$200/mo above their median rent"
+    "text": "$120/mo above their median rent"
    },
    {
     "mark": "✓",
     "text": "1.22 mi from Windsong Ranch"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-02",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -49292,8 +49276,6 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market",
-   "new",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/71f4d069e0605cedc1290c841f51adbe-p_e.jpg",
@@ -49669,7 +49651,7 @@
   "rent": 2600,
   "rent_max": 2600,
   "beds": 3,
-  "baths": null,
+  "baths": 2,
   "sqft": 1844,
   "sqft_max": null,
   "price_per_sqft": 1.41,
@@ -49679,14 +49661,14 @@
   "school_minutes": 10,
   "school_miles": 3.64,
   "school": "Mrs. Jerry Bryant Elementary",
-  "available": "Not listed",
+  "available": "Now",
   "pets": "Not listed",
   "move_in_special": "Not listed",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "no photo",
-  "days_on_market": null,
+  "days_on_market": 0,
   "is_new": false,
   "price_drop": false,
   "prev_rent": null,
@@ -49695,10 +49677,12 @@
   "lon": -96.8392515,
   "url": "https://www.redfin.com/TX/Prosper/3500-Keechi-Creek-Dr-75078/home/168883970",
   "links": {
-   "Redfin": "https://www.redfin.com/TX/Prosper/3500-Keechi-Creek-Dr-75078/home/168883970"
+   "Redfin": "https://www.redfin.com/TX/Prosper/3500-Keechi-Creek-Dr-75078/home/168883970",
+   "Rent.com": "https://www.rent.com/r/3500-keechi-creek-dr-prosper-tx-lv3322287364"
   },
   "sources": [
-   "Redfin"
+   "Redfin",
+   "Rent.com"
   ],
   "image_url": "https://ssl.cdn-redfin.com/photo/rent/e7fb3d02-5916-47ce-bf3a-e5bb9908daff/islphoto/genIsl.0_1.webp",
   "photos": [
@@ -49707,23 +49691,23 @@
   "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 17 similar 3-bed homes in Prosper (median $1.39)"
+    "mark": "✗",
+    "text": "$0.07/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✗",
-    "text": "$50/mo above their median rent"
+    "text": "$154/mo above their median rent"
    },
    {
     "mark": "✗",
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-06",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -49743,7 +49727,6 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -57805,7 +57788,7 @@
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "no photo",
-  "days_on_market": 5,
+  "days_on_market": 11,
   "is_new": false,
   "price_drop": false,
   "prev_rent": null,
@@ -57830,18 +57813,18 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.05/sqft above 18 similar 4+ bed homes in Prosper (median $1.12)"
+    "text": "$0.03/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
    },
    {
     "mark": "✗",
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-08",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -57860,9 +57843,7 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [
-   "off_market"
-  ],
+  "tags": [],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/af9f5b43980ed2cc1fe096a05b4116e4-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -59262,8 +59243,8 @@
   "appliances_confirmed": false,
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
-  "kitchen_cabinets": "unclear",
-  "days_on_market": 99,
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 107,
   "is_new": false,
   "price_drop": false,
   "prev_rent": null,
@@ -59273,13 +59254,11 @@
   "url": "https://www.zillow.com/homedetails/910-English-Ivy-Dr-Prosper-TX-75078/2108497081_zpid/",
   "links": {
    "Zillow": "https://www.zillow.com/homedetails/910-English-Ivy-Dr-Prosper-TX-75078/2108497081_zpid/",
-   "Redfin": "https://www.redfin.com/TX/Prosper/910-English-Ivy-Dr-75078/home/190518204",
    "Rent.com": "https://www.rent.com/r/910-english-ivy-drive-prosper-tx-lc6944369",
    "Homes.com": "https://www.homes.com/property/910-english-ivy-dr-prosper-tx/mgpzhtqcmlm47/"
   },
   "sources": [
    "Zillow",
-   "Redfin",
    "Rent.com",
    "Homes.com"
   ],
@@ -59293,7 +59272,7 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.14/sqft below 19 similar 4+ bed homes in Prosper (median $1.07)"
+    "text": "$0.24/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
    },
    {
     "mark": "✓",
@@ -59304,11 +59283,11 @@
     "text": "2,996 sq ft, bigger than most of them"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-06",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -59328,7 +59307,6 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://i.rent.com/t_3x2_fixed_webp_lg/79a732830ed126600627b89fbcd247c7",
@@ -62845,13 +62823,13 @@
   "city": "Celina",
   "state": "TX",
   "zip": "75078",
-  "rent": 2950,
-  "rent_max": 2950,
+  "rent": 2900,
+  "rent_max": 2900,
   "beds": 4,
   "baths": 3,
   "sqft": 2256,
   "sqft_max": null,
-  "price_per_sqft": 1.31,
+  "price_per_sqft": 1.29,
   "type": "House",
   "community": "Not listed",
   "miles_to_windsong": 3.31,
@@ -62864,8 +62842,8 @@
   "appliances_confirmed": true,
   "appliances_status": "confirmed",
   "appliance_note": "In-unit W/D + fridge",
-  "kitchen_cabinets": "unclear",
-  "days_on_market": 69,
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 77,
   "is_new": false,
   "price_drop": false,
   "prev_rent": null,
@@ -62895,22 +62873,22 @@
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.16/sqft above 29 similar 4+ bed homes in Celina (median $1.15)"
+    "text": "$0.06/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
    },
    {
     "mark": "✗",
-    "text": "$250/mo above their median rent"
+    "text": "$105/mo above their median rent"
    },
    {
     "mark": "✓",
     "text": "In-unit W/D + fridge confirmed"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-06",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -62930,7 +62908,6 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "off_market",
    "appliances_confirmed"
   ],
   "kitchen_photo_url": "https://i.rent.com/t_3x2_fixed_webp_lg/f65c0cd49f6efb0e2027402483888558",
@@ -63330,65 +63307,62 @@
   "sqft": 1868,
   "sqft_max": null,
   "price_per_sqft": 1.59,
-  "type": "Townhome",
+  "type": "House",
   "community": "Not listed",
   "miles_to_windsong": 1.83,
   "school_minutes": 4,
   "school_miles": 1.3,
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "Now",
-  "pets": "yes",
+  "pets": "Not listed",
   "move_in_special": "Not listed",
-  "appliances_confirmed": true,
-  "appliances_status": "confirmed",
-  "appliance_note": "In-unit W/D + fridge",
-  "kitchen_cabinets": "unclear",
-  "days_on_market": 37,
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 0,
   "is_new": false,
   "price_drop": false,
   "prev_rent": null,
   "first_seen": "2026-12-01",
-  "lat": 33.228027,
-  "lon": -96.862335,
-  "url": "https://www.zillow.com/homedetails/730-Bandera-Ct-Prosper-TX-75078/2069529505_zpid/?altId=100066001_37e17ef1f080e229ee89cba511dfa3a24fe86f3df71c0bc702940451f9a94650",
+  "lat": 33.2280293,
+  "lon": -96.86236,
+  "url": "https://www.redfin.com/TX/Prosper/730-Bandera-Ct-75078/home/173944553",
   "links": {
-   "Zillow": "https://www.zillow.com/homedetails/730-Bandera-Ct-Prosper-TX-75078/2069529505_zpid/?altId=100066001_37e17ef1f080e229ee89cba511dfa3a24fe86f3df71c0bc702940451f9a94650",
-   "Rent.com": "https://www.rent.com/r/730-bandera-court-prosper-tx-173944553"
+   "Redfin": "https://www.redfin.com/TX/Prosper/730-Bandera-Ct-75078/home/173944553",
+   "Rent.com": "https://www.rent.com/r/730-bandera-ct-prosper-tx-173944553"
   },
   "sources": [
-   "Zillow",
+   "Redfin",
    "Rent.com"
   ],
   "image_url": "https://i.rent.com/t_3x2_fixed_webp_lg/dfcdb15da0c67ccf51664c92bdcdf141",
   "photos": [
    "https://i.rent.com/t_3x2_fixed_webp_lg/dfcdb15da0c67ccf51664c92bdcdf141",
    "https://i.rent.com/t_3x2_fixed_webp_lg/8ba0723502b4e3ab0358aec429b90aef",
-   "https://photos.zillowstatic.com/fp/47cfb5daced20d8d81a2664bd45e961c-p_e.jpg"
+   "https://photos.zillowstatic.com/fp/47cfb5daced20d8d81a2664bd45e961c-p_e.jpg",
+   "https://ssl.cdn-redfin.com/photo/rent/0f6f24c3-b0f0-40c2-8c09-f4db4d8ac00b/islphoto/genIsl.0_2.webp"
   ],
   "value_tier": "Not good value",
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.20/sqft above 17 similar 3-bed homes in Prosper (median $1.39)"
+    "text": "$0.25/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
    },
    {
     "mark": "✗",
-    "text": "$425/mo above their median rent"
-   },
-   {
-    "mark": "✓",
-    "text": "In-unit W/D + fridge confirmed"
+    "text": "$528/mo above their median rent"
    },
    {
     "mark": "✓",
     "text": "1.83 mi from Windsong Ranch"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-06",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -63407,10 +63381,7 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [
-   "off_market",
-   "appliances_confirmed"
-  ],
+  "tags": [],
   "kitchen_photo_url": "https://i.rent.com/t_3x2_fixed_webp_lg/dfcdb15da0c67ccf51664c92bdcdf141",
   "kitchen_photo_source": "Rent.com",
   "kitchen_photo_verified": "scan",
@@ -76361,15 +76332,15 @@
   "rent": 1900,
   "rent_max": 1900,
   "beds": 3,
-  "baths": 2.0,
-  "sqft": 1633,
+  "baths": 2,
+  "sqft": 1620,
   "sqft_max": null,
-  "price_per_sqft": 1.16,
+  "price_per_sqft": 1.17,
   "type": "House",
   "community": "Not listed",
-  "miles_to_windsong": 3.82,
+  "miles_to_windsong": 3.81,
   "school_minutes": 20,
-  "school_miles": 11.53,
+  "school_miles": 11.54,
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "Not listed",
   "pets": "Not listed",
@@ -76378,44 +76349,51 @@
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "no photo",
-  "days_on_market": null,
+  "days_on_market": 1,
   "is_new": false,
-  "price_drop": false,
-  "prev_rent": null,
-  "first_seen": "Not listed",
-  "lat": 33.259515943438,
-  "lon": -96.945049626011,
-  "url": "https://www.homes.com/property/11109-gold-pan-trail-aubrey-tx/djrm61k2sckc1/",
+  "price_drop": true,
+  "prev_rent": 2000,
+  "first_seen": "2026-11-12",
+  "lat": 33.25968,
+  "lon": -96.9449,
+  "url": "https://www.zillow.com/homedetails/11109-Gold-Pan-Trl-Aubrey-TX-76227/2063009243_zpid/",
   "links": {
+   "Zillow": "https://www.zillow.com/homedetails/11109-Gold-Pan-Trl-Aubrey-TX-76227/2063009243_zpid/",
    "Homes.com": "https://www.homes.com/property/11109-gold-pan-trail-aubrey-tx/djrm61k2sckc1/"
   },
   "sources": [
+   "Zillow",
    "Homes.com"
   ],
   "image_url": "https://images.homes.com/listings/115/1090276115-273990632/11109-gold-pan-trail-aubrey-tx-buildingphoto-2.jpg",
   "photos": [
-   "https://images.homes.com/listings/115/1090276115-273990632/11109-gold-pan-trail-aubrey-tx-buildingphoto-2.jpg"
+   "https://images.homes.com/listings/115/1090276115-273990632/11109-gold-pan-trail-aubrey-tx-buildingphoto-2.jpg",
+   "https://photos.zillowstatic.com/fp/fefcd02152d20bb147736d3e80df4b2e-p_e.jpg"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Good value",
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.06/sqft below 59 similar 3-bed homes in Aubrey (median $1.22)"
+    "text": "$0.04/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
     "text": "$200/mo below their median rent"
    },
    {
+    "mark": "✓",
+    "text": "Rent cut $100 (was $2,000)"
+   },
+   {
     "mark": "✗",
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-12",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -76435,7 +76413,8 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-11T15:09:00-06:00",
   "tags": [
-   "off_market",
+   "price_drop",
+   "good_value",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -76452,15 +76431,15 @@
   "rent": 1900,
   "rent_max": 1900,
   "beds": 3,
-  "baths": 2.0,
+  "baths": 2,
   "sqft": 1568,
   "sqft_max": null,
   "price_per_sqft": 1.21,
   "type": "House",
   "community": "Not listed",
-  "miles_to_windsong": 5.55,
+  "miles_to_windsong": 5.56,
   "school_minutes": 17,
-  "school_miles": 9.07,
+  "school_miles": 9.08,
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "Not listed",
   "pets": "Not listed",
@@ -76469,44 +76448,51 @@
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "no photo",
-  "days_on_market": null,
+  "days_on_market": 18,
   "is_new": false,
-  "price_drop": false,
-  "prev_rent": null,
-  "first_seen": "Not listed",
-  "lat": 33.23496723541,
-  "lon": -96.974269341736,
-  "url": "https://www.homes.com/property/1613-abbottsford-ave-krugerville-tx/lxn8y2jg4dexk/",
+  "price_drop": true,
+  "prev_rent": 2000,
+  "first_seen": "2026-11-12",
+  "lat": 33.235016,
+  "lon": -96.974495,
+  "url": "https://www.zillow.com/homedetails/1613-Abbottsford-Ave-Aubrey-TX-76227/2058962147_zpid/",
   "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1613-Abbottsford-Ave-Aubrey-TX-76227/2058962147_zpid/",
    "Homes.com": "https://www.homes.com/property/1613-abbottsford-ave-krugerville-tx/lxn8y2jg4dexk/"
   },
   "sources": [
+   "Zillow",
    "Homes.com"
   ],
   "image_url": "https://images.homes.com/listings/115/0151517615-697840832/1613-abbottsford-ave-krugerville-tx-buildingphoto-2.jpg",
   "photos": [
-   "https://images.homes.com/listings/115/0151517615-697840832/1613-abbottsford-ave-krugerville-tx-buildingphoto-2.jpg"
+   "https://images.homes.com/listings/115/0151517615-697840832/1613-abbottsford-ave-krugerville-tx-buildingphoto-2.jpg",
+   "https://photos.zillowstatic.com/fp/2ce870a0bd682b6b9c3267e0ce2a594d-p_e.jpg"
   ],
   "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.06/sqft below 96 similar 3-bed homes within 4 mi (median $1.27)"
+    "mark": "•",
+    "text": "$/sqft in line with 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
-    "text": "$199/mo below their median rent"
+    "text": "$200/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $100 (was $2,000)"
    },
    {
     "mark": "✗",
     "text": "17 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-12",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -76526,7 +76512,7 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-11T15:09:00-06:00",
   "tags": [
-   "off_market",
+   "price_drop",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -76728,15 +76714,15 @@
   "rent": 1995,
   "rent_max": 1995,
   "beds": 3,
-  "baths": 2.0,
+  "baths": 2,
   "sqft": 1526,
   "sqft_max": null,
   "price_per_sqft": 1.31,
   "type": "House",
   "community": "Not listed",
-  "miles_to_windsong": 1.59,
+  "miles_to_windsong": 1.58,
   "school_minutes": 12,
-  "school_miles": 4.49,
+  "school_miles": 4.51,
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "Not listed",
   "pets": "Not listed",
@@ -76745,44 +76731,51 @@
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "no photo",
-  "days_on_market": null,
+  "days_on_market": 35,
   "is_new": false,
-  "price_drop": false,
-  "prev_rent": null,
-  "first_seen": "Not listed",
-  "lat": 33.256586769832,
-  "lon": -96.906375744121,
-  "url": "https://www.homes.com/property/1309-vernon-dr-providence-village-tx/fzhdph5jdvpf0/",
+  "price_drop": true,
+  "prev_rent": 2095,
+  "first_seen": "2026-11-12",
+  "lat": 33.256737,
+  "lon": -96.906075,
+  "url": "https://www.zillow.com/homedetails/1309-Vernon-Dr-Aubrey-TX-76227/2077566008_zpid/",
   "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1309-Vernon-Dr-Aubrey-TX-76227/2077566008_zpid/",
    "Homes.com": "https://www.homes.com/property/1309-vernon-dr-providence-village-tx/fzhdph5jdvpf0/"
   },
   "sources": [
+   "Zillow",
    "Homes.com"
   ],
   "image_url": "https://images.homes.com/listings/115/4963309915-741085042/1309-vernon-dr-providence-village-tx-primaryphoto.jpg",
   "photos": [
-   "https://images.homes.com/listings/115/4963309915-741085042/1309-vernon-dr-providence-village-tx-primaryphoto.jpg"
+   "https://images.homes.com/listings/115/4963309915-741085042/1309-vernon-dr-providence-village-tx-primaryphoto.jpg",
+   "https://photos.zillowstatic.com/fp/472937adc8f9f8bc33fe3e3ed5f14f77-p_e.jpg"
   ],
-  "value_tier": "Good value",
+  "value_tier": "Not good value",
   "value_reasons": [
    {
-    "mark": "✓",
-    "text": "$0.04/sqft below 12 similar 3-bed homes in Providence Village (median $1.35)"
+    "mark": "✗",
+    "text": "$0.10/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
    },
    {
     "mark": "✓",
-    "text": "$154/mo below their median rent"
+    "text": "$105/mo below their median rent"
    },
    {
     "mark": "✓",
-    "text": "1.59 mi from Windsong Ranch"
+    "text": "Rent cut $100 (was $2,095)"
+   },
+   {
+    "mark": "✓",
+    "text": "1.58 mi from Windsong Ranch"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-12",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -76802,8 +76795,7 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-11T15:09:00-06:00",
   "tags": [
-   "off_market",
-   "good_value",
+   "price_drop",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -77271,15 +77263,15 @@
   "rent": 2150,
   "rent_max": 2150,
   "beds": 4,
-  "baths": 2.0,
+  "baths": null,
   "sqft": 1738,
   "sqft_max": null,
   "price_per_sqft": 1.24,
   "type": "House",
   "community": "Not listed",
-  "miles_to_windsong": 3.33,
+  "miles_to_windsong": 3.3,
   "school_minutes": 20,
-  "school_miles": 11.22,
+  "school_miles": 11.26,
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "Not listed",
   "pets": "Not listed",
@@ -77292,40 +77284,47 @@
   "is_new": false,
   "price_drop": false,
   "prev_rent": null,
-  "first_seen": "Not listed",
-  "lat": 33.255857340831,
-  "lon": -96.937176299241,
-  "url": "https://www.homes.com/property/13125-enclave-pkwy-providence-village-tx/ftg7ftxfkr099/",
+  "first_seen": "2026-11-12",
+  "lat": 33.2559811,
+  "lon": -96.9365777,
+  "url": "https://www.redfin.com/TX/Aubrey/13125-Enclave-Pkwy-76227/home/182428566",
   "links": {
+   "Redfin": "https://www.redfin.com/TX/Aubrey/13125-Enclave-Pkwy-76227/home/182428566",
    "Homes.com": "https://www.homes.com/property/13125-enclave-pkwy-providence-village-tx/ftg7ftxfkr099/"
   },
   "sources": [
+   "Redfin",
    "Homes.com"
   ],
   "image_url": "https://images.homes.com/listings/115/5904417815-051086932/13125-enclave-pkwy-providence-village-tx-buildingphoto-2.jpg",
   "photos": [
-   "https://images.homes.com/listings/115/5904417815-051086932/13125-enclave-pkwy-providence-village-tx-buildingphoto-2.jpg"
+   "https://images.homes.com/listings/115/5904417815-051086932/13125-enclave-pkwy-providence-village-tx-buildingphoto-2.jpg",
+   "https://ssl.cdn-redfin.com/photo/rent/51778c6d-0cef-4995-9825-7a50c1cbfbc2/islphoto/genIsl.0_24.webp"
   ],
-  "value_tier": "Not good value",
+  "value_tier": "Poor value",
   "value_reasons": [
    {
-    "mark": "•",
-    "text": "$/sqft in line with 19 similar 4+ bed homes in Providence Village (median $1.23)"
+    "mark": "✗",
+    "text": "$0.14/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$150/mo below their median rent"
+    "text": "$345/mo below their median rent"
    },
    {
     "mark": "✗",
     "text": "20 min drive to Jerry Bryant Elem."
+   },
+   {
+    "mark": "✗",
+    "text": "1,738 sq ft, smaller than most of them"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-12",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -77345,7 +77344,6 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-11T15:09:00-06:00",
   "tags": [
-   "off_market",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -78166,15 +78164,15 @@
   "rent": 2250,
   "rent_max": 2250,
   "beds": 3,
-  "baths": 2.0,
-  "sqft": 1456,
+  "baths": 2,
+  "sqft": 1450,
   "sqft_max": null,
   "price_per_sqft": 1.55,
   "type": "House",
   "community": "Not listed",
-  "miles_to_windsong": 1.62,
-  "school_minutes": 12,
-  "school_miles": 5.27,
+  "miles_to_windsong": 1.61,
+  "school_minutes": 11,
+  "school_miles": 5.2,
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "Not listed",
   "pets": "Not listed",
@@ -78183,44 +78181,47 @@
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "no photo",
-  "days_on_market": null,
+  "days_on_market": 39,
   "is_new": false,
   "price_drop": false,
   "prev_rent": null,
-  "first_seen": "Not listed",
-  "lat": 33.235982915129,
-  "lon": -96.902522096998,
-  "url": "https://www.homes.com/property/1520-ellis-ln-aubrey-tx/yk3bzcczls2t8/",
+  "first_seen": "2026-11-12",
+  "lat": 33.23559,
+  "lon": -96.901955,
+  "url": "https://www.zillow.com/homedetails/1520-Ellis-Ln-Savannah-TX-76227/2087625618_zpid/",
   "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1520-Ellis-Ln-Savannah-TX-76227/2087625618_zpid/",
    "Homes.com": "https://www.homes.com/property/1520-ellis-ln-aubrey-tx/yk3bzcczls2t8/"
   },
   "sources": [
+   "Zillow",
    "Homes.com"
   ],
   "image_url": "https://images.homes.com/listings/115/0846813915-605181042/1520-ellis-ln-aubrey-tx-buildingphoto-2.jpg",
   "photos": [
-   "https://images.homes.com/listings/115/0846813915-605181042/1520-ellis-ln-aubrey-tx-buildingphoto-2.jpg"
+   "https://images.homes.com/listings/115/0846813915-605181042/1520-ellis-ln-aubrey-tx-buildingphoto-2.jpg",
+   "https://photos.zillowstatic.com/fp/73efec4cf8128cedbfb04e7219d96c2d-p_e.jpg"
   ],
   "value_tier": "Not good value",
   "value_reasons": [
    {
     "mark": "✗",
-    "text": "$0.34/sqft above 59 similar 3-bed homes in Aubrey (median $1.21)"
+    "text": "$0.30/sqft above 138 similar 3-bed homes within 4 mi (median $1.25)"
    },
    {
     "mark": "✗",
-    "text": "$150/mo above their median rent"
+    "text": "$50/mo above their median rent"
    },
    {
     "mark": "✓",
-    "text": "1.62 mi from Windsong Ranch"
+    "text": "1.61 mi from Windsong Ranch"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-12",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -78240,7 +78241,6 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-11T15:09:00-06:00",
   "tags": [
-   "off_market",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -78348,61 +78348,68 @@
   "rent": 2300,
   "rent_max": 2300,
   "beds": 4,
-  "baths": 3.0,
+  "baths": 3,
   "sqft": 2320,
   "sqft_max": null,
   "price_per_sqft": 0.99,
   "type": "House",
   "community": "Not listed",
-  "miles_to_windsong": 1.78,
+  "miles_to_windsong": 1.77,
   "school_minutes": 13,
   "school_miles": 4.62,
   "school": "Mrs. Jerry Bryant Elementary",
-  "available": "Not listed",
+  "available": "2026-12-01",
   "pets": "Not listed",
   "move_in_special": "Not listed",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
   "appliance_note": "W/D + fridge not listed",
   "kitchen_cabinets": "no photo",
-  "days_on_market": null,
+  "days_on_market": 35,
   "is_new": false,
-  "price_drop": false,
-  "prev_rent": null,
-  "first_seen": "Not listed",
-  "lat": 33.255788258411,
-  "lon": -96.909971621242,
-  "url": "https://www.homes.com/property/1120-waggoner-dr-krugerville-tx/gl5hxybfqbzps/",
+  "price_drop": true,
+  "prev_rent": 2400,
+  "first_seen": "2026-11-12",
+  "lat": 33.2556,
+  "lon": -96.90994,
+  "url": "https://www.zillow.com/homedetails/1120-Waggoner-Dr-Aubrey-TX-76227/338526624_zpid/",
   "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1120-Waggoner-Dr-Aubrey-TX-76227/338526624_zpid/",
    "Homes.com": "https://www.homes.com/property/1120-waggoner-dr-krugerville-tx/gl5hxybfqbzps/"
   },
   "sources": [
+   "Zillow",
    "Homes.com"
   ],
   "image_url": "https://images.homes.com/listings/115/2053283815-451699832/1120-waggoner-dr-krugerville-tx-buildingphoto-2.jpg",
   "photos": [
-   "https://images.homes.com/listings/115/2053283815-451699832/1120-waggoner-dr-krugerville-tx-buildingphoto-2.jpg"
+   "https://images.homes.com/listings/115/2053283815-451699832/1120-waggoner-dr-krugerville-tx-buildingphoto-2.jpg",
+   "https://photos.zillowstatic.com/fp/034c0c3a471cac45f0b87887c42e9d94-p_e.jpg"
   ],
   "value_tier": "Great value",
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "$0.13/sqft below 119 similar 4+ bed homes within 4 mi (median $1.12)"
+    "text": "$0.11/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
    },
    {
     "mark": "✓",
-    "text": "$150/mo below their median rent"
+    "text": "$195/mo below their median rent"
    },
    {
     "mark": "✓",
-    "text": "1.78 mi from Windsong Ranch"
+    "text": "Rent cut $100 (was $2,400)"
+   },
+   {
+    "mark": "✓",
+    "text": "1.77 mi from Windsong Ranch"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-12",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -78422,7 +78429,7 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-11T15:09:00-06:00",
   "tags": [
-   "off_market",
+   "price_drop",
    "great_value",
    "no_kitchen_photo"
   ],
@@ -87267,6 +87274,4395 @@
   "tags": [
    "new",
    "move_in_fits",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1700 gayla creek dr|little elm",
+  "address": "1700 Gayla Creek Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 1840,
+  "rent_max": 1840,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1757,
+  "sqft_max": null,
+  "price_per_sqft": 1.05,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.79,
+  "school_minutes": 14,
+  "school_miles": 6.96,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 11,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.206757,
+  "lon": -96.92048,
+  "url": "https://www.zillow.com/homedetails/1700-Gayla-Creek-Dr-Little-Elm-TX-75068/124266275_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1700-Gayla-Creek-Dr-Little-Elm-TX-75068/124266275_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Little-Elm/1700-Gayla-Creek-Dr-75068/home/58454628"
+  },
+  "sources": [
+   "Zillow",
+   "Redfin"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/f575c08b07a1b83f47efb899d19aa8fc-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/f575c08b07a1b83f47efb899d19aa8fc-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.19/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
+   },
+   {
+    "mark": "✓",
+    "text": "$358/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "3809 harper st|little elm",
+  "address": "3809 Harper St",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 1900,
+  "rent_max": 1900,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1664,
+  "sqft_max": null,
+  "price_per_sqft": 1.14,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 2.96,
+  "school_minutes": 11,
+  "school_miles": 5.11,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 22,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2295,
+  "first_seen": "2026-11-19",
+  "lat": 33.216,
+  "lon": -96.911194,
+  "url": "https://www.zillow.com/homedetails/3809-Harper-St-Little-Elm-TX-75068/2058475956_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/3809-Harper-St-Little-Elm-TX-75068/2058475956_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/ae73e2a711d2488831625da5b2d927a4-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/ae73e2a711d2488831625da5b2d927a4-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.07/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
+   },
+   {
+    "mark": "✓",
+    "text": "$595/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $395 (was $2,295)"
+   },
+   {
+    "mark": "✗",
+    "text": "1,664 sq ft, smaller than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1636 vernon dr|aubrey",
+  "address": "1636 Vernon Dr",
+  "city": "Aubrey",
+  "state": "TX",
+  "zip": "76227",
+  "rent": 1931,
+  "rent_max": 1931,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1932,
+  "sqft_max": null,
+  "price_per_sqft": 1.0,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.18,
+  "school_minutes": 11,
+  "school_miles": 4.02,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 38,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2061,
+  "first_seen": "2026-11-12",
+  "lat": 33.255756,
+  "lon": -96.899254,
+  "url": "https://www.zillow.com/homedetails/1636-Vernon-Dr-Aubrey-TX-76227/251214569_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1636-Vernon-Dr-Aubrey-TX-76227/251214569_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Providence-Village/1636-Vernon-Dr-76227/home/167523771"
+  },
+  "sources": [
+   "Zillow",
+   "Redfin"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/609f326e06d36caa16d6a93ea277cabc-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/609f326e06d36caa16d6a93ea277cabc-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.21/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
+   },
+   {
+    "mark": "✓",
+    "text": "$169/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $130 (was $2,061)"
+   },
+   {
+    "mark": "✓",
+    "text": "1.18 mi from Windsong Ranch"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "14045 ilderton st|pilot point",
+  "address": "14045 Ilderton St",
+  "city": "Pilot Point",
+  "state": "TX",
+  "zip": "76258",
+  "rent": 1975,
+  "rent_max": 1975,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2000,
+  "sqft_max": null,
+  "price_per_sqft": 0.99,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 4.17,
+  "school_minutes": 17,
+  "school_miles": 7.59,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 34,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.30996,
+  "lon": -96.88832,
+  "url": "https://www.zillow.com/homedetails/14045-Ilderton-St-Pilot-Point-TX-76258/2060177994_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/14045-Ilderton-St-Pilot-Point-TX-76258/2060177994_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/0e135dc87b1a9b64f5f1a23a9f538960-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/0e135dc87b1a9b64f5f1a23a9f538960-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.23/sqft below 21 similar 4+ bed homes within 4 mi (median $1.22)"
+   },
+   {
+    "mark": "✓",
+    "text": "$525/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "17 min drive to Jerry Bryant Elem."
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "good_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "848 lake forest trl|little elm",
+  "address": "848 Lake Forest Trl",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 1980,
+  "rent_max": 1980,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1868,
+  "sqft_max": null,
+  "price_per_sqft": 1.06,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 5.08,
+  "school_minutes": 16,
+  "school_miles": 7.59,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 11,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2100,
+  "first_seen": "2026-11-12",
+  "lat": 33.20379,
+  "lon": -96.948456,
+  "url": "https://www.zillow.com/homedetails/848-Lake-Forest-Trl-Little-Elm-TX-75068/69707961_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/848-Lake-Forest-Trl-Little-Elm-TX-75068/69707961_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/a9457dbdc3d25285c66e45b448b52dab-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/a9457dbdc3d25285c66e45b448b52dab-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.18/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
+   },
+   {
+    "mark": "✓",
+    "text": "$218/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $120 (was $2,100)"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "407 winchester dr|celina",
+  "address": "407 Winchester Dr",
+  "city": "Celina",
+  "state": "TX",
+  "zip": "75009",
+  "rent": 1995,
+  "rent_max": 1995,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1769,
+  "sqft_max": null,
+  "price_per_sqft": 1.13,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 6.11,
+  "school_minutes": 17,
+  "school_miles": 8.78,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-11-27",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 14,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2050,
+  "first_seen": "2026-11-12",
+  "lat": 33.28015,
+  "lon": -96.7806,
+  "url": "https://www.zillow.com/homedetails/407-Winchester-Dr-Celina-TX-75009/122294702_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/407-Winchester-Dr-Celina-TX-75009/122294702_zpid/",
+   "Homes.com": "https://www.homes.com/property/407-winchester-dr-celina-tx/0t46ry3v8fq7d/"
+  },
+  "sources": [
+   "Zillow",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/bbfb22779ee0d3df3a9bcea6ac25caa7-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/bbfb22779ee0d3df3a9bcea6ac25caa7-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.25/sqft below 10 similar 3-bed homes in Celina (median $1.38)"
+   },
+   {
+    "mark": "✓",
+    "text": "$330/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $55 (was $2,050)"
+   },
+   {
+    "mark": "✗",
+    "text": "17 min drive to Jerry Bryant Elem."
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "2329 scott creek dr|little elm",
+  "address": "2329 Scott Creek Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2000,
+  "rent_max": 2000,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1754,
+  "sqft_max": null,
+  "price_per_sqft": 1.14,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.79,
+  "school_minutes": 14,
+  "school_miles": 6.75,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-11-30",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 99,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2100,
+  "first_seen": "2026-11-12",
+  "lat": 33.208904,
+  "lon": -96.92333,
+  "url": "https://www.zillow.com/homedetails/2329-Scott-Creek-Dr-Little-Elm-TX-75068/122316072_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/2329-Scott-Creek-Dr-Little-Elm-TX-75068/122316072_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/ad763c12cade6b95dfd23cd3b0f45797-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/ad763c12cade6b95dfd23cd3b0f45797-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.10/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
+   },
+   {
+    "mark": "✓",
+    "text": "$198/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $100 (was $2,100)"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "411 winchester dr|celina",
+  "address": "411 Winchester Dr",
+  "city": "Celina",
+  "state": "TX",
+  "zip": "75009",
+  "rent": 2050,
+  "rent_max": 2050,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1768,
+  "sqft_max": null,
+  "price_per_sqft": 1.16,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 6.13,
+  "school_minutes": 17,
+  "school_miles": 8.77,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 42,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.28002,
+  "lon": -96.7802,
+  "url": "https://www.zillow.com/homedetails/411-Winchester-Dr-Celina-TX-75009/122292059_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/411-Winchester-Dr-Celina-TX-75009/122292059_zpid/",
+   "Homes.com": "https://www.homes.com/property/411-winchester-dr-celina-tx/22pyjthe6zzm2/"
+  },
+  "sources": [
+   "Zillow",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/4e710b192a46a85bf898c66741f11c28-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/4e710b192a46a85bf898c66741f11c28-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.22/sqft below 10 similar 3-bed homes in Celina (median $1.38)"
+   },
+   {
+    "mark": "✓",
+    "text": "$275/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "17 min drive to Jerry Bryant Elem."
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "good_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1304 rivers creek ln|little elm",
+  "address": "1304 Rivers Creek Ln",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2100,
+  "rent_max": 2100,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1753,
+  "sqft_max": null,
+  "price_per_sqft": 1.2,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.6,
+  "school_minutes": 14,
+  "school_miles": 5.71,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 45,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2150,
+  "first_seen": "2026-11-12",
+  "lat": 33.209644,
+  "lon": -96.919426,
+  "url": "https://www.zillow.com/homedetails/1304-Rivers-Creek-Ln-Little-Elm-TX-75068/125705348_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1304-Rivers-Creek-Ln-Little-Elm-TX-75068/125705348_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/9d2e0656e89b036dfb0475c51c9ebe97-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/9d2e0656e89b036dfb0475c51c9ebe97-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.04/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
+   },
+   {
+    "mark": "✓",
+    "text": "$98/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $50 (was $2,150)"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "good_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1321 rembrandt dr|little elm",
+  "address": "1321 Rembrandt Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2100,
+  "rent_max": 2100,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1985,
+  "sqft_max": null,
+  "price_per_sqft": 1.06,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 4.75,
+  "school_minutes": 15,
+  "school_miles": 7.42,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 74,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.204536,
+  "lon": -96.94155,
+  "url": "https://www.zillow.com/homedetails/1321-Rembrandt-Dr-Little-Elm-TX-75068/2086078697_zpid/?altId=100066001_bcd232246eddb21f73702235e11528079a30336b8d038f20651f4696acb995b7",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1321-Rembrandt-Dr-Little-Elm-TX-75068/2086078697_zpid/?altId=100066001_bcd232246eddb21f73702235e11528079a30336b8d038f20651f4696acb995b7",
+   "Homes.com": "https://www.homes.com/property/1321-rembrandt-dr-little-elm-tx/69s3tk6s3lec5/"
+  },
+  "sources": [
+   "Zillow",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/3cd71f1289c16a03a789a9d4bd4f819a-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/3cd71f1289c16a03a789a9d4bd4f819a-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "•",
+    "text": "$/sqft in line with 105 similar 4+ bed homes in Little Elm (median $1.07)"
+   },
+   {
+    "mark": "✓",
+    "text": "$395/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1632 megan creek dr|little elm",
+  "address": "1632 Megan Creek Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2100,
+  "rent_max": 2100,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1757,
+  "sqft_max": null,
+  "price_per_sqft": 1.2,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.74,
+  "school_minutes": 14,
+  "school_miles": 5.89,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 32,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.207207,
+  "lon": -96.91966,
+  "url": "https://www.zillow.com/homedetails/1632-Megan-Creek-Dr-Little-Elm-TX-75068/125565058_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1632-Megan-Creek-Dr-Little-Elm-TX-75068/125565058_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/6ae38f0aabc8f3ac9f5ff315aa9bab0a-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/6ae38f0aabc8f3ac9f5ff315aa9bab0a-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.04/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
+   },
+   {
+    "mark": "✓",
+    "text": "$98/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-11",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "good_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-11T22:44:39-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord says contact his agent tomorrow morning to schedule a tour",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Contact the agent Sat morning to schedule a tour",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1632-Megan-Creek-Dr-Little-Elm-TX-75068/125565058_zpid/"
+  }
+ },
+ {
+  "key": "1929 juniper dr|little elm",
+  "address": "1929 Juniper Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2100,
+  "rent_max": 2100,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1773,
+  "sqft_max": null,
+  "price_per_sqft": 1.18,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 5.31,
+  "school_minutes": 15,
+  "school_miles": 6.7,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-12-06",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 5,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2140,
+  "first_seen": "2026-11-12",
+  "lat": 33.17659,
+  "lon": -96.907135,
+  "url": "https://www.zillow.com/homedetails/1929-Juniper-Dr-Little-Elm-TX-75068/61850784_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1929-Juniper-Dr-Little-Elm-TX-75068/61850784_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Little-Elm/1929-Juniper-Dr-75068/home/32524411",
+   "Homes.com": "https://www.homes.com/property/1929-juniper-dr-little-elm-tx/kfcd9w6jx88r8/"
+  },
+  "sources": [
+   "Zillow",
+   "Redfin",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/ed5a734093346a5b149879d6e34d8911-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/ed5a734093346a5b149879d6e34d8911-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.06/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
+   },
+   {
+    "mark": "✓",
+    "text": "$98/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $40 (was $2,140)"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "good_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "131252 enclave pkwy|aubrey",
+  "address": "131252 Enclave Pkwy",
+  "city": "Aubrey",
+  "state": "TX",
+  "zip": "76227",
+  "rent": 2150,
+  "rent_max": 2150,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1784,
+  "sqft_max": null,
+  "price_per_sqft": 1.21,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.21,
+  "school_minutes": 20,
+  "school_miles": 11.34,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 39,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.255928,
+  "lon": -96.93507,
+  "url": "https://www.zillow.com/homedetails/131252-Enclave-Pkwy-Aubrey-TX-76227/466381480_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/131252-Enclave-Pkwy-Aubrey-TX-76227/466381480_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/cbe5608544f4e5a671a6b1bcb7332cb8-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/cbe5608544f4e5a671a6b1bcb7332cb8-p_e.jpg"
+  ],
+  "value_tier": "Poor value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.11/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
+   },
+   {
+    "mark": "✓",
+    "text": "$345/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "20 min drive to Jerry Bryant Elem."
+   },
+   {
+    "mark": "✗",
+    "text": "1,784 sq ft, smaller than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1908 christopher creek dr|little elm",
+  "address": "1908 Christopher Creek Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2150,
+  "rent_max": 2150,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2141,
+  "sqft_max": null,
+  "price_per_sqft": 1.0,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.93,
+  "school_minutes": 15,
+  "school_miles": 7.1,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 39,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2250,
+  "first_seen": "2026-11-12",
+  "lat": 33.20499,
+  "lon": -96.92145,
+  "url": "https://www.zillow.com/homedetails/1908-Christopher-Creek-Dr-Little-Elm-TX-75068/182340027_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1908-Christopher-Creek-Dr-Little-Elm-TX-75068/182340027_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Little-Elm/1908-Christopher-Creek-Dr-75068/home/109676942",
+   "Homes.com": "https://www.homes.com/property/1908-christopher-creek-dr-little-elm-tx/8pg7sjb9zbqr1/"
+  },
+  "sources": [
+   "Zillow",
+   "Redfin",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/3b166192f95147cf24792dc7693f4c61-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/3b166192f95147cf24792dc7693f4c61-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.07/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
+   },
+   {
+    "mark": "✓",
+    "text": "$345/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $100 (was $2,250)"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "10009 eagle pass pl|mckinney",
+  "address": "10009 Eagle Pass Pl",
+  "city": "McKinney",
+  "state": "TX",
+  "zip": "75071",
+  "rent": 2200,
+  "rent_max": 2200,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1418,
+  "sqft_max": null,
+  "price_per_sqft": 1.55,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 8.02,
+  "school_minutes": 16,
+  "school_miles": 8.95,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 32,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2300,
+  "first_seen": "2026-11-12",
+  "lat": 33.207043,
+  "lon": -96.75104,
+  "url": "https://www.zillow.com/homedetails/10009-Eagle-Pass-Pl-McKinney-TX-75071/2086889236_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/10009-Eagle-Pass-Pl-McKinney-TX-75071/2086889236_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/07bbfbaba4894a63717812db5faacda5-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/07bbfbaba4894a63717812db5faacda5-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.20/sqft above 24 similar 3-bed homes in McKinney (median $1.36)"
+   },
+   {
+    "mark": "✓",
+    "text": "$145/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $100 (was $2,300)"
+   },
+   {
+    "mark": "✗",
+    "text": "1,418 sq ft, smaller than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1026 port aransas dr|little elm",
+  "address": "1026 Port Aransas Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2200,
+  "rent_max": 2200,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1564,
+  "sqft_max": null,
+  "price_per_sqft": 1.41,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 5.92,
+  "school_minutes": 17,
+  "school_miles": 7.91,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 8,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.172874,
+  "lon": -96.92455,
+  "url": "https://www.zillow.com/homedetails/1026-Port-Aransas-Dr-Little-Elm-TX-75068/60214223_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1026-Port-Aransas-Dr-Little-Elm-TX-75068/60214223_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/9abe71b347402b64fa679a706937378c-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/9abe71b347402b64fa679a706937378c-p_e.jpg"
+  ],
+  "value_tier": "Poor value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.18/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
+   },
+   {
+    "mark": "✗",
+    "text": "17 min drive to Jerry Bryant Elem."
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "15910 crosslake ct|prosper",
+  "address": "15910 Crosslake Ct",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 2200,
+  "rent_max": 2200,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1442,
+  "sqft_max": null,
+  "price_per_sqft": 1.53,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.58,
+  "school_minutes": 4,
+  "school_miles": 0.75,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 47,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.238148,
+  "lon": -96.85663,
+  "url": "https://www.zillow.com/homedetails/15910-Crosslake-Ct-Prosper-TX-75078/89520476_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/15910-Crosslake-Ct-Prosper-TX-75078/89520476_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/3647954ea736ac11f9c3064a207eb03b-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/3647954ea736ac11f9c3064a207eb03b-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.19/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
+   },
+   {
+    "mark": "✓",
+    "text": "$275/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "1.58 mi from Windsong Ranch"
+   },
+   {
+    "mark": "✗",
+    "text": "1,442 sq ft, smaller than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": true,
+  "hidden": false,
+  "status": "toured",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-11",
+  "tour_at": "2026-12-11T17:00:00-06:00",
+  "tour_end": null,
+  "tour_confirmed": false,
+  "tour_label": "Fri Dec 11, 5:00 PM CT (confirmed)",
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": "Fri Dec 11, 5:00 PM (confirmed tour; no hard deadline)",
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "hearted",
+   "toured",
+   "your_turn",
+   "deadline",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-11T15:03:30-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord confirms a tour for Fri Dec 11, 5:00 PM",
+   "turn": "your_turn",
+   "status_label": "Toured",
+   "next_step": "Tour Fri Dec 11, 5:00 PM (confirmed)",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/89520476_zpid/"
+  }
+ },
+ {
+  "key": "2608 warren ln|aubrey",
+  "address": "2608 Warren Ln",
+  "city": "Aubrey",
+  "state": "TX",
+  "zip": "76227",
+  "rent": 2200,
+  "rent_max": 2200,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2084,
+  "sqft_max": null,
+  "price_per_sqft": 1.06,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.89,
+  "school_minutes": 13,
+  "school_miles": 4.62,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 24,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-15",
+  "lat": 33.252354,
+  "lon": -96.91252,
+  "url": "https://www.zillow.com/homedetails/2608-Warren-Ln-Aubrey-TX-76227/249593479_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/2608-Warren-Ln-Aubrey-TX-76227/249593479_zpid/",
+   "Homes.com": "https://www.homes.com/property/2608-warren-ln-aubrey-tx/gx086n1rfsg3y/"
+  },
+  "sources": [
+   "Zillow",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/277ea4bb3ca02a7ce84dd8b9385b34a4-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/277ea4bb3ca02a7ce84dd8b9385b34a4-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.04/sqft below 73 similar 4+ bed homes in Aubrey (median $1.10)"
+   },
+   {
+    "mark": "✓",
+    "text": "$295/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "1.89 mi from Windsong Ranch"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "good_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "6229 abby dr|aubrey",
+  "address": "6229 Abby Dr",
+  "city": "Aubrey",
+  "state": "TX",
+  "zip": "76227",
+  "rent": 2200,
+  "rent_max": 2200,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1851,
+  "sqft_max": null,
+  "price_per_sqft": 1.19,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.74,
+  "school_minutes": 14,
+  "school_miles": 5.29,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-11-14",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 49,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2300,
+  "first_seen": "2026-11-12",
+  "lat": 33.274544,
+  "lon": -96.8871,
+  "url": "https://www.zillow.com/homedetails/6229-Abby-Dr-Aubrey-TX-76227/338526548_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/6229-Abby-Dr-Aubrey-TX-76227/338526548_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/4987a62ca54a279384ee7a91a2c1829f-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/4987a62ca54a279384ee7a91a2c1829f-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.09/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
+   },
+   {
+    "mark": "✓",
+    "text": "$295/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $100 (was $2,300)"
+   },
+   {
+    "mark": "✓",
+    "text": "1.74 mi from Windsong Ranch"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "661 gray wolf dr|prosper",
+  "address": "661 Gray Wolf Dr",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 2250,
+  "rent_max": 2250,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1908,
+  "sqft_max": null,
+  "price_per_sqft": 1.18,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.55,
+  "school_minutes": 10,
+  "school_miles": 5.07,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-11-27",
+  "pets": "yes",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 18,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-26",
+  "lat": 33.229263,
+  "lon": -96.89016,
+  "url": "https://www.zillow.com/homedetails/661-Gray-Wolf-Dr-Prosper-TX-75078/243581072_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/661-Gray-Wolf-Dr-Prosper-TX-75078/243581072_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Prosper/661-Gray-Wolf-Dr-75078/home/144101510",
+   "Rent.com": "https://www.rent.com/r/661-gray-wolf-dr-prosper-tx-144101510"
+  },
+  "sources": [
+   "Zillow",
+   "Redfin",
+   "Rent.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/b8815861761d275e4c19c39cbb0fe3f9-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/b8815861761d275e4c19c39cbb0fe3f9-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.18/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
+   },
+   {
+    "mark": "✓",
+    "text": "$225/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "1.55 mi from Windsong Ranch"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": true,
+  "hidden": false,
+  "status": "toured",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-08",
+  "tour_at": "2026-12-07T17:30:00-06:00",
+  "tour_end": "2026-12-07T18:00:00-06:00",
+  "tour_confirmed": false,
+  "tour_label": "Mon Dec 7, 5:30 PM CT (self-guided)",
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "hearted",
+   "toured",
+   "your_turn",
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": {
+   "channel": "Tenant Turner (email/text)",
+   "contact_org": "PURE HomeRiver Property Management",
+   "last_message_at": "2026-12-08T05:02:00-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Automated emails: invited you to apply after the viewing, then to request a viewing time",
+   "turn": "your_turn",
+   "status_label": "Toured",
+   "next_step": "Confirm the tour happened and rate it",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/661-Gray-Wolf-Dr-Prosper-TX-75078/243581072_zpid/"
+  }
+ },
+ {
+  "key": "1209 lone pine dr|little elm",
+  "address": "1209 Lone Pine Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2295,
+  "rent_max": 2295,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1666,
+  "sqft_max": null,
+  "price_per_sqft": 1.38,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.53,
+  "school_minutes": 10,
+  "school_miles": 4.21,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 42,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2350,
+  "first_seen": "2026-11-12",
+  "lat": 33.19903,
+  "lon": -96.88275,
+  "url": "https://www.zillow.com/homedetails/1209-Lone-Pine-Dr-Little-Elm-TX-75068/89508665_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1209-Lone-Pine-Dr-Little-Elm-TX-75068/89508665_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/37cf967bfffdd5ca3c61d8ad7f8f7dc7-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/37cf967bfffdd5ca3c61d8ad7f8f7dc7-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.15/sqft above 102 similar 3-bed homes in Little Elm (median $1.23)"
+   },
+   {
+    "mark": "✗",
+    "text": "$100/mo above their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $55 (was $2,350)"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1290 lasso dr|little elm",
+  "address": "1290 Lasso Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2295,
+  "rent_max": 2295,
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2547,
+  "sqft_max": null,
+  "price_per_sqft": 0.9,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 5.33,
+  "school_minutes": 15,
+  "school_miles": 7.16,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 80,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2375,
+  "first_seen": "2026-11-12",
+  "lat": 33.17998,
+  "lon": -96.918724,
+  "url": "https://www.zillow.com/homedetails/1290-Lasso-Dr-Little-Elm-TX-75068/83749520_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1290-Lasso-Dr-Little-Elm-TX-75068/83749520_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Little-Elm/1290-Lasso-Dr-75068/home/32682643",
+   "Homes.com": "https://www.homes.com/property/1290-lasso-dr-little-elm-tx/04nfqp0gk1981/"
+  },
+  "sources": [
+   "Zillow",
+   "Redfin",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/bc7982385746e62b54d3fe2b198086b0-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/bc7982385746e62b54d3fe2b198086b0-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.17/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
+   },
+   {
+    "mark": "✓",
+    "text": "$200/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $80 (was $2,375)"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1716 gayla creek dr|little elm",
+  "address": "1716 Gayla Creek Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2295,
+  "rent_max": 2295,
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2477,
+  "sqft_max": null,
+  "price_per_sqft": 0.93,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.82,
+  "school_minutes": 14,
+  "school_miles": 7.0,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 49,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.20632,
+  "lon": -96.920494,
+  "url": "https://www.zillow.com/homedetails/1716-Gayla-Creek-Dr-Little-Elm-TX-75068/124268624_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1716-Gayla-Creek-Dr-Little-Elm-TX-75068/124268624_zpid/",
+   "Homes.com": "https://www.homes.com/property/1716-gayla-creek-dr-little-elm-tx/thx1c8rerpw88/"
+  },
+  "sources": [
+   "Zillow",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/217a4099b4f9de30b77a443af92cd6fa-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/217a4099b4f9de30b77a443af92cd6fa-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.14/sqft below 105 similar 4+ bed homes in Little Elm (median $1.07)"
+   },
+   {
+    "mark": "✓",
+    "text": "$200/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-11",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-11T22:54:46-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord asks for a photo of your ID by text to get the self-tour code",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Decide on the ID ask for a self tour",
+   "draft_pending": false,
+   "listing_url": "https://www.coldwellbankerhomes.com/tx/little-elm/1716-gayla-creek-dr/pid_74433036/"
+  }
+ },
+ {
+  "key": "2205 malone dr|mckinney",
+  "address": "2205 Malone Dr",
+  "city": "McKinney",
+  "state": "TX",
+  "zip": "75072",
+  "rent": 2295,
+  "rent_max": 2295,
+  "beds": 3,
+  "baths": 3,
+  "sqft": 2136,
+  "sqft_max": null,
+  "price_per_sqft": 1.07,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 8.16,
+  "school_minutes": 18,
+  "school_miles": 9.92,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 42,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.185863,
+  "lon": -96.76137,
+  "url": "https://www.zillow.com/homedetails/2205-Malone-Dr-McKinney-TX-75072/80066694_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/2205-Malone-Dr-McKinney-TX-75072/80066694_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/5cb7d4d4590677e0ce46a45287c190b6-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/5cb7d4d4590677e0ce46a45287c190b6-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.30/sqft below 24 similar 3-bed homes in McKinney (median $1.37)"
+   },
+   {
+    "mark": "✓",
+    "text": "$50/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "18 min drive to Jerry Bryant Elem."
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "good_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "4021 alcott ct|aubrey",
+  "address": "4021 Alcott Ct",
+  "city": "Aubrey",
+  "state": "TX",
+  "zip": "76227",
+  "rent": 2295,
+  "rent_max": 2295,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1865,
+  "sqft_max": null,
+  "price_per_sqft": 1.23,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.58,
+  "school_minutes": 12,
+  "school_miles": 4.97,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2027-01-02",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 25,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-16",
+  "lat": 33.271187,
+  "lon": -96.890274,
+  "url": "https://www.zillow.com/homedetails/4021-Alcott-Ct-Aubrey-TX-76227/339236685_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/4021-Alcott-Ct-Aubrey-TX-76227/339236685_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/5827202e951ac0b2fd5226cf2414bed7-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/5827202e951ac0b2fd5226cf2414bed7-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.13/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
+   },
+   {
+    "mark": "✓",
+    "text": "$200/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "1.58 mi from Windsong Ranch"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "fits",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "move_in_fits",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "6217 bracken dr|aubrey",
+  "address": "6217 Bracken Dr",
+  "city": "Aubrey",
+  "state": "TX",
+  "zip": "76227",
+  "rent": 2299,
+  "rent_max": 2299,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2124,
+  "sqft_max": null,
+  "price_per_sqft": 1.08,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.48,
+  "school_minutes": 13,
+  "school_miles": 5.14,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-11-13",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 27,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.270737,
+  "lon": -96.88639,
+  "url": "https://www.zillow.com/homedetails/6217-Bracken-Dr-Aubrey-TX-76227/338526574_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/6217-Bracken-Dr-Aubrey-TX-76227/338526574_zpid/",
+   "Homes.com": "https://www.homes.com/property/6217-bracken-dr-aubrey-tx/fhj4byrhg66l9/"
+  },
+  "sources": [
+   "Zillow",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/dc7518733df38918a588c61a45ee854a-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/dc7518733df38918a588c61a45ee854a-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "•",
+    "text": "$/sqft in line with 73 similar 4+ bed homes in Aubrey (median $1.10)"
+   },
+   {
+    "mark": "✓",
+    "text": "$196/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "1.48 mi from Windsong Ranch"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-11-29",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "good_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-11-29",
+   "last_message_by": "lister",
+   "last_message_summary": null,
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Reply to the lister",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/6217-Bracken-Dr-Aubrey-TX-76227/338526574_zpid/"
+  }
+ },
+ {
+  "key": "10956 rankin dr|frisco",
+  "address": "10956 Rankin Dr",
+  "city": "Frisco",
+  "state": "TX",
+  "zip": "75035",
+  "rent": 2300,
+  "rent_max": 2300,
+  "beds": 3,
+  "baths": 3,
+  "sqft": 2354,
+  "sqft_max": null,
+  "price_per_sqft": 0.98,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 6.97,
+  "school_minutes": 15,
+  "school_miles": 7.56,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 40,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.187687,
+  "lon": -96.78509,
+  "url": "https://www.zillow.com/homedetails/10956-Rankin-Dr-Frisco-TX-75035/83752593_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/10956-Rankin-Dr-Frisco-TX-75035/83752593_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/0fa54e5c1c679b9ebda00f2dd1c5b2ac-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/0fa54e5c1c679b9ebda00f2dd1c5b2ac-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.34/sqft below 58 similar 3-bed homes in Frisco (median $1.32)"
+   },
+   {
+    "mark": "✓",
+    "text": "$148/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "2,354 sq ft, bigger than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1404 villa paloma blvd|little elm",
+  "address": "1404 Villa Paloma Blvd",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2300,
+  "rent_max": 2300,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 2200,
+  "sqft_max": null,
+  "price_per_sqft": 1.05,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.77,
+  "school_minutes": 13,
+  "school_miles": 6.72,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 10,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.20919,
+  "lon": -96.92319,
+  "url": "https://www.zillow.com/homedetails/1404-Villa-Paloma-Blvd-Little-Elm-TX-75068/122309631_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1404-Villa-Paloma-Blvd-Little-Elm-TX-75068/122309631_zpid/",
+   "Homes.com": "https://www.homes.com/property/1404-villa-paloma-blvd-little-elm-tx/etpn9qtnypqtn/"
+  },
+  "sources": [
+   "Zillow",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/f3a816a1bd74ed2910035ae139a90768-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/f3a816a1bd74ed2910035ae139a90768-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.19/sqft below 102 similar 3-bed homes in Little Elm (median $1.24)"
+   },
+   {
+    "mark": "✗",
+    "text": "$105/mo above their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "2,200 sq ft, bigger than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1617 vernon dr|aubrey",
+  "address": "1617 Vernon Dr",
+  "city": "Aubrey",
+  "state": "TX",
+  "zip": "76227",
+  "rent": 2300,
+  "rent_max": 2300,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1960,
+  "sqft_max": null,
+  "price_per_sqft": 1.17,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.23,
+  "school_minutes": 11,
+  "school_miles": 4.05,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 16,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.25593,
+  "lon": -96.89999,
+  "url": "https://www.zillow.com/homedetails/1617-Vernon-Dr-Aubrey-TX-76227/302681134_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1617-Vernon-Dr-Aubrey-TX-76227/302681134_zpid/",
+   "Homes.com": "https://www.homes.com/property/1617-vernon-dr-aubrey-tx/570c0p45epe7s/"
+  },
+  "sources": [
+   "Zillow",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/d7844a98535ac7b86a5b52021ec2fdeb-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/d7844a98535ac7b86a5b52021ec2fdeb-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.04/sqft below 63 similar 3-bed homes in Aubrey (median $1.21)"
+   },
+   {
+    "mark": "✗",
+    "text": "$200/mo above their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "1.23 mi from Windsong Ranch"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "good_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "944 glover dr|aubrey",
+  "address": "944 Glover Dr",
+  "city": "Aubrey",
+  "state": "TX",
+  "zip": "76227",
+  "rent": 2300,
+  "rent_max": 2300,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1447,
+  "sqft_max": null,
+  "price_per_sqft": 1.59,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.88,
+  "school_minutes": 13,
+  "school_miles": 4.95,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2027-01-11",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 40,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.24535,
+  "lon": -96.912094,
+  "url": "https://www.zillow.com/homedetails/944-Glover-Dr-Aubrey-TX-76227/2067876336_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/944-Glover-Dr-Aubrey-TX-76227/2067876336_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/09659e7b4c4e6427624948bee6f94d6f-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/09659e7b4c4e6427624948bee6f94d6f-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.38/sqft above 63 similar 3-bed homes in Aubrey (median $1.21)"
+   },
+   {
+    "mark": "✗",
+    "text": "$200/mo above their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "1.88 mi from Windsong Ranch"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": true,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "fits",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "hearted",
+   "move_in_fits",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "3012 denver ave|aubrey",
+  "address": "3012 Denver Ave",
+  "city": "Aubrey",
+  "state": "TX",
+  "zip": "76227",
+  "rent": 2380,
+  "rent_max": 2380,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1862,
+  "sqft_max": null,
+  "price_per_sqft": 1.28,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.73,
+  "school_minutes": 20,
+  "school_miles": 11.14,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2027-01-20",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 9,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2400,
+  "first_seen": "2026-11-12",
+  "lat": 33.254795,
+  "lon": -96.944275,
+  "url": "https://www.zillow.com/homedetails/3012-Denver-Ave-Aubrey-TX-76227/336797159_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/3012-Denver-Ave-Aubrey-TX-76227/336797159_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/2f33ff78573db1aff0dc2c9eab6f5d59-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/2f33ff78573db1aff0dc2c9eab6f5d59-p_e.jpg"
+  ],
+  "value_tier": "Poor value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.18/sqft above 73 similar 4+ bed homes in Aubrey (median $1.10)"
+   },
+   {
+    "mark": "✓",
+    "text": "$115/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "20 min drive to Jerry Bryant Elem."
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "after_jan_15",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "16509 amistad ave|prosper",
+  "address": "16509 Amistad Ave",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 2395,
+  "rent_max": 2395,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 2060,
+  "sqft_max": null,
+  "price_per_sqft": 1.16,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 2.03,
+  "school_minutes": 5,
+  "school_miles": 1.19,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-12-01",
+  "pets": "yes",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": true,
+  "appliances_status": "confirmed",
+  "appliance_note": "In-unit W/D + fridge",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 13,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.236782,
+  "lon": -96.848656,
+  "url": "https://www.zillow.com/homedetails/16509-Amistad-Ave-Prosper-TX-75078/122311115_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/16509-Amistad-Ave-Prosper-TX-75078/122311115_zpid/",
+   "Rent.com": "https://www.rent.com/r/16509-amistad-avenue-prosper-tx-59373623",
+   "Homes.com": "https://www.homes.com/property/16509-amistad-ave-prosper-tx/cz7ngggk0vbyj/"
+  },
+  "sources": [
+   "Zillow",
+   "Rent.com",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/c2a56ec18e0743f91af30ec9c183c921-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/c2a56ec18e0743f91af30ec9c183c921-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.20/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
+   },
+   {
+    "mark": "✓",
+    "text": "$80/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "In-unit W/D + fridge confirmed"
+   },
+   {
+    "mark": "✓",
+    "text": "5 min drive to Jerry Bryant Elem."
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "appliances_confirmed",
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "945 lake cypress ln|little elm",
+  "address": "945 Lake Cypress Ln",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2395,
+  "rent_max": 2395,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2024,
+  "sqft_max": null,
+  "price_per_sqft": 1.18,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 5.1,
+  "school_minutes": 16,
+  "school_miles": 7.66,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-12-01",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 52,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-12",
+  "lat": 33.20196,
+  "lon": -96.947,
+  "url": "https://www.zillow.com/homedetails/945-Lake-Cypress-Ln-Little-Elm-TX-75068/243581209_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/945-Lake-Cypress-Ln-Little-Elm-TX-75068/243581209_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/b89d63582196ad06d095a5b5e875769e-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/b89d63582196ad06d095a5b5e875769e-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.11/sqft above 105 similar 4+ bed homes in Little Elm (median $1.07)"
+   },
+   {
+    "mark": "✓",
+    "text": "$100/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1316 renoir dr|lake dallas",
+  "address": "1316 Renoir Dr",
+  "city": "Lake Dallas",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2400,
+  "rent_max": 2400,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1862,
+  "sqft_max": null,
+  "price_per_sqft": 1.29,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 4.82,
+  "school_minutes": 16,
+  "school_miles": 7.47,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-12-11",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 73,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-11-13",
+  "lat": 33.203087,
+  "lon": -96.941795,
+  "url": "https://www.zillow.com/homedetails/1316-Renoir-Dr-Lake-Dallas-TX-75068/249590955_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1316-Renoir-Dr-Lake-Dallas-TX-75068/249590955_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/d46f6c6c470046437595a276960f7da9-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/d46f6c6c470046437595a276960f7da9-p_e.jpg"
+  ],
+  "value_tier": "Poor value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.21/sqft above 202 similar 4+ bed homes within 4 mi (median $1.08)"
+   },
+   {
+    "mark": "✓",
+    "text": "$50/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1060 barrington dr|prosper",
+  "address": "1060 Barrington Dr",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 2500,
+  "rent_max": 2500,
+  "beds": 5,
+  "baths": 3,
+  "sqft": 2952,
+  "sqft_max": null,
+  "price_per_sqft": 0.85,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.93,
+  "school_minutes": 10,
+  "school_miles": 4.57,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Now",
+  "pets": "yes",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": true,
+  "appliances_status": "confirmed",
+  "appliance_note": "In-unit W/D + fridge",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 33,
+  "is_new": false,
+  "price_drop": true,
+  "prev_rent": 2600,
+  "first_seen": "2026-12-01",
+  "lat": 33.224625,
+  "lon": -96.894005,
+  "url": "https://www.zillow.com/homedetails/1060-Barrington-Dr-Prosper-TX-75078/83733087_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1060-Barrington-Dr-Prosper-TX-75078/83733087_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Prosper/1060-Barrington-Dr-75078/home/32678226",
+   "Rent.com": "https://www.rent.com/r/1060-barrington-dr-prosper-tx-32678226",
+   "Homes.com": "https://www.homes.com/property/1060-barrington-dr-prosper-tx/mrdqbheh7kpx3/"
+  },
+  "sources": [
+   "Zillow",
+   "Redfin",
+   "Rent.com",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/fa95e14e64d2287f15fe9e2a996cd544-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/fa95e14e64d2287f15fe9e2a996cd544-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.32/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
+   },
+   {
+    "mark": "✓",
+    "text": "$300/mo below their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "Rent cut $100 (was $2,600)"
+   },
+   {
+    "mark": "✓",
+    "text": "In-unit W/D + fridge confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "price_drop",
+   "appliances_confirmed",
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "605 stableford st|celina",
+  "address": "605 Stableford St",
+  "city": "Celina",
+  "state": "TX",
+  "zip": "75009",
+  "rent": 2650,
+  "rent_max": 2650,
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2123,
+  "sqft_max": null,
+  "price_per_sqft": 1.25,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 5.21,
+  "school_minutes": 14,
+  "school_miles": 7.18,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 46,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-01",
+  "lat": 33.265163,
+  "lon": -96.79161,
+  "url": "https://www.zillow.com/homedetails/605-Stableford-St-Celina-TX-75009/168641733_zpid/?altId=100066001_22dd3da73e1c373e16747d1b636f277c526eeff2efdb2f0b5112b85a7e8f63d5",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/605-Stableford-St-Celina-TX-75009/168641733_zpid/?altId=100066001_22dd3da73e1c373e16747d1b636f277c526eeff2efdb2f0b5112b85a7e8f63d5",
+   "Homes.com": "https://www.homes.com/property/605-stableford-st-celina-tx/qr1p0vwhvkrpp/"
+  },
+  "sources": [
+   "Zillow",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/c6c8da7c7974a5069ac8f0b61ea7d111-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/c6c8da7c7974a5069ac8f0b61ea7d111-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "•",
+    "text": "$/sqft in line with 30 similar 4+ bed homes in Celina (median $1.23)"
+   },
+   {
+    "mark": "✓",
+    "text": "$148/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "3508 highland bayou dr|prosper",
+  "address": "3508 Highland Bayou Dr",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 2700,
+  "rent_max": 2700,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1892,
+  "sqft_max": null,
+  "price_per_sqft": 1.43,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 2.64,
+  "school_minutes": 10,
+  "school_miles": 3.7,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-12-01",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "fridge confirmed, washer/dryer not listed",
+  "appliance_note": "Fridge · W/D not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 4,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-01",
+  "lat": 33.267372,
+  "lon": -96.839355,
+  "url": "https://www.zillow.com/homedetails/3508-Highland-Bayou-Dr-Prosper-TX-75078/336795381_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/3508-Highland-Bayou-Dr-Prosper-TX-75078/336795381_zpid/",
+   "Rent.com": "https://www.rent.com/r/3508-highland-bayou-drive-prosper-tx-lc7035205",
+   "Homes.com": "https://www.homes.com/property/3508-highland-bayou-dr-prosper-tx/0rv3tpf5kcvtf/"
+  },
+  "sources": [
+   "Zillow",
+   "Rent.com",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/8fbef0cc1cc3ca984ac4359f263674f1-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/8fbef0cc1cc3ca984ac4359f263674f1-p_e.jpg"
+  ],
+  "value_tier": "Poor value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.29/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
+   },
+   {
+    "mark": "✓",
+    "text": "$100/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1208 cassidy hls|prosper",
+  "address": "1208 Cassidy Hls",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 2900,
+  "rent_max": 2900,
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2125,
+  "sqft_max": null,
+  "price_per_sqft": 1.36,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 6.72,
+  "school_minutes": 18,
+  "school_miles": 8.72,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Now",
+  "pets": "yes",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 7,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-06",
+  "lat": 33.265636,
+  "lon": -96.765205,
+  "url": "https://www.zillow.com/homedetails/1208-Cassidy-Hls-Prosper-TX-75078/440577683_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1208-Cassidy-Hls-Prosper-TX-75078/440577683_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Prosper/1208-Cassidy-Hls-75078/home/192640629",
+   "Rent.com": "https://www.rent.com/r/1208-cassidy-hls-prosper-tx-192640629"
+  },
+  "sources": [
+   "Zillow",
+   "Redfin",
+   "Rent.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/42897749f3e082ae3830f1c57f22c289-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/42897749f3e082ae3830f1c57f22c289-p_e.jpg"
+  ],
+  "value_tier": "Poor value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.22/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
+   },
+   {
+    "mark": "✗",
+    "text": "$100/mo above their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "18 min drive to Jerry Bryant Elem."
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "2804 hackberry creek trl|celina",
+  "address": "2804 Hackberry Creek Trl",
+  "city": "Celina",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 2900,
+  "rent_max": 2900,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2216,
+  "sqft_max": null,
+  "price_per_sqft": 1.31,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.32,
+  "school_minutes": 11,
+  "school_miles": 4.21,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 16,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-01",
+  "lat": 33.26893,
+  "lon": -96.82724,
+  "url": "https://www.zillow.com/homedetails/2804-Hackberry-Creek-Trl-Celina-TX-75078/249770966_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/2804-Hackberry-Creek-Trl-Celina-TX-75078/249770966_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/4b14edaf67e5233012505ed35a1eac3d-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/4b14edaf67e5233012505ed35a1eac3d-p_e.jpg"
+  ],
+  "value_tier": "Not good value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.08/sqft above 30 similar 4+ bed homes in Celina (median $1.23)"
+   },
+   {
+    "mark": "✗",
+    "text": "$105/mo above their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "509 w first st|prosper",
+  "address": "509 W First St",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 2900,
+  "rent_max": 2900,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1336,
+  "sqft_max": null,
+  "price_per_sqft": 2.17,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 4.29,
+  "school_minutes": 10,
+  "school_miles": 4.19,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2027-01-01",
+  "pets": "yes",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 0,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-06",
+  "lat": 33.2366355,
+  "lon": -96.8075413,
+  "url": "https://www.redfin.com/TX/Prosper/509-W-First-St-75078/home/207254502",
+  "links": {
+   "Redfin": "https://www.redfin.com/TX/Prosper/509-W-First-St-75078/home/207254502",
+   "Rent.com": "https://www.rent.com/r/509-w-first-st-prosper-tx-207254502"
+  },
+  "sources": [
+   "Redfin",
+   "Rent.com"
+  ],
+  "image_url": "https://ssl.cdn-redfin.com/photo/rent/50c60600-ac2b-469f-b4c3-a41db082d9c0/islphoto/genIsl.0_14.webp",
+  "photos": [
+   "https://ssl.cdn-redfin.com/photo/rent/50c60600-ac2b-469f-b4c3-a41db082d9c0/islphoto/genIsl.0_14.webp"
+  ],
+  "value_tier": "Poor value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.83/sqft above 30 similar 3-bed homes in Prosper (median $1.34)"
+   },
+   {
+    "mark": "✗",
+    "text": "$454/mo above their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "1,336 sq ft, smaller than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "fits",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "move_in_fits",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "16716 central garden ln|prosper",
+  "address": "16716 Central Garden Ln",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 2925,
+  "rent_max": 2925,
+  "beds": 4,
+  "baths": 4,
+  "sqft": 3007,
+  "sqft_max": null,
+  "price_per_sqft": 0.97,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 2.05,
+  "school_minutes": 6,
+  "school_miles": 1.27,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Now",
+  "pets": "yes",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 73,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-01",
+  "lat": 33.241535,
+  "lon": -96.84597,
+  "url": "https://www.zillow.com/homedetails/16716-Central-Garden-Ln-Prosper-TX-75078/182383905_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/16716-Central-Garden-Ln-Prosper-TX-75078/182383905_zpid/",
+   "Rent.com": "https://www.rent.com/r/16716-central-garden-lane-prosper-tx-lc7004446",
+   "Homes.com": "https://www.homes.com/property/16716-central-garden-ln-prosper-tx/sk8pb3dvvyegs/"
+  },
+  "sources": [
+   "Zillow",
+   "Rent.com",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/0c213457bacf95411ccfdfdbf50527c2-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/0c213457bacf95411ccfdfdbf50527c2-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.20/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
+   },
+   {
+    "mark": "✗",
+    "text": "$125/mo above their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "6 min drive to Jerry Bryant Elem."
+   },
+   {
+    "mark": "✓",
+    "text": "3,007 sq ft, bigger than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "1481 kirkwood ln|prosper",
+  "address": "1481 Kirkwood Ln",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 2995,
+  "rent_max": 2995,
+  "beds": 3,
+  "baths": 4,
+  "sqft": 2339,
+  "sqft_max": null,
+  "price_per_sqft": 1.28,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 3.77,
+  "school_minutes": 12,
+  "school_miles": 5.2,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Now",
+  "pets": "yes",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 35,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-01",
+  "lat": 33.255,
+  "lon": -96.815,
+  "url": "https://www.zillow.com/homedetails/1481-Kirkwood-Ln-Prosper-TX-75078/113397346_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/1481-Kirkwood-Ln-Prosper-TX-75078/113397346_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Prosper/1481-Kirkwood-Ln-75078/home/40340906",
+   "Rent.com": "https://www.rent.com/r/1481-kirkwood-ln-prosper-tx-lv3027969428",
+   "Homes.com": "https://www.homes.com/property/1481-kirkwood-ln-prosper-tx/cm2s7qsfvq4pt/"
+  },
+  "sources": [
+   "Zillow",
+   "Redfin",
+   "Rent.com",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/ba85ebda64e2ea790cb471feb7e3e7f8-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/ba85ebda64e2ea790cb471feb7e3e7f8-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.07/sqft below 30 similar 3-bed homes in Prosper (median $1.36)"
+   },
+   {
+    "mark": "✗",
+    "text": "$548/mo above their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "2,339 sq ft, bigger than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "good_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "15917 canyon rdg|prosper",
+  "address": "15917 Canyon Rdg",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 3000,
+  "rent_max": 3000,
+  "beds": 3,
+  "baths": 3,
+  "sqft": 2251,
+  "sqft_max": null,
+  "price_per_sqft": 1.33,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.68,
+  "school_minutes": 3,
+  "school_miles": 0.71,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "2026-12-12",
+  "pets": "yes",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "fridge confirmed, washer/dryer not listed",
+  "appliance_note": "Fridge · W/D not listed",
+  "kitchen_cabinets": "black",
+  "days_on_market": 0,
+  "is_new": true,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-12",
+  "lat": 33.236294,
+  "lon": -96.85602,
+  "url": "https://www.zillow.com/homedetails/15917-Canyon-Rdg-Prosper-TX-75078/182382578_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/15917-Canyon-Rdg-Prosper-TX-75078/182382578_zpid/",
+   "Rent.com": "https://www.rent.com/r/15917-canyon-ridge-prosper-tx-109694118"
+  },
+  "sources": [
+   "Zillow",
+   "Rent.com"
+  ],
+  "image_url": "https://i.rent.com/t_3x2_fixed_webp_lg/ddb618fdd176f23855c578faee1d520c",
+  "photos": [
+   "https://i.rent.com/t_3x2_fixed_webp_lg/ddb618fdd176f23855c578faee1d520c",
+   "https://i.rent.com/t_3x2_fixed_webp_lg/cd5681bc3302ad2dcaa1c1cca53831e6",
+   "https://photos.zillowstatic.com/fp/5f59655260728edbd19d9098195daefa-p_e.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "•",
+    "text": "$/sqft in line with 30 similar 3-bed homes in Prosper (median $1.36)"
+   },
+   {
+    "mark": "✗",
+    "text": "$554/mo above their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "1.68 mi from Windsong Ranch"
+   },
+   {
+    "mark": "✓",
+    "text": "2,251 sq ft, bigger than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": true,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "new",
+   "good_value"
+  ],
+  "kitchen_photo_url": "https://i.rent.com/t_3x2_fixed_webp_lg/ddb618fdd176f23855c578faee1d520c",
+  "kitchen_photo_source": "Rent.com",
+  "kitchen_photo_verified": "scan",
+  "conversation": null
+ },
+ {
+  "key": "16420 stillhouse hollow ct|prosper",
+  "address": "16420 Stillhouse Hollow Ct",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 3000,
+  "rent_max": 3000,
+  "beds": 5,
+  "baths": 4,
+  "sqft": 3429,
+  "sqft_max": null,
+  "price_per_sqft": 0.87,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 1.92,
+  "school_minutes": 5,
+  "school_miles": 1.05,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Now",
+  "pets": "yes",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 0,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-04",
+  "lat": 33.2385594,
+  "lon": -96.8497238,
+  "url": "https://www.rent.com/r/16420-stillhouse-hollow-ct-prosper-tx-62139301",
+  "links": {
+   "Rent.com": "https://www.rent.com/r/16420-stillhouse-hollow-ct-prosper-tx-62139301",
+   "Homes.com": "https://www.homes.com/property/16420-stillhouse-hollow-ct-prosper-tx/wn6pbfyj62d09/"
+  },
+  "sources": [
+   "Rent.com",
+   "Homes.com"
+  ],
+  "image_url": "https://i.rent.com/t_3x2_fixed_webp_lg/27ea5b156dc2befca77be58afe964079",
+  "photos": [
+   "https://i.rent.com/t_3x2_fixed_webp_lg/27ea5b156dc2befca77be58afe964079"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.30/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
+   },
+   {
+    "mark": "✗",
+    "text": "$200/mo above their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "1.92 mi from Windsong Ranch"
+   },
+   {
+    "mark": "✓",
+    "text": "3,429 sq ft, bigger than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "16505 toledo bend ct|prosper",
+  "address": "16505 Toledo Bend Ct",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 3000,
+  "rent_max": 3000,
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2807,
+  "sqft_max": null,
+  "price_per_sqft": 1.07,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 2.04,
+  "school_minutes": 5,
+  "school_miles": 1.15,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Now",
+  "pets": "yes",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 9,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-04",
+  "lat": 33.236046,
+  "lon": -96.84882,
+  "url": "https://www.zillow.com/homedetails/16505-Toledo-Bend-Ct-Prosper-TX-75078/124266953_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/16505-Toledo-Bend-Ct-Prosper-TX-75078/124266953_zpid/",
+   "Redfin": "https://www.redfin.com/TX/Prosper/16505-Toledo-Bend-Ct-75078/home/109674838",
+   "Rent.com": "https://www.rent.com/r/16505-toledo-bend-ct-prosper-tx-109674838",
+   "Homes.com": "https://www.homes.com/property/16505-toledo-bend-ct-prosper-tx/91xs51h3pvfjv/"
+  },
+  "sources": [
+   "Zillow",
+   "Redfin",
+   "Rent.com",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/c43ca547ebc83fe79687b9ebeeea73ee-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/c43ca547ebc83fe79687b9ebeeea73ee-p_e.jpg"
+  ],
+  "value_tier": "Great value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.09/sqft below 26 similar 4+ bed homes in Prosper (median $1.16)"
+   },
+   {
+    "mark": "✗",
+    "text": "$200/mo above their median rent"
+   },
+   {
+    "mark": "✓",
+    "text": "5 min drive to Jerry Bryant Elem."
+   },
+   {
+    "mark": "✓",
+    "text": "2,807 sq ft, bigger than most of them"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
+   "great_value",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "320 andover ln|prosper",
+  "address": "320 Andover Ln",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 3000,
+  "rent_max": 3000,
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2111,
+  "sqft_max": null,
+  "price_per_sqft": 1.42,
+  "type": "House",
+  "community": "Not listed",
+  "miles_to_windsong": 4.71,
+  "school_minutes": 13,
+  "school_miles": 5.96,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "Not listed",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 41,
+  "is_new": false,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-01",
+  "lat": 33.253727,
+  "lon": -96.79861,
+  "url": "https://www.zillow.com/homedetails/320-Andover-Ln-Prosper-TX-75078/249834123_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/320-Andover-Ln-Prosper-TX-75078/249834123_zpid/",
+   "Homes.com": "https://www.homes.com/property/320-andover-ln-prosper-tx/l45jw2f54rw1h/"
+  },
+  "sources": [
+   "Zillow",
+   "Homes.com"
+  ],
+  "image_url": "https://photos.zillowstatic.com/fp/39cb5d8a22c417410db5c851b96755e9-p_e.jpg",
+  "photos": [
+   "https://photos.zillowstatic.com/fp/39cb5d8a22c417410db5c851b96755e9-p_e.jpg"
+  ],
+  "value_tier": "Poor value",
+  "value_reasons": [
+   {
+    "mark": "✗",
+    "text": "$0.28/sqft above 26 similar 4+ bed homes in Prosper (median $1.14)"
+   },
+   {
+    "mark": "✗",
+    "text": "$200/mo above their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-12T11:45:00-06:00",
+  "tags": [
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,

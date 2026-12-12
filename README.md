@@ -32,7 +32,7 @@ road {code F|E|L|U, label, source_phrase}, image_url (the listing's own public p
 ## Rentals rules (rentals.json)
 - Lowest asking rent $1,800-$2,300; 2+ beds; verified drive of 20 min or less to Mrs. Jerry Bryant Elementary (never estimated).
 - In-unit washer/dryer + fridge: homes whose listing says no (hookups only, no fridge) are removed. Homes whose listing does not say
-  are kept and marked (`appliances_confirmed: false`, `appliances_status`). Dark kitchen cabinets removed.
+  are kept and marked (`appliances_confirmed: false`, `appliances_status`). Kitchen cabinet color is informational only (no dark-cabinet exclusion).
 
 rentals.json fields: key, address, city, state, zip, rent, rent_max, beds, baths, sqft, sqft_max, price_per_sqft, type, community,
 miles_to_windsong, school_minutes, school_miles, school, available, pets, move_in_special, appliances_confirmed,
