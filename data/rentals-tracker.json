@@ -4007,5 +4007,54 @@
    "reply_received",
    "your_turn"
   ]
+ },
+ {
+  "key": "1716 gayla creek dr|little elm",
+  "address": "1716 Gayla Creek Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "rent": 2295,
+  "beds_baths": "4/2.5",
+  "url": "https://www.coldwellbankerhomes.com/tx/little-elm/1716-gayla-creek-dr/pid_74433036/",
+  "lat": null,
+  "lon": null,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": false,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-11",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-11T22:54:46-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord offers a self tour code after you send ID",
+   "turn": "your_turn",
+   "status_label": "Reply received",
+   "next_step": "Decide on the self-tour ID ask, ask for a showing, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.coldwellbankerhomes.com/tx/little-elm/1716-gayla-creek-dr/pid_74433036/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ]
  }
 ]
