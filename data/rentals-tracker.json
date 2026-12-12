@@ -4056,5 +4056,51 @@
    "reply_received",
    "your_turn"
   ]
+ },
+ {
+  "key": "1737 jasmine trl|aubrey",
+  "address": "1737 Jasmine Trl",
+  "city": "Aubrey",
+  "state": "TX",
+  "rent": 1800,
+  "beds_baths": "3/2",
+  "url": "https://www.zillow.com/homedetails/1737-Jasmine-Trl-Aubrey-TX-76227/65699565_zpid/",
+  "lat": 33.230286,
+  "lon": -96.90437,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-11",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-11T23:29:56-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord says to contact the listing agent for a showing",
+   "turn": "your_turn",
+   "status_label": "Reply received",
+   "next_step": "Contact the listing agent to set a showing, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1737-Jasmine-Trl-Aubrey-TX-76227/65699565_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "appliances_unknown"
+  ],
+  "deadline_text": null
  }
 ]
