@@ -3912,5 +3912,51 @@
    "good_value"
   ],
   "deadline_text": null
+ },
+ {
+  "key": "1721 medina ln|prosper",
+  "address": "1721 Medina Ln",
+  "city": "Prosper",
+  "state": "TX",
+  "rent": 2549,
+  "beds_baths": "4/2",
+  "url": "https://www.zillow.com/homedetails/1721-Medina-Ln-Prosper-TX-75078/120758174_zpid/",
+  "lat": 33.23734,
+  "lon": -96.85316,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": false,
+  "status": "tour_scheduled",
+  "turn": "their_turn",
+  "messaged": true,
+  "replied": false,
+  "last_message_by": "you",
+  "last_message_date": "2026-12-11",
+  "tour_at": "2026-12-12T14:00:00-06:00",
+  "tour_end": null,
+  "tour_confirmed": false,
+  "tour_label": "Sat Dec 12, 2:00 PM CT (requested; pending manager)",
+  "tour_time_unverified": false,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-11T21:11:18-06:00",
+   "last_message_by": "you",
+   "last_message_summary": "Tour request sent for Sat Dec 12, 2 PM; pending manager confirmation",
+   "turn": "their_turn",
+   "status_label": "Tour requested",
+   "next_step": "Wait for the manager to confirm",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1721-Medina-Ln-Prosper-TX-75078/120758174_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "tour_scheduled",
+   "upcoming_tour",
+   "their_turn"
+  ],
+  "deadline_text": null
  }
 ]
