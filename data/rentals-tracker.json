@@ -641,7 +641,7 @@
   "in_rentals": true,
   "hearted": false,
   "hidden": false,
-  "status": "tour_scheduled",
+  "status": "toured",
   "turn": "your_turn",
   "messaged": true,
   "replied": true,
@@ -662,17 +662,16 @@
    "contact_org": null,
    "last_message_at": "2026-12-12T07:58:22-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Tour booked Sat Dec 12, 2:00 PM; landlord asks for ID 2 h before for lockbox code",
+   "last_message_summary": "Self-guided tour done Sat Dec 12, 2:00 PM CT; rated 3/5: nice but dead bugs",
    "turn": "your_turn",
-   "status_label": "Tour scheduled",
-   "next_step": "Decide on the ID ask before ~12 PM; tour 2 PM",
+   "status_label": "Toured",
+   "next_step": "Decide whether to pursue (3 stars: nice but dead bugs)",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1721-Medina-Ln-Prosper-TX-75078/120758174_zpid/"
   },
   "move_in_fit": "unconfirmed",
   "tags": [
-   "tour_scheduled",
-   "upcoming_tour",
+   "toured",
    "your_turn",
    "appliances_unknown"
   ]
