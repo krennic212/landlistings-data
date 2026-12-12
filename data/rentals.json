@@ -4172,12 +4172,12 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "tour_scheduled",
-  "turn": "your_turn",
+  "status": "off_market",
+  "turn": null,
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
@@ -4196,9 +4196,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
-   "tour_scheduled",
-   "upcoming_tour",
-   "your_turn",
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -81916,5 +81914,292 @@
   "kitchen_photo_source": null,
   "kitchen_photo_verified": null,
   "conversation": null
+ },
+ {
+  "key": "16062 doe lake dr|little elm",
+  "address": "16062 Doe Lake Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "zip": "75068",
+  "rent": 2225,
+  "rent_max": 2225,
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2159,
+  "sqft_max": null,
+  "price_per_sqft": 1.03,
+  "type": "Townhome",
+  "community": "Not listed",
+  "miles_to_windsong": 2.72,
+  "school_minutes": 9,
+  "school_miles": 3.84,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Not listed",
+  "pets": "Not listed",
+  "move_in_special": "$1,000 off first month/move-in",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "no photo",
+  "days_on_market": 0,
+  "is_new": true,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-11",
+  "lat": 33.21212,
+  "lon": -96.892625,
+  "url": "https://www.zillow.com/homedetails/16062-Doe-Lake-Dr-Little-Elm-TX-75068/2065624731_zpid/",
+  "links": {
+   "Zillow": "https://www.zillow.com/homedetails/16062-Doe-Lake-Dr-Little-Elm-TX-75068/2065624731_zpid/"
+  },
+  "sources": [
+   "Zillow"
+  ],
+  "image_url": null,
+  "photos": [],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "$0.04/sqft below 93 similar 4+ bed homes in Little Elm (median $1.07)"
+   },
+   {
+    "mark": "✓",
+    "text": "$275/mo below their median rent"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D + fridge not confirmed"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "unconfirmed",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-11T21:55:00-06:00",
+  "tags": [
+   "new",
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "fairway north fields|frisco",
+  "address": "Fairway North Fields",
+  "city": "Frisco",
+  "state": "TX",
+  "zip": "75033",
+  "rent": 1725,
+  "rent_max": 2890,
+  "beds": 2,
+  "baths": 2,
+  "sqft": 1050,
+  "sqft_max": 1603,
+  "price_per_sqft": 1.64,
+  "type": "Apartment community",
+  "community": "Not listed",
+  "miles_to_windsong": 2.82,
+  "school_minutes": 6,
+  "school_miles": 2.49,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Now",
+  "pets": "Not listed",
+  "move_in_special": "8 weeks free assumed for the math (not shown on the official site Dec 11). 1st-floor 2 bd #1140 (B3, 1,222 sf) $2,290 base = $1,938/mo effective",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "W/D + fridge not listed",
+  "kitchen_cabinets": "unclear",
+  "days_on_market": null,
+  "is_new": true,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-11",
+  "lat": 33.2157676,
+  "lon": -96.8533478,
+  "url": "https://fairwaynorthfields.com/floorplans/",
+  "links": {
+   "Official site": "https://fairwaynorthfields.com/floorplans/",
+   "Rent.com": "https://www.rent.com/apartment/fairway-north-fields-frisco-tx-lc5928185"
+  },
+  "sources": [
+   "Official site",
+   "Rent.com"
+  ],
+  "image_url": "https://fairwaynorthfields.com/assets/images/cache/og_image-2185a9b90b77220b9c758daf1904b5b2.jpg",
+  "photos": [
+   "https://fairwaynorthfields.com/assets/images/cache/og_image-2185a9b90b77220b9c758daf1904b5b2.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "1st-floor 2 bd #1140: $1,938/mo effective with 8 weeks free ($2,290 base, 1,222 sf, available now)"
+   },
+   {
+    "mark": "•",
+    "text": "Other 1st-floor 2 bd: #2156 $2,445 ($2,069 eff., now), #1134 $2,295 ($1,942 eff., Apr 4), #1160 $2,670 ($2,259 eff., Feb 10)"
+   },
+   {
+    "mark": "•",
+    "text": "2 bd from $1,725 (upper floors); 3 bd from $2,775"
+   },
+   {
+    "mark": "✗",
+    "text": "8 weeks free not confirmed on official site"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "fits",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-11T21:55:00-06:00",
+  "tags": [
+   "new",
+   "effective_rent"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null,
+  "effective_rent": 1938,
+  "effective_rent_note": "1st-floor 2 bd #1140: $2,290 x 44/52 (8 weeks free on 12-mo lease)"
+ },
+ {
+  "key": "prosper elms|prosper",
+  "address": "Prosper Elms",
+  "city": "Prosper",
+  "state": "TX",
+  "zip": "75078",
+  "rent": 1747,
+  "rent_max": 2711,
+  "beds": 2,
+  "baths": 2,
+  "sqft": 1062,
+  "sqft_max": 1564,
+  "price_per_sqft": 1.65,
+  "type": "Apartment community",
+  "community": "Not listed",
+  "miles_to_windsong": 1.21,
+  "school_minutes": 2,
+  "school_miles": 0.4,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Now",
+  "pets": "yes",
+  "move_in_special": "Winter Savings: 8 weeks free. 1st-floor 2 bd #5116 (FB2, 1,160 sf) $1,807 base = $1,529/mo effective",
+  "appliances_confirmed": false,
+  "appliances_status": "fridge confirmed, washer/dryer not listed",
+  "appliance_note": "Fridge · W/D hookups only",
+  "kitchen_cabinets": "unclear",
+  "days_on_market": null,
+  "is_new": true,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-11",
+  "lat": 33.2433,
+  "lon": -96.8607,
+  "url": "https://www.prosperelmsapartments.com/prosper/prosper-elms-apartments/conventional/",
+  "links": {
+   "Official site": "https://www.prosperelmsapartments.com/prosper/prosper-elms-apartments/conventional/",
+   "Apartments.com": "https://www.apartments.com/prosper-elms-apartments-prosper-tx/ypgpgqr/"
+  },
+  "sources": [
+   "Official site",
+   "Apartments.com"
+  ],
+  "image_url": "https://images1.apartments.com/i2/m8XhMiyD5gys1L9DRrO6E8OvPBYDa3Ydd-TCWL88KY0/116/prosper-elms-apartments-prosper-tx-open-concept-layouts.jpg",
+  "photos": [
+   "https://images1.apartments.com/i2/m8XhMiyD5gys1L9DRrO6E8OvPBYDa3Ydd-TCWL88KY0/116/prosper-elms-apartments-prosper-tx-open-concept-layouts.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "1st-floor 2 bd #5116: $1,529/mo effective with 8 weeks free ($1,807 base, 1,160 sf, available now)"
+   },
+   {
+    "mark": "•",
+    "text": "Other 1st-floor 2 bd: #5125 $1,894 ($1,603 eff., 1,211 sf, Jan 16)"
+   },
+   {
+    "mark": "✓",
+    "text": "Winter Savings 8 weeks free listed on official site"
+   },
+   {
+    "mark": "✗",
+    "text": "W/D hookups only; washer and dryer not included"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "fits",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-11T21:55:00-06:00",
+  "tags": [
+   "new",
+   "effective_rent"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null,
+  "effective_rent": 1529,
+  "effective_rent_note": "1st-floor 2 bd #5116: $1,807 x 44/52 (8 weeks free on 12-mo lease)"
  }
 ]
