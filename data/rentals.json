@@ -89247,12 +89247,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-12",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -89267,13 +89267,24 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-12T11:45:00-06:00",
   "tags": [
-   "price_drop",
-   "no_kitchen_photo"
+   "reply_received",
+   "your_turn"
   ],
   "kitchen_photo_url": null,
   "kitchen_photo_source": null,
   "kitchen_photo_verified": null,
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-12T16:52:57-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord asks when you'd like to tour; says they're at the property now",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Reply with a tour time, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1209-Lone-Pine-Dr-Little-Elm-TX-75068/89508665_zpid/"
+  }
  },
  {
   "key": "1290 lasso dr|little elm",
