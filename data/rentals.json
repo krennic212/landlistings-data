@@ -36505,12 +36505,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-12",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -36524,11 +36524,25 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/0911865559e9068758adac55aff96e41-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-12T13:52:41-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord asks when you're available; free today and Sun Dec 13 before 4 PM",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Reply with a tour time, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/2705-Majesty-Dr-Little-Elm-TX-75068/305083729_zpid/"
+  }
  },
  {
   "key": "6912 longhorn trl|frisco",
