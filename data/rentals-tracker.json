@@ -4347,5 +4347,55 @@
    "move_in_fits",
    "appliances_unknown"
   ]
+ },
+ {
+  "key": "2049 sunny side dr|little elm",
+  "address": "2049 Sunny Side Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "rent": 2185,
+  "beds_baths": "4/2",
+  "url": "https://www.zillow.com/homedetails/2049-Sunny-Side-Dr-Little-Elm-TX-75068/79906229_zpid/",
+  "lat": 33.184258,
+  "lon": -96.90345,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-12",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-12T16:08:14-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Agent left you a voicemail; asks you to call",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Call or reply to set a tour, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/2049-Sunny-Side-Dr-Little-Elm-TX-75068/79906229_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "appliances_unknown"
+  ]
  }
 ]

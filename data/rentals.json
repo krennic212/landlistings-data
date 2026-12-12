@@ -13248,12 +13248,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-12",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -13267,11 +13267,25 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/c39a0991537b1c582ed444f428251ec5-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-12T16:08:14-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Agent left you a voicemail; asks you to call",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Call or reply to set a tour, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/2049-Sunny-Side-Dr-Little-Elm-TX-75068/79906229_zpid/"
+  }
  },
  {
   "key": "2733 sunlight dr|little elm",
