@@ -43454,11 +43454,11 @@
   "hearted": false,
   "hidden": false,
   "status": "off_market",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-11",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -43475,7 +43475,8 @@
   "tags": [
    "off_market",
    "new",
-   "good_value"
+   "good_value",
+   "your_turn"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/6ed7da6988bc59118f25a47e191f6f56-p_e.jpg",
   "kitchen_photo_source": "Zillow",

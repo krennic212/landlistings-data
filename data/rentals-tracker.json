@@ -4102,5 +4102,52 @@
    "appliances_unknown"
   ],
   "deadline_text": null
+ },
+ {
+  "key": "1813 megan creek dr|little elm",
+  "address": "1813 Megan Creek Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "rent": 2495,
+  "beds_baths": "4/3",
+  "url": "https://www.zillow.com/homedetails/1813-Megan-Creek-Dr-Little-Elm-TX-75068/182377911_zpid/",
+  "lat": 33.205357,
+  "lon": -96.91917,
+  "price_drop_from": null,
+  "off_market": true,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": false,
+  "status": "off_market",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-11",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-11T23:44:21-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord thanks you for your interest and asks for your email address",
+   "turn": "your_turn",
+   "status_label": "Reply received",
+   "next_step": "Decide whether to give your email (draft for Will), or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1813-Megan-Creek-Dr-Little-Elm-TX-75068/182377911_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "off_market",
+   "reply_received",
+   "your_turn",
+   "appliances_unknown"
+  ],
+  "deadline_text": null
  }
 ]
