@@ -61,11 +61,11 @@
     "text": "0.7 mi from Windsong Ranch"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -85,6 +85,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/5669f0d35e9a82deae3d7b52ebdf2c5d-p_e.jpg",
@@ -351,11 +352,11 @@
     "text": "1.08 mi from Windsong Ranch"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -375,6 +376,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -755,8 +757,8 @@
     "text": "1.4 mi from Windsong Ranch"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
   "status": "contacted",
@@ -1079,11 +1081,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -1103,6 +1105,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -1565,11 +1568,11 @@
     "text": "1.79 mi from Windsong Ranch"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -1589,6 +1592,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -1940,8 +1944,8 @@
     "text": "1.85 mi from Windsong Ranch"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": true,
   "hidden": false,
   "status": "off_market",
@@ -2549,8 +2553,8 @@
     "text": "1,706 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
   "status": "unavailable",
@@ -2843,11 +2847,11 @@
     "text": "1,759 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -2866,7 +2870,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/67a4cf371deeb652c760e1fb532f2e67-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -2932,11 +2938,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -2956,6 +2962,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/9aa46eb6238d3e66282e9820765221c8-p_e.jpg",
@@ -3210,11 +3217,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -3233,7 +3240,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/27095a108e0fa32b6a17e3fcad8c523c-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "eye",
@@ -3299,11 +3308,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -3322,7 +3331,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/7123d41c211e1aa1f79c5157e79a36db-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -4653,8 +4664,8 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
   "status": "reply_received",
@@ -5032,11 +5043,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": true,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -5056,6 +5067,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "hearted",
    "light_kitchen"
   ],
@@ -5231,11 +5243,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -5255,6 +5267,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/8d96105ec6e732c6a7051bcfa2791ce3-p_e.jpg",
@@ -5322,11 +5335,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -5345,7 +5358,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/5e6e1b724ad2a37e070cdbdb225671e0-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -5515,11 +5530,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -5539,6 +5554,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/17bc2a1aee78bc3f43354cf6c0e170b1-p_e.jpg",
@@ -5884,11 +5900,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -5908,6 +5924,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/e2fa731aa52c6ce5bb5103ce65697068-p_e.jpg",
@@ -5975,11 +5992,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -5999,6 +6016,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/cc4b6dfa5921cda268d9882b0c467963-p_e.jpg",
@@ -7005,11 +7023,11 @@
     "text": "1,302 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -7029,6 +7047,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/cfc012df941e97e4e0887f1647ab478a-p_e.jpg",
@@ -7274,11 +7293,11 @@
     "text": "2,616 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -7298,6 +7317,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "great_value"
   ],
@@ -7842,11 +7862,11 @@
     "text": "1,656 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -7866,6 +7886,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/46c57a64c3e9ce95572fe14d2fd68207-p_e.jpg",
@@ -8511,11 +8532,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -8534,7 +8555,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/260c9fbf6b646531c8f1d4cf0e5d96c2-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -8601,11 +8624,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -8625,6 +8648,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -9627,11 +9651,11 @@
     "text": "2,050 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -9651,6 +9675,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/f7a33804f2048d3b3e12070e7f9e86b0-p_e.jpg",
@@ -9998,11 +10023,11 @@
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -10022,6 +10047,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/3ee0772ab1e271eadae5cf3a3172e73d-p_e.jpg",
@@ -10642,11 +10668,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -10666,6 +10692,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "great_value"
   ],
@@ -10825,11 +10852,11 @@
     "text": "2,398 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -10849,6 +10876,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/b0e1f6e45773ed93bcf8b59f01d23e52-p_e.jpg",
@@ -10918,11 +10946,11 @@
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -10942,6 +10970,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/4009b43943acce051499c4f29b2879a2-p_e.jpg",
@@ -11377,11 +11406,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -11401,6 +11430,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/d5cb4846ac9a2ccc266324e0249556ce-p_e.jpg",
@@ -11749,11 +11779,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -11773,6 +11803,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/9ea849846952773f4b5f631942be40b9-p_e.jpg",
@@ -12225,11 +12256,11 @@
     "text": "17 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -12249,6 +12280,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -13156,11 +13188,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -13180,6 +13212,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/add87e3130397ce7644e6e09014eb5f9-p_e.jpg",
@@ -13703,11 +13736,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -13727,6 +13760,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/e8c7aad66cd98eb22354c792a39035c7-p_e.jpg",
@@ -13898,11 +13932,11 @@
     "text": "2,067 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -13922,6 +13956,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/da5b269f9d972512039f83bd4bf567b7-p_e.jpg",
@@ -13989,11 +14024,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -14013,6 +14048,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/7b877a62770a28b80442c81847f7ee04-p_e.jpg",
@@ -14264,11 +14300,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -14288,6 +14324,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/96799efe6c93974f309e5b1b9637e15b-p_e.jpg",
@@ -14355,11 +14392,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -14379,6 +14416,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/a359ea3f14f87262b65f4434adffae8c-p_e.jpg",
@@ -14997,11 +15035,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -15021,6 +15059,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/278a4450e47d9a76cf601f99316fe8bc-p_e.jpg",
@@ -16111,11 +16150,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -16135,6 +16174,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/00394d015d4978b9772995ba93b62bc8-p_e.jpg",
@@ -16759,11 +16799,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -16782,7 +16822,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/e430a31ec0951e692ab2c49314d1d94f-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -16848,11 +16890,11 @@
     "text": "1,268 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -16871,7 +16913,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/c928eea8bfc4f0c2a641ba3ed5b76713-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -17023,11 +17067,11 @@
     "text": "2,292 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -17047,6 +17091,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/7d9dd383f0f55cd45da958f55c2ebd7d-p_e.jpg",
@@ -17764,11 +17809,11 @@
     "text": "17 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -17788,6 +17833,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/3d0fa37766ebc218c8d4c063496e44c9-p_e.jpg",
@@ -17855,11 +17901,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -17878,7 +17924,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/e910d9e720e4f50ee7d7523762c06378-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -18126,11 +18174,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -18150,6 +18198,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "great_value"
   ],
@@ -18674,11 +18723,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -18697,7 +18746,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/8d538277f90655d3f426544a300fcb5b-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -18856,11 +18907,11 @@
     "text": "18 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -18879,7 +18930,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/4bda7cd727a02dbe15b44548619eee7d-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -18944,11 +18997,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -18968,6 +19021,7 @@
   "kitchen_photo_first": false,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -19238,11 +19292,11 @@
     "text": "1,378 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -19261,7 +19315,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/adbd4680075d3896361214048694cd23-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -19420,11 +19476,11 @@
     "text": "1,232 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -19443,7 +19499,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/0eefbdd5a59113cc3efa0a8bff464de7-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -19512,11 +19570,11 @@
     "text": "1,367 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -19535,7 +19593,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/56c5a5a43769895e85ccd8e78cc39c15-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -19791,11 +19851,11 @@
     "text": "18 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -19815,6 +19875,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/cb5352903111735245d9a6f5ccf5231f-p_e.jpg",
@@ -19882,11 +19943,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -19905,7 +19966,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/6327921b4f3c7861b3115337152088ca-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -20520,11 +20583,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -20544,6 +20607,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/0262d610e368674b128bc09b37c3f32e-p_e.jpg",
@@ -20611,11 +20675,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -20635,6 +20699,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -20707,11 +20772,11 @@
     "text": "1,378 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -20731,6 +20796,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/03d2d0aad07d65d8205abdcd48649f58-p_e.jpg",
@@ -20802,11 +20868,11 @@
     "text": "1,817 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -20825,7 +20891,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/f2633b021feb24d9bb9d2c545f408278-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -20988,11 +21056,11 @@
     "text": "1,004 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -21011,7 +21079,9 @@
   "move_in_fit": "after_jan_15",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/2431f63b80507c198dec953dd78b522c-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -21077,11 +21147,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -21101,6 +21171,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -21354,11 +21425,11 @@
     "text": "17 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -21378,6 +21449,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/8d733aad94542f273ab3975907d937d5-p_e.jpg",
@@ -21542,11 +21614,11 @@
     "text": "1,190 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -21566,6 +21638,7 @@
   "kitchen_photo_first": false,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -21727,11 +21800,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -21750,7 +21823,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/77c51ddba5d790b3f5d89997e50fea87-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -21997,11 +22072,11 @@
     "text": "17 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -22021,6 +22096,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/4c2fde6cb8177639bb4e12c06f6f3709-p_e.jpg",
@@ -22271,11 +22347,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -22295,6 +22371,7 @@
   "kitchen_photo_first": false,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value",
    "no_kitchen_photo"
   ],
@@ -22363,11 +22440,11 @@
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -22387,6 +22464,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/926631d694edaa0e9c88b60aad0ca7a5-p_e.jpg",
@@ -22551,11 +22629,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -22575,6 +22653,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/4191d88d0024fc0a8e88833be6a9ad40-p_e.jpg",
@@ -22737,11 +22816,11 @@
     "text": "2,967 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -22761,6 +22840,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -22829,11 +22909,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -22853,6 +22933,7 @@
   "kitchen_photo_first": false,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -23013,11 +23094,11 @@
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -23037,6 +23118,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -23848,11 +23930,11 @@
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -23872,6 +23954,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/fac2cfea61109010b18d6eead4cedbec-p_e.jpg",
@@ -24310,11 +24393,11 @@
     "text": "18 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -24333,7 +24416,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/07c5cde315117355a42efaa7b884ba91-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -24399,11 +24484,11 @@
     "text": "18 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -24423,6 +24508,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/bf207436726a9bbb1996083c70b91511-p_e.jpg",
@@ -24581,11 +24667,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -24604,7 +24690,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/76f89e7a0f05761b850f36bdc9fb85e9-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -25126,11 +25214,11 @@
     "text": "17 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -25149,7 +25237,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/4167bb94434f9360928e26d7d4553a93-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -25215,11 +25305,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -25238,7 +25328,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/c53252789a72a0e7ed28060550f9b98a-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -25308,11 +25400,11 @@
     "text": "2,157 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -25332,6 +25424,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/3a0e7950035ee3ce54b675f111557270-p_e.jpg",
@@ -25763,11 +25856,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -25787,6 +25880,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/db1cc3ec5ec31798ee471a6f20b33b42-p_e.jpg",
@@ -25854,11 +25948,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -25877,7 +25971,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": null,
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/331fde7f3cb8df38277917380d808675-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
@@ -26123,11 +26219,11 @@
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -26147,6 +26243,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/7b5727bfc909af24d61c63b4c2bae9d9-p_e.jpg",
@@ -26307,11 +26404,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -26331,6 +26428,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/2c31399f7e780103cba0325543e5a837-p_e.jpg",
@@ -26489,11 +26587,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -26513,6 +26611,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/56930e45534ba0975aada8440c0fe4f4-p_e.jpg",
@@ -26580,11 +26679,11 @@
     "text": "2,262 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -26604,6 +26703,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/02561d040b7fcdcc529265a0793352a9-p_e.jpg",
@@ -27705,11 +27805,11 @@
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -27729,6 +27829,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/1a63e46ee2395659c0ea554409f4b84c-p_e.jpg",
@@ -27891,11 +27992,11 @@
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -27915,6 +28016,7 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/855d155f40ccac8d6347808f985004c3-p_e.jpg",
@@ -33023,11 +33125,11 @@
     "text": "18 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -33047,6 +33149,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "move_in_fits"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/c9024395430bc78832ce538974e66792-p_e.jpg",
@@ -33209,11 +33312,11 @@
     "text": "1,862 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -33232,7 +33335,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/355080d405fbf89231a2cd6962058a25-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -33298,11 +33403,11 @@
     "text": "17 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -33321,7 +33426,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/f6fbb4279e7f2105deb81a3a797308fd-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -33567,11 +33674,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -33591,6 +33698,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/fcf20cd7bdcd1a5bca668f71cb0d51b3-p_e.jpg",
@@ -34692,11 +34800,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -34715,7 +34823,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/517587d4dfa9bdf9fc941c6241d4f10b-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "eye",
@@ -34874,11 +34984,11 @@
     "text": "17 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -34897,7 +35007,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/5baea29d2d18b38f3b55a70f5ad7b45a-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -35147,11 +35259,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -35171,6 +35283,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/9271a86f3449e3f88518f2bc8ab0fece-p_e.jpg",
@@ -35799,11 +35912,11 @@
     "text": "1,921 sq ft, smaller than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -35822,7 +35935,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/a7d7c8726a5118ec96d0236339be4ed2-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -36559,11 +36674,11 @@
     "text": "2,157 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -36583,6 +36698,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/db758fcb838b5f27e3d5663efbb8e2b5-p_e.jpg",
@@ -36751,11 +36867,11 @@
     "text": "2,142 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -36775,6 +36891,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "light_kitchen",
    "good_value"
   ],
@@ -37690,11 +37807,11 @@
     "text": "3,445 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -37714,6 +37831,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/19ec4d9c4954ac38c10b5f4a3d23906b-p_e.jpg",
@@ -38050,11 +38168,11 @@
     "text": "1.6 mi from Windsong Ranch"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -38073,7 +38191,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/afd55fdba7ca0039a818cd1fc9899cfa-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "eye",
@@ -38321,11 +38441,11 @@
     "text": "2,033 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -38345,6 +38465,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/1657014c4772fa67c3c70ac477805d02-p_e.jpg",
@@ -38499,11 +38620,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -38522,7 +38643,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/4298feb5902f2d78b4d76c4063b3401b-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -38968,11 +39091,11 @@
     "text": "2,024 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -38992,6 +39115,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/6c057145d9a0ee736562020088c5ac75-p_e.jpg",
@@ -39059,11 +39183,11 @@
     "text": "17 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -39083,6 +39207,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/e69617ab0f9800988f2a8f28d148853d-p_e.jpg",
@@ -39620,11 +39745,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -39643,7 +39768,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/e8f8416ac34999e5de1dd6d2452a87ce-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -39709,11 +39836,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -39733,6 +39860,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/51f72c11424b24b332e090e30d2bca2e-p_e.jpg",
@@ -39983,11 +40111,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -40006,7 +40134,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/67c57061a1b85b8f114915bc978b7c50-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -40161,11 +40291,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -40184,7 +40314,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/cad0f4e9a3ec6fde5358b93d88ef8211-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -40818,8 +40950,8 @@
     "text": "1.15 mi from Windsong Ranch"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
   "status": "contacted",
@@ -41938,11 +42070,11 @@
     "text": "19 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -41961,7 +42093,9 @@
   "move_in_fit": "after_jan_15",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/c7d4ac6ebba54b5878d0e08d3a1dd51c-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -43111,11 +43245,11 @@
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -43135,6 +43269,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/2be7639e4f16d4d2420c1dc0d04521d9-p_e.jpg",
@@ -44400,11 +44535,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -44424,6 +44559,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/a298470d3e1dc10ed46bd4553fe54b9e-p_e.jpg",
@@ -45129,8 +45265,8 @@
     "text": "2,333 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
   "status": "contacted",
@@ -45709,11 +45845,11 @@
     "text": "2,242 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -45733,6 +45869,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/be099bb344e82270aa83d4971fec38d8-p_e.jpg",
@@ -46537,11 +46674,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -46561,6 +46698,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/081a724c3390d121c716191bd0deeda2-p_e.jpg",
@@ -48189,8 +48327,8 @@
     "text": "1.96 mi from Windsong Ranch"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
   "status": "reply_received",
@@ -48572,11 +48710,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -48596,6 +48734,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value",
    "move_in_fits"
   ],
@@ -48664,11 +48803,11 @@
     "text": "18 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -48688,6 +48827,7 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value",
    "no_kitchen_photo"
   ],
@@ -48850,11 +48990,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -48874,6 +49014,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/5a072799e74ad1e362e8fffcdeb96b91-p_e.jpg",
@@ -51916,11 +52057,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -51939,7 +52080,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/da64829c1aef9192b2048946aaba8c9c-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -52096,11 +52239,11 @@
     "text": "2,695 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -52120,6 +52263,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/545e6da33975205ec889aa86f5045dcc-p_e.jpg",
@@ -54012,11 +54156,11 @@
     "text": "20 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -54035,7 +54179,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/67e3aafdeea3d9062c5e89e95be672b2-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -55208,11 +55354,11 @@
     "text": "2,229 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -55232,6 +55378,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/227970bbbce6cc4fdfe6854c7533c6a1-p_e.jpg",
@@ -55500,11 +55647,11 @@
     "text": "2,630 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -55523,7 +55670,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/3c4965707ccae825fe2ae5ecfc8fcb52-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -55954,11 +56103,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -55978,6 +56127,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/171c6f20602e6e8510bc69d7048319c1-p_e.jpg",
@@ -58907,11 +59057,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -58931,6 +59081,7 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -62705,11 +62856,11 @@
     "text": "2,848 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -62729,6 +62880,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/0553bdcefcf1ebdcb15bcf16f735ec56-p_e.jpg",
@@ -63080,11 +63232,11 @@
     "text": "2,978 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -63104,6 +63256,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/abd6d986ada1db7cb1338f035bbf525e-p_e.jpg",
@@ -64110,8 +64263,8 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
   "status": "dropped",
@@ -66362,11 +66515,11 @@
     "text": "3,485 sq ft, bigger than most of them"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -66386,6 +66539,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/f2f4fb4892a61434626418b6644ff6d2-p_e.jpg",
@@ -66548,11 +66702,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -66572,6 +66726,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
+   "off_market",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/70d2720fe84d3c17f03006eb28d3cc6e-p_e.jpg",
@@ -67210,11 +67365,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -67233,7 +67388,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/5b1027ea36ecdfe0c9b1faa3366526a6-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -69142,11 +69299,11 @@
     "text": "1.98 mi from Windsong Ranch"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -69166,6 +69323,7 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-04T07:29:00-06:00",
   "tags": [
+   "off_market",
    "great_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/bc6fa2a2a7023e30edc675b12a807aa3-p_e.jpg",
@@ -69324,11 +69482,11 @@
     "text": "18 min drive to Jerry Bryant Elem."
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -69347,7 +69505,9 @@
   "move_in_fit": "unconfirmed",
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-04T07:29:00-06:00",
-  "tags": [],
+  "tags": [
+   "off_market"
+  ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/143269b1ea53e9c1d2c2df5d48b8e6ac-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "clip",
@@ -72960,11 +73120,11 @@
     "text": "W/D + fridge not confirmed"
    }
   ],
-  "off_market": false,
-  "off_market_since": null,
+  "off_market": true,
+  "off_market_since": "2026-12-11",
   "hearted": false,
   "hidden": false,
-  "status": "none",
+  "status": "off_market",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -72984,6 +73144,7 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-06T21:16:00-06:00",
   "tags": [
+   "off_market",
    "new",
    "no_kitchen_photo"
   ],
