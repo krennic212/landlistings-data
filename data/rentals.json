@@ -88841,8 +88841,8 @@
   "tour_at": "2026-12-12T15:00:00-06:00",
   "tour_end": null,
   "tour_confirmed": true,
-  "tour_label": "Sat Dec 12, 3:00 PM CT (day not stated; check)",
-  "tour_time_unverified": true,
+  "tour_label": "Sat Dec 12, 3:00 PM CT",
+  "tour_time_unverified": false,
   "has_offer": false,
   "offer_low": null,
   "offer_high": null,
@@ -88865,12 +88865,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-12T12:03:00-06:00",
+   "last_message_at": "2026-12-12T14:50:31-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Tour rebooked for 3 PM (day not stated; likely today Sat Dec 12)",
+   "last_message_summary": "Landlord: see you soon; tour today Sat Dec 12, 3 PM",
    "turn": "your_turn",
    "status_label": "Tour scheduled",
-   "next_step": "Tour Sat Dec 12, 3:00 PM (check day)",
+   "next_step": "Tour today Sat Dec 12, 3:00 PM",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/89520476_zpid/"
   }
