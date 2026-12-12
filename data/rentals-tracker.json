@@ -3958,5 +3958,54 @@
    "their_turn"
   ],
   "deadline_text": null
+ },
+ {
+  "key": "1632 megan creek dr|little elm",
+  "address": "1632 Megan Creek Dr",
+  "city": "Little Elm",
+  "state": "TX",
+  "rent": 2100,
+  "beds_baths": "3/2",
+  "url": "https://www.zillow.com/homedetails/1632-Megan-Creek-Dr-Little-Elm-TX-75068/125565058_zpid/",
+  "lat": 33.207207,
+  "lon": -96.91966,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": false,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-11",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-11T22:44:39-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord says contact his agent tomorrow morning to schedule a tour",
+   "turn": "your_turn",
+   "status_label": "Reply received",
+   "next_step": "Contact the agent Sat morning to schedule a tour, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1632-Megan-Creek-Dr-Little-Elm-TX-75068/125565058_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ]
  }
 ]
