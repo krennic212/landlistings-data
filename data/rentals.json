@@ -90602,12 +90602,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-13",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -90623,6 +90623,8 @@
   "site_added_at": "2026-12-12T11:45:00-06:00",
   "tags": [
    "price_drop",
+   "reply_received",
+   "your_turn",
    "appliances_confirmed",
    "great_value",
    "no_kitchen_photo"
@@ -90630,7 +90632,18 @@
   "kitchen_photo_url": null,
   "kitchen_photo_source": null,
   "kitchen_photo_verified": null,
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-13T04:26:04-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord asks when you'd like to see the house",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Reply with a tour time, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1060-Barrington-Dr-Prosper-TX-75078/83733087_zpid/"
+  }
  },
  {
   "key": "605 stableford st|celina",

@@ -4447,5 +4447,54 @@
    "your_turn",
    "appliances_unknown"
   ]
+ },
+ {
+  "key": "1060 barrington dr|prosper",
+  "address": "1060 Barrington Dr",
+  "city": "Prosper",
+  "state": "TX",
+  "rent": 2500,
+  "beds_baths": "5/3",
+  "url": "https://www.zillow.com/homedetails/1060-Barrington-Dr-Prosper-TX-75078/83733087_zpid/",
+  "lat": 33.224625,
+  "lon": -96.894005,
+  "price_drop_from": 2600,
+  "off_market": false,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-13",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-13T04:26:04-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord asks when you'd like to see the house",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Reply with a tour time, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1060-Barrington-Dr-Prosper-TX-75078/83733087_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn"
+  ]
  }
 ]
