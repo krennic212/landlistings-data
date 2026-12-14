@@ -744,11 +744,11 @@
   "hearted": false,
   "hidden": false,
   "status": "toured",
-  "turn": "their_turn",
+  "turn": "your_turn",
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
-  "last_message_date": "2026-12-12",
+  "last_message_date": "2026-12-13",
   "tour_at": "2026-12-12T14:30:00-06:00",
   "tour_end": null,
   "tour_confirmed": true,
@@ -775,7 +775,7 @@
   "tags": [
    "new",
    "toured",
-   "their_turn",
+   "your_turn",
    "good_value",
    "appliances_unknown"
   ]
