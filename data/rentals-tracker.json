@@ -4647,5 +4647,56 @@
    "good_value",
    "appliances_unknown"
   ]
+ },
+ {
+  "key": "6410 windsor ln|aubrey",
+  "address": "6410 Windsor Ln",
+  "city": "Aubrey",
+  "state": "TX",
+  "rent": 2250,
+  "beds_baths": "3/2",
+  "url": "https://www.zillow.com/homedetails/6410-Windsor-Ln-Aubrey-TX-76227/338526960_zpid/",
+  "lat": 33.25305,
+  "lon": -96.88965,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": false,
+  "hearted": false,
+  "hidden": false,
+  "status": "tour_scheduled",
+  "turn": "their_turn",
+  "messaged": true,
+  "replied": false,
+  "last_message_by": "you",
+  "last_message_date": "2026-12-14",
+  "tour_at": "2026-12-15T18:00:00-06:00",
+  "tour_end": null,
+  "tour_confirmed": false,
+  "tour_label": "Tue Dec 15, 6:00 PM CT (requested; pending manager)",
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-14T14:38:41-06:00",
+   "last_message_by": "you",
+   "last_message_summary": "Tour requested Tue Dec 15, 6:00 PM; pending manager",
+   "turn": "their_turn",
+   "status_label": "Tour scheduled",
+   "next_step": "Wait for the manager to confirm Tue Dec 15, 6 PM",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/6410-Windsor-Ln-Aubrey-TX-76227/338526960_zpid/"
+  },
+  "move_in_fit": "fits",
+  "tags": [
+   "tour_scheduled",
+   "upcoming_tour",
+   "their_turn",
+   "move_in_fits"
+  ]
  }
 ]
