@@ -91763,10 +91763,10 @@
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "Now",
   "pets": "yes",
-  "move_in_special": "6 weeks free on all units, move in by 1/15; 2 bd also gets a $350 gift card (official site banner Dec 14; call for details). 2 bd lowest list rent by floor (15-month pricing; 12-month quotes slightly higher on some units): 1st $1,890 (#P2-2115 B2P2, 1,022 sf, Jan 7) · 2nd $1,756 (#P2-4206 B2P2, 1,022 sf, now) · 3rd $1,789 (#P2-2328 B2P2, 1,022 sf, now) · 4th $1,856 (#5414 B1-S, 1,020 sf, now). 1 bd + study: none (official site lists no den/study/flex plans; all 1 bd plans are plain 1 bd/1 ba). Lease terms 3-15 months.",
-  "appliances_confirmed": false,
-  "appliances_status": "not listed",
-  "appliance_note": "Full-size W/D connections included; washer/dryer rental on request, price not published (official FAQ); not included in rent. Apartments.com says W/D in select units and lists a refrigerator; official site names no fridge · Management company",
+  "move_in_special": "6 weeks free on all units, move in by 1/15; 2 bd also gets a $350 gift card (official site banner Dec 14; leasing office, Dec 14 call: applies if moving in by Jan 15, credited on move-in day). 2 bd lowest list rent by floor (15-month pricing; 12-month quotes slightly higher on some units): 1st $1,890 (#P2-2115 B2P2, 1,022 sf, Jan 7) · 2nd $1,756 (#P2-4206 B2P2, 1,022 sf, now) · 3rd $1,789 (#P2-2328 B2P2, 1,022 sf, now) · 4th $1,856 (#5414 B1-S, 1,020 sf, now). 1 bd + study: none (official site lists no den/study/flex plans; all 1 bd plans are plain 1 bd/1 ba). Lease terms 3-15 months.",
+  "appliances_confirmed": true,
+  "appliances_status": "confirmed",
+  "appliance_note": "Fridge included and W/D in unit per leasing office (Dec 14 call); site FAQ says W/D connections + rental on request · Management company",
   "kitchen_cabinets": "unclear",
   "days_on_market": null,
   "is_new": true,
@@ -91802,11 +91802,11 @@
    },
    {
     "mark": "•",
-    "text": "Utilities NOT included in rent (official FAQ). $75/mo Resident Service Fee covers pest control, valet/door-to-door trash and concierge (Apartments.com). Electric, water, internet etc. are on you (amounts unknown)"
+    "text": "Utilities NOT included: you pay electric, internet (AT&T, choose your speed) and a water charge (leasing office, Dec 14 call; amounts unknown). Website/Apartments.com list a $75/mo resident service fee (pest, valet trash, concierge); not mentioned on the call"
    },
    {
     "mark": "•",
-    "text": "Garage: detached garages for rent $200-$275/mo (Apartments.com; official site says \"Detached garages available\"). Covered carport $75/mo per vehicle; 2-level parking garage and surface lots, fee not published. No attached garage listed"
+    "text": "Parking (leasing office, Dec 14 call): uncovered free, covered $75/mo, garage $200-$275/mo (detached; Apartments.com matches). No attached garage listed"
    },
    {
     "mark": "✓",
@@ -91815,6 +91815,10 @@
    {
     "mark": "•",
     "text": "2 bd fees: $250 deposit, $150 admin, $50 application fee per applicant (Apartments.com)"
+   },
+   {
+    "mark": "✓",
+    "text": "Fridge included; W/D in unit per leasing office (Dec 14 call) though site FAQ says connections + rental. No fee to reserve the conference room or sky lounge"
    }
   ],
   "off_market": false,
@@ -91844,7 +91848,8 @@
    "new",
    "good_value",
    "move_in_fits",
-   "no_kitchen_photo"
+   "no_kitchen_photo",
+   "appliances_confirmed"
   ],
   "kitchen_photo_url": null,
   "kitchen_photo_source": null,
