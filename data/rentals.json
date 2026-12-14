@@ -31812,12 +31812,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-13",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -31832,12 +31832,25 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T15:43:00-06:00",
   "tags": [
+   "reply_received",
+   "your_turn",
    "light_kitchen"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/c1d8cdb393f2a22044e5eee07faec865-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "eye",
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-13T21:20:04-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord says to text the contact to book a showing time",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Text the contact to book a showing, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/717-Creekside-Dr-Little-Elm-TX-75068/69711623_zpid/"
+  }
  },
  {
   "key": "1829 canvasback|aubrey",
