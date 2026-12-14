@@ -13624,12 +13624,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-14",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -13644,12 +13644,25 @@
   "kitchen_photo_first": true,
   "site_added_at": null,
   "tags": [
+   "reply_received",
+   "your_turn",
    "good_value"
   ],
   "kitchen_photo_url": "https://photos.zillowstatic.com/fp/39dbd16299d14c62f1d7fb641a3c59eb-p_e.jpg",
   "kitchen_photo_source": "Zillow",
   "kitchen_photo_verified": "scan",
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-14T09:45:12-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Management company asks when you'd like to view the home",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Reply with a tour time, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/2824-Dawn-Spring-Dr-Little-Elm-TX-75068/69693692_zpid/"
+  }
  },
  {
   "key": "2820 enchanted eve dr|little elm",
