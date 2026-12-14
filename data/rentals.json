@@ -82164,12 +82164,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-14",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -82184,13 +82184,26 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-12T07:08:00-06:00",
   "tags": [
+   "reply_received",
+   "your_turn",
    "new",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
   "kitchen_photo_source": null,
   "kitchen_photo_verified": null,
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-14T11:54:20-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Management company asks for your phone number so its showing agent can call to set a tour",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Reply with your phone number for a showing, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/1733-Spanish-Moss-Way-Aubrey-TX-76227/89513712_zpid/"
+  }
  },
  {
   "key": "12168 morgan dr|aubrey",
