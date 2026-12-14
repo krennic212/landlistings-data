@@ -81905,13 +81905,13 @@
   "city": "Frisco",
   "state": "TX",
   "zip": "75033",
-  "rent": 1725,
+  "rent": 1700,
   "rent_max": 2670,
   "beds": 2,
   "baths": 2,
-  "sqft": 1050,
+  "sqft": 969,
   "sqft_max": 1616,
-  "price_per_sqft": 1.64,
+  "price_per_sqft": 1.65,
   "type": "Apartment community",
   "community": "3900 PGA Pkwy, Frisco 75033 · managed by Willow Bridge Property Company (management company)",
   "miles_to_windsong": 2.82,
@@ -81920,10 +81920,10 @@
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "Now",
   "pets": "yes",
-  "move_in_special": "8 weeks free on 12-24 month leases (official site banner Dec 14; restrictions apply). 2 bd lowest base rent by floor: 1st $2,290 (#1140 B3, 1,222 sf, now) · 2nd $1,795 (#1276 B1, 1,050 sf, Jan 23) · 3rd $1,725 (#2393 B1, 1,051 sf, Jan 24) · 4th $1,795 (#2409 B1, 1,051 sf, Feb 10). 12-24 month terms; no short-term leases.",
+  "move_in_special": "8 weeks free on 12-24 month leases (official site banner Dec 14; restrictions apply). 2 bd lowest base rent by floor: 1st $2,290 (#1140 B3, 1,222 sf, now) · 2nd $1,795 (#1276 B1, 1,050 sf, Jan 23) · 3rd $1,725 (#2393 B1, 1,051 sf, Jan 24) · 4th $1,795 (#2409 B1, 1,051 sf, Feb 10). 1 bd + study (A3/A5/A6, 969-1,057 sf, 1.5 ba; 4 units, $1,700-$1,810) lowest by floor: 1st $1,725 (#1124 or #1178 A3, 1,057 sf, now) · 2nd none · 3rd none · 4th $1,700 (#2491 A5, 1,029 sf, now). 12-24 month terms; no short-term leases.",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
-  "appliance_note": "Full-size W/D connections only (no washer/dryer or fridge confirmed; stainless kitchen appliances listed, fridge not named) · Management company",
+  "appliance_note": "Full-size W/D connections only (official site marks them \"select units only\"; FAQ says all homes have connections); coin-op laundry rooms on site; no washer/dryer included; fridge not named on official site · Management company",
   "kitchen_cabinets": "unclear",
   "days_on_market": null,
   "is_new": true,
@@ -81954,6 +81954,10 @@
     "text": "2 bd lowest by floor (base rent, Dec 14): 1st $2,290 (#1140 B3, 1,222 sf, now) · 2nd $1,795 (#1276 B1, 1,050 sf, Jan 23) · 3rd $1,725 (#2393 B1, 1,051 sf, Jan 24) · 4th $1,795 (#2409 B1, 1,051 sf, Feb 10)"
    },
    {
+    "mark": "✓",
+    "text": "1 bd + study (A3/A5/A6, 969-1,057 sf, 1.5 ba; 4 units, $1,700-$1,810) lowest by floor: 1st $1,725 (#1124 or #1178 A3, 1,057 sf, now) · 2nd none · 3rd none · 4th $1,700 (#2491 A5, 1,029 sf, now). Headline price-from now includes this 1 bd + study"
+   },
+   {
     "mark": "•",
     "text": "Utilities NOT included: Coserv electric and Spectrum internet are set up by you; water/sewer/trash billing not stated on the official site (unknown, ask). ApartmentList says renter pays all utilities"
    },
@@ -81963,7 +81967,7 @@
    },
    {
     "mark": "✓",
-    "text": "$0.10/sqft below 25 similar 2-bed homes on this list (median $1.74); $624/mo below their median rent"
+    "text": "$0.09/sqft below 25 similar 2-bed homes on this list (median $1.74); $649/mo below their median rent (from $1,700, 1 bd + study)"
    },
    {
     "mark": "•",
@@ -91759,10 +91763,10 @@
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "Now",
   "pets": "yes",
-  "move_in_special": "6 weeks free on all units, move in by 1/15; 2 bd also gets a $350 gift card (official site banner Dec 14; call for details). 2 bd lowest list rent by floor (15-month pricing; 12-month quotes slightly higher on some units): 1st $1,890 (#P2-2115 B2P2, 1,022 sf, Jan 7) · 2nd $1,756 (#P2-4206 B2P2, 1,022 sf, now) · 3rd $1,789 (#P2-2328 B2P2, 1,022 sf, now) · 4th $1,856 (#5414 B1-S, 1,020 sf, now). Lease terms 3-15 months.",
+  "move_in_special": "6 weeks free on all units, move in by 1/15; 2 bd also gets a $350 gift card (official site banner Dec 14; call for details). 2 bd lowest list rent by floor (15-month pricing; 12-month quotes slightly higher on some units): 1st $1,890 (#P2-2115 B2P2, 1,022 sf, Jan 7) · 2nd $1,756 (#P2-4206 B2P2, 1,022 sf, now) · 3rd $1,789 (#P2-2328 B2P2, 1,022 sf, now) · 4th $1,856 (#5414 B1-S, 1,020 sf, now). 1 bd + study: none (official site lists no den/study/flex plans; all 1 bd plans are plain 1 bd/1 ba). Lease terms 3-15 months.",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
-  "appliance_note": "Full-size W/D connections included, washer/dryer rental available (not confirmed in the unit); stainless appliance package, built-in microwave, dishwasher; fridge not named · Management company",
+  "appliance_note": "Full-size W/D connections included; washer/dryer rental on request, price not published (official FAQ); not included in rent. Apartments.com says W/D in select units and lists a refrigerator; official site names no fridge · Management company",
   "kitchen_cabinets": "unclear",
   "days_on_market": null,
   "is_new": true,
@@ -91791,6 +91795,10 @@
    {
     "mark": "✓",
     "text": "2 bd lowest by floor (list rent, Dec 14): 1st $1,890 (#P2-2115 B2P2, 1,022 sf, Jan 7) · 2nd $1,756 (#P2-4206 B2P2, 1,022 sf, now) · 3rd $1,789 (#P2-2328 B2P2, 1,022 sf, now) · 4th $1,856 (#5414 B1-S, 1,020 sf, now)"
+   },
+   {
+    "mark": "•",
+    "text": "1 bd + study: none at this community (no den/study/flex plan on the official site)"
    },
    {
     "mark": "•",
