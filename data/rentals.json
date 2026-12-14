@@ -81906,24 +81906,24 @@
   "state": "TX",
   "zip": "75033",
   "rent": 1725,
-  "rent_max": 2890,
+  "rent_max": 2670,
   "beds": 2,
   "baths": 2,
   "sqft": 1050,
-  "sqft_max": 1603,
+  "sqft_max": 1616,
   "price_per_sqft": 1.64,
   "type": "Apartment community",
-  "community": "Not listed",
+  "community": "3900 PGA Pkwy, Frisco 75033 · managed by Willow Bridge Property Company (management company)",
   "miles_to_windsong": 2.82,
   "school_minutes": 6,
-  "school_miles": 2.49,
+  "school_miles": 2.44,
   "school": "Mrs. Jerry Bryant Elementary",
   "available": "Now",
-  "pets": "Not listed",
-  "move_in_special": "8 weeks free assumed for the math (not shown on the official site Dec 11). 1st-floor 2 bd #1140 (B3, 1,222 sf) $2,290 base = $1,938/mo effective",
+  "pets": "yes",
+  "move_in_special": "8 weeks free on 12-24 month leases (official site banner Dec 14; restrictions apply). 2 bd lowest base rent by floor: 1st $2,290 (#1140 B3, 1,222 sf, now) · 2nd $1,795 (#1276 B1, 1,050 sf, Jan 23) · 3rd $1,725 (#2393 B1, 1,051 sf, Jan 24) · 4th $1,795 (#2409 B1, 1,051 sf, Feb 10). 12-24 month terms; no short-term leases.",
   "appliances_confirmed": false,
   "appliances_status": "not listed",
-  "appliance_note": "W/D + fridge not listed · Management company",
+  "appliance_note": "Full-size W/D connections only (no washer/dryer or fridge confirmed; stainless kitchen appliances listed, fridge not named) · Management company",
   "kitchen_cabinets": "unclear",
   "days_on_market": null,
   "is_new": true,
@@ -81935,11 +81935,13 @@
   "url": "https://fairwaynorthfields.com/floorplans/",
   "links": {
    "Official site": "https://fairwaynorthfields.com/floorplans/",
-   "Rent.com": "https://www.rent.com/apartment/fairway-north-fields-frisco-tx-lc5928185"
+   "Rent.com": "https://www.rent.com/apartment/fairway-north-fields-frisco-tx-lc5928185",
+   "Realtor.com (via Zillow)": "https://www.realtor.com/rentals/details/3900-Pga-Pkwy-Apt-2302_Frisco_TX_75033_M92760-03488"
   },
   "sources": [
    "Official site",
-   "Rent.com"
+   "Rent.com",
+   "Realtor.com"
   ],
   "image_url": "https://fairwaynorthfields.com/assets/images/cache/og_image-2185a9b90b77220b9c758daf1904b5b2.jpg",
   "photos": [
@@ -81949,26 +81951,30 @@
   "value_reasons": [
    {
     "mark": "✓",
-    "text": "1st-floor 2 bd #1140: $1,938/mo effective with 8 weeks free ($2,290 base, 1,222 sf, available now)"
+    "text": "2 bd lowest by floor (base rent, Dec 14): 1st $2,290 (#1140 B3, 1,222 sf, now) · 2nd $1,795 (#1276 B1, 1,050 sf, Jan 23) · 3rd $1,725 (#2393 B1, 1,051 sf, Jan 24) · 4th $1,795 (#2409 B1, 1,051 sf, Feb 10)"
    },
    {
     "mark": "•",
-    "text": "Other 1st-floor 2 bd: #2156 $2,445 ($2,069 eff., now), #1134 $2,295 ($1,942 eff., Apr 4), #1160 $2,670 ($2,259 eff., Feb 10)"
+    "text": "Utilities NOT included: Coserv electric and Spectrum internet are set up by you; water/sewer/trash billing not stated on the official site (unknown, ask). ApartmentList says renter pays all utilities"
    },
    {
     "mark": "•",
-    "text": "2 bd from $1,725 (upper floors); 3 bd from $2,775"
+    "text": "Garage: community garage spaces (parking garage), price not published; no private or attached garage listed. Guest parking free"
    },
    {
-    "mark": "✗",
-    "text": "8 weeks free not confirmed on official site"
+    "mark": "✓",
+    "text": "$0.10/sqft below 25 similar 2-bed homes on this list (median $1.74); $624/mo below their median rent"
+   },
+   {
+    "mark": "•",
+    "text": "8 weeks free shown on official site Dec 14 (restrictions apply); fees and deposits not published"
    }
   ],
-  "off_market": true,
-  "off_market_since": "2026-12-12",
+  "off_market": false,
+  "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "off_market",
+  "status": "none",
   "turn": null,
   "messaged": false,
   "replied": false,
@@ -81984,13 +81990,13 @@
   "offer_high": null,
   "offer_date": null,
   "deadline_text": null,
-  "move_in_fit": "unconfirmed",
+  "move_in_fit": "fits",
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-11T21:55:00-06:00",
   "tags": [
-   "off_market",
    "new",
    "good_value",
+   "move_in_fits",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
@@ -91725,6 +91731,111 @@
   "kitchen_photo_first": false,
   "site_added_at": "2026-12-12T11:45:00-06:00",
   "tags": [
+   "no_kitchen_photo"
+  ],
+  "kitchen_photo_url": null,
+  "kitchen_photo_source": null,
+  "kitchen_photo_verified": null,
+  "conversation": null
+ },
+ {
+  "key": "the links on pga parkway|frisco",
+  "address": "The Links on PGA Parkway",
+  "city": "Frisco",
+  "state": "TX",
+  "zip": "75033",
+  "rent": 1756,
+  "rent_max": 2480,
+  "beds": 2,
+  "baths": 2,
+  "sqft": 1018,
+  "sqft_max": 1355,
+  "price_per_sqft": 1.72,
+  "type": "Apartment community",
+  "community": "15950 Paramount Way, Frisco 75033 · managed by Carbon Thompson Multifamily Management, LLC (management company)",
+  "miles_to_windsong": 4.23,
+  "school_minutes": 10,
+  "school_miles": 4.19,
+  "school": "Mrs. Jerry Bryant Elementary",
+  "available": "Now",
+  "pets": "yes",
+  "move_in_special": "6 weeks free on all units, move in by 1/15; 2 bd also gets a $350 gift card (official site banner Dec 14; call for details). 2 bd lowest list rent by floor (15-month pricing; 12-month quotes slightly higher on some units): 1st $1,890 (#P2-2115 B2P2, 1,022 sf, Jan 7) · 2nd $1,756 (#P2-4206 B2P2, 1,022 sf, now) · 3rd $1,789 (#P2-2328 B2P2, 1,022 sf, now) · 4th $1,856 (#5414 B1-S, 1,020 sf, now). Lease terms 3-15 months.",
+  "appliances_confirmed": false,
+  "appliances_status": "not listed",
+  "appliance_note": "Full-size W/D connections included, washer/dryer rental available (not confirmed in the unit); stainless appliance package, built-in microwave, dishwasher; fridge not named · Management company",
+  "kitchen_cabinets": "unclear",
+  "days_on_market": null,
+  "is_new": true,
+  "price_drop": false,
+  "prev_rent": null,
+  "first_seen": "2026-12-14",
+  "lat": 33.2095777,
+  "lon": -96.8251082,
+  "url": "https://thelinksonpgaparkway.com/floorplans/",
+  "links": {
+   "Official site": "https://thelinksonpgaparkway.com/floorplans/",
+   "Apartments.com": "https://www.apartments.com/the-links-on-pga-parkway-frisco-tx/7z9peby/",
+   "Realtor.com (via Zillow)": "https://www.realtor.com/rentals/details/15950-Paramount-Way_Frisco_TX_75033_M93941-81084"
+  },
+  "sources": [
+   "Official site",
+   "Apartments.com",
+   "Realtor.com"
+  ],
+  "image_url": "https://thelinksonpgaparkway.com/assets/images/cache/opengraph_the_links_1906-d978fab64e951f2cefe88e48643e8068.jpg",
+  "photos": [
+   "https://thelinksonpgaparkway.com/assets/images/cache/opengraph_the_links_1906-d978fab64e951f2cefe88e48643e8068.jpg"
+  ],
+  "value_tier": "Good value",
+  "value_reasons": [
+   {
+    "mark": "✓",
+    "text": "2 bd lowest by floor (list rent, Dec 14): 1st $1,890 (#P2-2115 B2P2, 1,022 sf, Jan 7) · 2nd $1,756 (#P2-4206 B2P2, 1,022 sf, now) · 3rd $1,789 (#P2-2328 B2P2, 1,022 sf, now) · 4th $1,856 (#5414 B1-S, 1,020 sf, now)"
+   },
+   {
+    "mark": "•",
+    "text": "Utilities NOT included in rent (official FAQ). $75/mo Resident Service Fee covers pest control, valet/door-to-door trash and concierge (Apartments.com). Electric, water, internet etc. are on you (amounts unknown)"
+   },
+   {
+    "mark": "•",
+    "text": "Garage: detached garages for rent $200-$275/mo (Apartments.com; official site says \"Detached garages available\"). Covered carport $75/mo per vehicle; 2-level parking garage and surface lots, fee not published. No attached garage listed"
+   },
+   {
+    "mark": "✓",
+    "text": "$0.02/sqft below 25 similar 2-bed homes on this list (median $1.74); $593/mo below their median rent"
+   },
+   {
+    "mark": "•",
+    "text": "2 bd fees: $250 deposit, $150 admin, $50 application fee per applicant (Apartments.com)"
+   }
+  ],
+  "off_market": false,
+  "off_market_since": null,
+  "hearted": false,
+  "hidden": false,
+  "status": "none",
+  "turn": null,
+  "messaged": false,
+  "replied": false,
+  "last_message_by": null,
+  "last_message_date": null,
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "move_in_fit": "fits",
+  "kitchen_photo_first": false,
+  "site_added_at": "2026-12-14T12:55:00-06:00",
+  "tags": [
+   "new",
+   "good_value",
+   "move_in_fits",
    "no_kitchen_photo"
   ],
   "kitchen_photo_url": null,
