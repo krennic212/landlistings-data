@@ -2115,7 +2115,7 @@
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
-  "last_message_date": "2026-12-01",
+  "last_message_date": "2026-12-14",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -2129,7 +2129,7 @@
   "conversation": {
    "channel": "Email",
    "contact_org": null,
-   "last_message_at": "2026-12-01",
+   "last_message_at": "2026-12-14",
    "last_message_by": "lister",
    "last_message_summary": null,
    "turn": "your_turn",
