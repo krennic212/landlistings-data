@@ -4682,12 +4682,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-15T14:34:44-06:00",
+   "last_message_at": "2026-12-15T15:35:33-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Owner will try to attend the 6 PM tour, else tenants only; another applicant has 2 days to confirm",
+   "last_message_summary": "Owner likely can't make 6 PM tour; asks if you can see it with the tenants and meet later",
    "turn": "your_turn",
    "status_label": "Tour scheduled",
-   "next_step": "Tour tonight 6 PM; tell owner if interested; answer Feb 1",
+   "next_step": "Reply to owner on whether they need to come tonight; tour 6 PM; other applicant ~2 days; answer Feb 1",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/6410-Windsor-Ln-Aubrey-TX-76227/338526960_zpid/"
   },
