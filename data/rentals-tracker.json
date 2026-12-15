@@ -4678,16 +4678,16 @@
   "offer_low": null,
   "offer_high": null,
   "offer_date": null,
-  "deadline_text": null,
+  "deadline_text": "About Thu Dec 17 (another applicant has 2 days to confirm)",
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-15T10:58:17-06:00",
+   "last_message_at": "2026-12-15T12:23:26-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Tour tonight 6 PM still on; 12-mo lease OK; available Feb 1 (not mid-Jan), owner asks if Feb 1 works",
+   "last_message_summary": "Owner: visit today and say if interested after; another applicant has 2 days to confirm, you're next",
    "turn": "your_turn",
    "status_label": "Tour scheduled",
-   "next_step": "Tour tonight 6 PM; answer whether Feb 1 move-in works",
+   "next_step": "Tour tonight 6 PM; tell owner if interested; answer Feb 1",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/6410-Windsor-Ln-Aubrey-TX-76227/338526960_zpid/"
   },
@@ -4696,7 +4696,8 @@
    "tour_scheduled",
    "upcoming_tour",
    "your_turn",
-   "move_in_fits"
+   "move_in_fits",
+   "deadline"
   ]
  },
  {
