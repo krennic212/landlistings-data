@@ -4682,9 +4682,9 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-15T12:23:26-06:00",
+   "last_message_at": "2026-12-15T14:34:44-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Owner: visit today and say if interested after; another applicant has 2 days to confirm, you're next",
+   "last_message_summary": "Owner will try to attend the 6 PM tour, else tenants only; another applicant has 2 days to confirm",
    "turn": "your_turn",
    "status_label": "Tour scheduled",
    "next_step": "Tour tonight 6 PM; tell owner if interested; answer Feb 1",
