@@ -4749,5 +4749,55 @@
    "your_turn",
    "appliances_unknown"
   ]
+ },
+ {
+  "key": "4016 kaufman ct|little elm",
+  "address": "4016 Kaufman Ct",
+  "city": "Little Elm",
+  "state": "TX",
+  "rent": 2375,
+  "beds_baths": "4/2",
+  "url": "https://www.zillow.com/homedetails/4016-Kaufman-Ct-Little-Elm-TX-75068/2055127817_zpid/",
+  "lat": 33.213215,
+  "lon": -96.91294,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": true,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-16",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-16T20:28:19-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Landlord OK with a tour; asks you to text his cell to set showing details",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Text the landlord to set a showing time",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/4016-Kaufman-Ct-Little-Elm-TX-75068/2055127817_zpid/"
+  },
+  "move_in_fit": "unconfirmed",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "no_kitchen_photo"
+  ]
  }
 ]
