@@ -89321,7 +89321,7 @@
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
-  "last_message_date": "2026-12-12",
+  "last_message_date": "2026-12-17",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -89345,12 +89345,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-12T16:52:57-06:00",
+   "last_message_at": "2026-12-17T07:39:39-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Landlord asks when you'd like to tour; says they're at the property now",
+   "last_message_summary": "Landlord asks if you're still interested",
    "turn": "your_turn",
    "status_label": "Reply waiting on Will",
-   "next_step": "Reply with a tour time, or pass",
+   "next_step": "Reply yes with a tour time, or pass",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1209-Lone-Pine-Dr-Little-Elm-TX-75068/89508665_zpid/"
   }
