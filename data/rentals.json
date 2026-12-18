@@ -89423,11 +89423,11 @@
   "hearted": false,
   "hidden": false,
   "status": "toured",
-  "turn": "their_turn",
+  "turn": "your_turn",
   "messaged": true,
   "replied": true,
-  "last_message_by": "you",
-  "last_message_date": "2026-12-15",
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-18",
   "tour_at": "2026-12-11T18:00:00-06:00",
   "tour_end": "2026-12-11T18:30:00-06:00",
   "tour_confirmed": true,
@@ -89444,7 +89444,7 @@
   "tags": [
    "price_drop",
    "toured",
-   "their_turn",
+   "your_turn",
    "great_value",
    "no_kitchen_photo"
   ],
@@ -89454,12 +89454,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-15T17:23:42-06:00",
-   "last_message_by": "you",
-   "last_message_summary": "You asked if the owner would take $1,900/mo (12-month lease, mid-Jan move-in)",
-   "turn": "their_turn",
+   "last_message_at": "2026-12-18T12:25:24-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Manager asks if you are still interested; no answer yet on the $1,900/mo ask",
+   "turn": "your_turn",
    "status_label": "Toured",
-   "next_step": "Wait for RPM's answer on $1,900",
+   "next_step": "Reply that you are still interested and point back to the $1,900/mo ask, or pass (no second price ask)",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/1290-Lasso-Dr-Little-Elm-TX-75068/83749520_zpid/"
   }
