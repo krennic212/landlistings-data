@@ -42196,12 +42196,12 @@
   "off_market_since": null,
   "hearted": false,
   "hidden": false,
-  "status": "none",
-  "turn": null,
-  "messaged": false,
-  "replied": false,
-  "last_message_by": null,
-  "last_message_date": null,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-19",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -42216,12 +42216,25 @@
   "kitchen_photo_first": true,
   "site_added_at": "2026-12-01T16:06:51-06:00",
   "tags": [
-   "great_value"
+   "great_value",
+   "reply_received",
+   "your_turn"
   ],
   "kitchen_photo_url": "https://i.rent.com/t_3x2_fixed_webp_lg/45c1726edbe4da5c0afcce7582da28f7",
   "kitchen_photo_source": "Rent.com",
   "kitchen_photo_verified": "scan",
-  "conversation": null
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-19T11:20:41-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Lister replied Dec 19 that they can't go that low. No amount, deadline, tour, application or deposit ask.",
+   "turn": "your_turn",
+   "status_label": "Reply received",
+   "next_step": "Still not a fit: no fridge or washer/dryer from Dec 1, and a lower rent was declined again. Leave it dropped unless full rent is acceptable.",
+   "draft_pending": false,
+   "listing_url": null
+  }
  },
  {
   "key": "14908 riverside dr|little elm",
