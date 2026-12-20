@@ -84489,7 +84489,7 @@
   "messaged": true,
   "replied": true,
   "last_message_by": "lister",
-  "last_message_date": "2026-12-16",
+  "last_message_date": "2026-12-20",
   "tour_at": null,
   "tour_end": null,
   "tour_confirmed": null,
@@ -84514,12 +84514,12 @@
   "conversation": {
    "channel": "Zillow",
    "contact_org": null,
-   "last_message_at": "2026-12-16T20:28:19-06:00",
+   "last_message_at": "2026-12-20T14:11:46-06:00",
    "last_message_by": "lister",
-   "last_message_summary": "Landlord OK with a tour; asks you to text his cell to set showing details",
+   "last_message_summary": "Landlord invited you to apply on Dec 20 via a Zillow Rentals email. Screening fee applies. No deadline, deposit or ID ask stated.",
    "turn": "your_turn",
-   "status_label": "Reply waiting on Will",
-   "next_step": "Text the landlord to set a showing time",
+   "status_label": "Application invite, waiting on Will",
+   "next_step": "Decide whether to apply yourself, or pass. Tour never set.",
    "draft_pending": false,
    "listing_url": "https://www.zillow.com/homedetails/4016-Kaufman-Ct-Little-Elm-TX-75068/2055127817_zpid/"
   }
