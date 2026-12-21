@@ -4799,5 +4799,55 @@
    "your_turn",
    "no_kitchen_photo"
   ]
+ },
+ {
+  "key": "4334 rowling ave|aubrey",
+  "address": "4334 Rowling Ave",
+  "city": "Aubrey",
+  "state": "TX",
+  "rent": 2275,
+  "beds_baths": "4/2",
+  "url": "https://www.zillow.com/homedetails/4334-Rowling-Ave-Aubrey-TX-76227/442054237_zpid/",
+  "lat": 33.265816,
+  "lon": -96.882324,
+  "price_drop_from": null,
+  "off_market": false,
+  "in_rentals": false,
+  "hearted": false,
+  "hidden": false,
+  "status": "reply_received",
+  "turn": "your_turn",
+  "messaged": true,
+  "replied": true,
+  "last_message_by": "lister",
+  "last_message_date": "2026-12-21",
+  "tour_at": null,
+  "tour_end": null,
+  "tour_confirmed": null,
+  "tour_label": null,
+  "tour_time_unverified": false,
+  "has_offer": false,
+  "offer_low": null,
+  "offer_high": null,
+  "offer_date": null,
+  "deadline_text": null,
+  "conversation": {
+   "channel": "Zillow",
+   "contact_org": null,
+   "last_message_at": "2026-12-21T15:12:05-06:00",
+   "last_message_by": "lister",
+   "last_message_summary": "Lister asks when you want to tour, then says the home is not available until Feb 1, 2027",
+   "turn": "your_turn",
+   "status_label": "Reply waiting on Will",
+   "next_step": "Reply with a tour time if a Feb 1 move-in works, or pass",
+   "draft_pending": false,
+   "listing_url": "https://www.zillow.com/homedetails/4334-Rowling-Ave-Aubrey-TX-76227/442054237_zpid/"
+  },
+  "move_in_fit": "after_jan_15",
+  "tags": [
+   "reply_received",
+   "your_turn",
+   "appliances_unknown"
+  ]
  }
 ]
