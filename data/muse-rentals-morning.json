@@ -1,5 +1,5 @@
 {
-  "scanned_at_ct": "2026-12-21T07:48:24-06:00",
+  "scanned_at_ct": "2026-12-22T07:11:09-06:00",
   "source_status": {
     "zillow": "partial",
     "redfin": "partial",
@@ -8,156 +8,56 @@
   },
   "new_listings": [
     {
-      "address": "234 Islero Dr",
+      "address": "2904 Cattle Baron Dr",
       "city": "Little Elm",
-      "price": 1875,
+      "price": 1995,
       "beds": 3,
       "baths": 2,
-      "sqft": 1304,
-      "url": "https://www.zillow.com/homedetails/234-Islero-Dr-Little-Elm-TX-75068/465005697_zpid/",
-      "source": "zillow"
+      "sqft": 2041,
+      "url": "https://www.rent.com/r/2904-cattle-baron-dr-little-elm-tx-32640977",
+      "source": "Rent.com"
     },
     {
-      "address": "259 Gallardo Dr",
-      "city": "Little Elm",
-      "price": 1900,
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1034,
-      "url": "https://www.zillow.com/homedetails/259-Gallardo-Dr-Little-Elm-TX-75068/466895474_zpid/",
-      "source": "zillow"
-    },
-    {
-      "address": "912 Lake Cypress Ln",
-      "city": "Little Elm",
-      "price": 2100,
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1657,
-      "url": "https://www.redfin.com/TX/Little-Elm/912-Lake-Cypress-Ln-75068/home/144097793",
-      "source": "redfin"
-    },
-    {
-      "address": "1429 Grackle Dr",
-      "city": "Little Elm",
-      "price": 2235,
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1849,
-      "url": "https://www.zillow.com/homedetails/1429-Grackle-Dr-Little-Elm-TX-75068/243572993_zpid/",
-      "source": "zillow"
-    },
-    {
-      "address": "2321 Scott Creek Dr",
-      "city": "Little Elm",
-      "price": 2290,
+      "address": "2528 Pikes Peak Way",
+      "city": "Celina",
+      "price": 2250,
       "beds": 4,
-      "baths": 2,
-      "sqft": 2006,
-      "url": "https://www.zillow.com/homedetails/2321-Scott-Creek-Dr-Little-Elm-TX-75068/122326531_zpid/",
-      "source": "zillow"
+      "baths": 3,
+      "sqft": 2287,
+      "url": "https://www.zillow.com/homedetails/2528-Pikes-Peak-Way-Celina-TX-75009/463697029_zpid/",
+      "source": "Zillow"
     },
     {
-      "address": "10208 Trinity Drive",
-      "city": "Little Elm",
-      "price": 2350,
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1702,
-      "url": "https://rce.rent.com/r/10208-trinity-drive-little-elm-tx-173942789",
-      "source": "rent.com"
-    },
-    {
-      "address": "2032 Ensor Dr",
-      "city": "Little Elm",
-      "price": 2400,
-      "beds": 4,
-      "baths": 2,
-      "sqft": 2374,
-      "url": "https://www.rent.com/r/2032-ensor-dr-little-elm-tx-187821265",
-      "source": "rent.com"
-    },
-    {
-      "address": "307 N Parvin Street",
+      "address": "1080 Barrington Drive",
       "city": "Prosper",
-      "price": 2800,
-      "beds": 3,
-      "baths": 2,
-      "sqft": 2411,
-      "url": "https://www.rent.com/r/307-n-parvin-street-prosper-tx-31967166",
-      "source": "rent.com"
-    },
-    {
-      "address": "8085 Dove Cove",
-      "city": "Frisco",
-      "price": 3000,
+      "price": 2300,
       "beds": 4,
       "baths": 2,
-      "sqft": 1948,
-      "url": "https://www.rent.com/r/8085-dove-cove-frisco-tx-31970276",
-      "source": "rent.com"
+      "sqft": 2180,
+      "url": "https://www.rent.com/r/1080-barrington-drive-prosper-tx-lc7037609",
+      "source": "Rent.com"
     }
   ],
   "price_drops": [
     {
-      "address": "1121 Lake Hollow Dr",
+      "address": "1617 Bluebird Dr",
+      "city": "Little Elm",
+      "new_price": 1975,
+      "old_price": 2035,
+      "beds": 4,
+      "baths": 2.5,
+      "url": "https://www.rent.com/r/1617-bluebird-dr-little-elm-tx-lv2091984738",
+      "source": "Rent.com"
+    },
+    {
+      "address": "304 Hummingbird Dr",
       "city": "Little Elm",
       "new_price": 1995,
       "old_price": 2095,
-      "beds": 3,
-      "baths": 2,
-      "url": "https://www.zillow.com/homedetails/1121-Lake-Hollow-Dr-Little-Elm-TX-75068/69707711_zpid/",
-      "source": "zillow"
-    },
-    {
-      "address": "1632 Megan Creek Dr",
-      "city": "Little Elm",
-      "new_price": 2050,
-      "old_price": 2100,
-      "beds": 3,
-      "baths": 2,
-      "url": "https://www.zillow.com/homedetails/1632-Megan-Creek-Dr-Little-Elm-TX-75068/125565058_zpid/",
-      "source": "zillow"
-    },
-    {
-      "address": "1404 Villa Paloma Blvd",
-      "city": "Little Elm",
-      "new_price": 2275,
-      "old_price": 2300,
-      "beds": 3,
-      "baths": 2,
-      "url": "https://www.zillow.com/homedetails/1404-Villa-Paloma-Blvd-Little-Elm-TX-75068/122309631_zpid/",
-      "source": "zillow"
-    },
-    {
-      "address": "3013 Sweetleaf Dr",
-      "city": "Little Elm",
-      "new_price": 2300,
-      "old_price": 2350,
-      "beds": 3,
-      "baths": 2,
-      "url": "https://www.zillow.com/homedetails/3013-Sweetleaf-Dr-Little-Elm-TX-75068/60214009_zpid/",
-      "source": "zillow"
-    },
-    {
-      "address": "1813 Megan Creek Drive",
-      "city": "Little Elm",
-      "new_price": 2400,
-      "old_price": 2495,
-      "beds": 4,
-      "baths": 2.5,
-      "url": "https://rce.rent.com/r/1813-megan-creek-drive-little-elm-tx-109680568",
-      "source": "rent.com"
-    },
-    {
-      "address": "1008 Lake Trail Drive",
-      "city": "Little Elm",
-      "new_price": 2595,
-      "old_price": 3000,
       "beds": 4,
       "baths": 2,
-      "url": "https://www.rent.com/r/1008-lake-trail-drive-little-elm-tx-33050599",
-      "source": "rent.com"
+      "url": "https://www.rent.com/r/304-hummingbird-dr-little-elm-tx-lv3058086398",
+      "source": "Rent.com"
     }
   ]
 }
