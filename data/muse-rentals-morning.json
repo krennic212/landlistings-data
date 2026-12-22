@@ -1,0 +1,63 @@
+{
+  "scanned_at_ct": "2026-12-22T07:11:09-06:00",
+  "source_status": {
+    "zillow": "partial",
+    "redfin": "partial",
+    "rent.com": "partial",
+    "craigslist_dallas": "partial"
+  },
+  "new_listings": [
+    {
+      "address": "2904 Cattle Baron Dr",
+      "city": "Little Elm",
+      "price": 1995,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 2041,
+      "url": "https://www.rent.com/r/2904-cattle-baron-dr-little-elm-tx-32640977",
+      "source": "Rent.com"
+    },
+    {
+      "address": "2528 Pikes Peak Way",
+      "city": "Celina",
+      "price": 2250,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2287,
+      "url": "https://www.zillow.com/homedetails/2528-Pikes-Peak-Way-Celina-TX-75009/463697029_zpid/",
+      "source": "Zillow"
+    },
+    {
+      "address": "1080 Barrington Drive",
+      "city": "Prosper",
+      "price": 2300,
+      "beds": 4,
+      "baths": 2,
+      "sqft": 2180,
+      "url": "https://www.rent.com/r/1080-barrington-drive-prosper-tx-lc7037609",
+      "source": "Rent.com"
+    }
+  ],
+  "price_drops": [
+    {
+      "address": "1617 Bluebird Dr",
+      "city": "Little Elm",
+      "new_price": 1975,
+      "old_price": 2035,
+      "beds": 4,
+      "baths": 2.5,
+      "url": "https://www.rent.com/r/1617-bluebird-dr-little-elm-tx-lv2091984738",
+      "source": "Rent.com"
+    },
+    {
+      "address": "304 Hummingbird Dr",
+      "city": "Little Elm",
+      "new_price": 1995,
+      "old_price": 2095,
+      "beds": 4,
+      "baths": 2,
+      "url": "https://www.rent.com/r/304-hummingbird-dr-little-elm-tx-lv3058086398",
+      "source": "Rent.com"
+    }
+  ]
+}
